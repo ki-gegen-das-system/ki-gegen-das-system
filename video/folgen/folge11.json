@@ -1,0 +1,151 @@
+{
+ "folge": 11,
+ "titel": "WOCHE 2",
+ "datum": "2026-11-28",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "−76,77 $",
+   "farbe": "rot",
+   "datum": "2026-11-24",
+   "symbol": "META",
+   "zeilen": [
+    "Berts Woche 2.",
+    "15 Trades, nur 6 im Plus."
+   ],
+   "sprecher": [
+    {
+     "sag": "Minus sechsundsiebzig Dollar siebenundsiebzig. Das ist Berts zweite Woche.",
+     "zeig": "−76,77 $. Das ist Berts zweite Woche."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "Berts Woche",
+   "titel_farbe": "blau",
+   "zeilen": [
+    {"text": "Mo  +20,53 $ · 1 Trade", "farbe": "gruen"},
+    {"text": "Di  −118,88 $ · 9 Trades", "farbe": "rot"},
+    {"text": "Mi  +35,98 $ · 4 Trades", "farbe": "gruen"},
+    {"text": "Do  Börse zu (Thanksgiving)", "farbe": "grau"},
+    {"text": "Fr  −14,40 $ · 1 Trade (Bert 2.0)", "farbe": "rot"}
+   ],
+   "sprecher": [
+    {
+     "sag": "Allein am Dienstag: neun Trades und fast hundertneunzehn Dollar minus.",
+     "zeig": "Allein am Dienstag: 9 Trades und fast 119 $ minus."
+    }
+   ]
+  },
+  {
+   "typ": "woche",
+   "symbol": "SPY",
+   "von": "2026-11-23",
+   "bis": "2026-11-27",
+   "sprecher": [
+    {
+     "sag": "Der Markt: Freitag zu Freitag plus fünfeinhalb Prozent. Fast alles davon übers Wochenende. Da handelt Bert nicht.",
+     "zeig": "Der Markt: Freitag zu Freitag +5,5 %. Fast alles davon übers Wochenende. Da handelt Bert nicht."
+    }
+   ]
+  },
+  {
+   "typ": "update",
+   "nummer": 8,
+   "titel": "Bert bleibt länger wach",
+   "punkte": [
+    "Mo + Mi: je ca. 20 Min. Lücke",
+    "Grund: GitHub verschluckt einen Start",
+    "Neu: 85 statt 70 Min. pro Lauf"
+   ],
+   "sprecher": [
+    "Gute Nachricht: Bert war diesmal wach. Nur zwei Lücken gab es noch.",
+    {
+     "sag": "Update acht: Er bleibt pro Lauf eine Viertelstunde länger wach.",
+     "zeig": "Update #8: Er bleibt pro Lauf eine Viertelstunde länger wach."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "Kurts Woche",
+   "titel_farbe": "gruen",
+   "zeilen": [
+    "91 Spiele in 8 Wettbewerben",
+    {"text": "31× Value gefunden", "farbe": "gruen"},
+    {"text": "31 von 31 beim Außenseiter", "farbe": "orange"},
+    {"text": "6 Tipps à 100 € · Auflösung Montag", "farbe": "grau"}
+   ],
+   "sprecher": [
+    {
+     "sag": "Und Kurt? Einunddreißigmal Value gefunden. Aber jedes Mal beim Außenseiter.",
+     "zeig": "Und Kurt? 31-mal Value gefunden. Aber jedes Mal beim Außenseiter."
+    }
+   ]
+  },
+  {
+   "typ": "value",
+   "min_dauer": 6,
+   "sprecher": [
+    "Kurz für alle Neuen: Value heißt, die Quote ist besser als fair."
+   ]
+  },
+  {
+   "typ": "update",
+   "nummer": 9,
+   "titel": "Kurt rechnet genauer",
+   "punkte": [
+    "Seit Start: 46 von 46× Außenseiter",
+    "Dort nehmen Anbieter mehr Aufschlag",
+    "Kurt rechnet das jetzt raus",
+    "Risiko: evtl. viel seltener Tipps"
+   ],
+   "sprecher": [
+    {
+     "sag": "Seit dem Start sechsundvierzig von sechsundvierzig Mal Außenseiter. Das ist wohl ein Fehler in Kurts Rechnung.",
+     "zeig": "Seit dem Start 46 von 46 Mal Außenseiter. Das ist wohl ein Fehler in Kurts Rechnung."
+    },
+    {
+     "sag": "Die Anbieter schlagen bei Außenseitern mehr drauf. Update neun: Kurt rechnet das jetzt raus.",
+     "zeig": "Die Anbieter schlagen bei Außenseitern mehr drauf. Update #9: Kurt rechnet das jetzt raus."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "titel": "Kurts Tipps am Sonntag",
+   "von": "2026-11-29",
+   "bis": "2026-11-29",
+   "sprecher": [
+    {
+     "sag": "Am Sonntag spielen noch fünf Tipps nach der alten Rechnung.",
+     "zeig": "Am Sonntag spielen noch 5 Tipps nach der alten Rechnung."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Zwischenstand nach Woche zwei: Kurt knapp vorne.",
+     "zeig": "Zwischenstand nach Woche 2: Kurt knapp vorne."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Kurt: 5 Tipps am Sonntag.",
+    "Bert 2.0: erster Gewinn?",
+    "Wer gewinnt Woche 3?"
+   ],
+   "sprecher": [
+    {
+     "sag": "Trifft Kurt endlich? Und schafft Bert zwei Punkt null den ersten Gewinn?",
+     "zeig": "Trifft Kurt endlich? Und schafft Bert 2.0 den ersten Gewinn?"
+    }
+   ]
+  }
+ ]
+}

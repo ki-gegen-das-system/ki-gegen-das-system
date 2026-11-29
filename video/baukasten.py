@@ -222,6 +222,20 @@ def chart_day(day):
     return json.load(open(p, encoding="utf-8"))
 
 
+KURZE_TAGE = {"2026-11-27": "19:00", "2026-12-24": "19:00"}   # US-Börse schließt früher (deutsche Zeit)
+
+
+def boersenzeit(day, d):
+    """An kurzen Börsentagen die Kerzen nach Börsenschluss weglassen – sonst zählt ein nachbörslicher Kurs
+    (z. B. 27.11. 19:15 Uhr) als „Schluss“. Kürzt alle Listen, die zu den Kerzen gehören (Linien, VWAP)."""
+    ende = KURZE_TAGE.get(day)
+    if not d or not ende:
+        return d
+    k = d["kerzen"]
+    n = sum(1 for x in k if x[0] < ende)
+    return {key: (v[:n] if isinstance(v, list) and len(v) == len(k) else v) for key, v in d.items()}
+
+
 def trades_on(day, symbol=None):
     out = []
     for r in read_csv("bert_trades.csv"):
@@ -285,7 +299,7 @@ class Hook(Scene):
         self.bg = None
         try:
             sym = self.s.get("symbol", "SPY")
-            data = chart_day(self.day)["symbole"].get(sym)
+            data = boersenzeit(self.day, chart_day(self.day)["symbole"].get(sym))
             if data:
                 closes = [k[4] for k in data["kerzen"]]
                 lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -318,7 +332,7 @@ class Chart(Scene):
         super().prepare(dur)
         self.sym = self.s["symbol"]
         day = chart_day(self.day)
-        d = day["symbole"][self.sym]
+        d = boersenzeit(self.day, day["symbole"][self.sym])
         self.k, self.e9, self.e21 = d["kerzen"], d["ema9"], d["ema21"]
         pf = self.s.get("pfeile", True)
         self.probe = pf == "trockenlauf"
@@ -952,7 +966,7 @@ class Woche(Chart):
             raise SystemExit(f"Keine Chartdaten zwischen {von} und {bis}.")
         self.k, self.e9, self.e21, self.starts = [], [], [], []
         for day in days:
-            d = chart_day(day)["symbole"].get(self.sym)
+            d = boersenzeit(day, chart_day(day)["symbole"].get(self.sym))
             if not d:
                 continue
             self.starts.append((len(self.k), day))
