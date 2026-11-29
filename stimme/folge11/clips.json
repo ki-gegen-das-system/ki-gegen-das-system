@@ -1,0 +1,805 @@
+{
+ "stimme": "chatterbox",
+ "clips": [
+  {
+   "szene": "s1",
+   "datei": "01.wav",
+   "dauer": 5.08,
+   "text": "Minus sechsundsiebzig Dollar siebenundsiebzig. Das ist Berts zweite Woche.",
+   "hash": "2e2767a769db7e6ee4576955c272803e0063fedc",
+   "pruefung": 0.98,
+   "woerter": [
+    [
+     "Minus",
+     0.0,
+     0.46
+    ],
+    [
+     "76",
+     0.46,
+     1.26
+    ],
+    [
+     "Dollar,",
+     1.26,
+     1.82
+    ],
+    [
+     "77,",
+     2.12,
+     2.78
+    ],
+    [
+     "das",
+     3.36,
+     3.54
+    ],
+    [
+     "ist",
+     3.54,
+     3.76
+    ],
+    [
+     "Berz",
+     3.76,
+     4.2
+    ],
+    [
+     "zweite",
+     4.2,
+     4.48
+    ],
+    [
+     "Woche.",
+     4.48,
+     4.86
+    ]
+   ]
+  },
+  {
+   "szene": "s2",
+   "datei": "02.wav",
+   "dauer": 4.975,
+   "text": "Allein am Dienstag: neun Trades und fast hundertneunzehn Dollar minus.",
+   "hash": "e82395e6130c811be8cca824183e437eda5a21cc",
+   "pruefung": 0.98,
+   "woerter": [
+    [
+     "allein",
+     0.0,
+     0.38
+    ],
+    [
+     "am",
+     0.38,
+     0.6
+    ],
+    [
+     "Dienstag",
+     0.6,
+     1.24
+    ],
+    [
+     "9",
+     1.24,
+     1.7
+    ],
+    [
+     "Trades",
+     1.7,
+     2.34
+    ],
+    [
+     "und",
+     2.34,
+     2.62
+    ],
+    [
+     "fast",
+     2.62,
+     2.94
+    ],
+    [
+     "119",
+     2.94,
+     3.98
+    ],
+    [
+     "Dollar",
+     3.98,
+     4.32
+    ],
+    [
+     "Minus.",
+     4.32,
+     4.88
+    ]
+   ]
+  },
+  {
+   "szene": "s3",
+   "datei": "03.wav",
+   "dauer": 8.98,
+   "text": "Der Markt: Freitag zu Freitag plus fünfeinhalb Prozent. Fast alles davon übers Wochenende. Da handelt Bert nicht.",
+   "hash": "b994f0e85f11a3226761f96ddafa0a9ab2f18f98",
+   "pruefung": 0.95,
+   "woerter": [
+    [
+     "der",
+     0.0,
+     0.16
+    ],
+    [
+     "Markt",
+     0.16,
+     0.58
+    ],
+    [
+     "Freitag",
+     0.58,
+     1.54
+    ],
+    [
+     "zu",
+     1.54,
+     1.72
+    ],
+    [
+     "Freitag",
+     1.72,
+     2.46
+    ],
+    [
+     "plus",
+     2.46,
+     2.94
+    ],
+    [
+     "5",
+     2.94,
+     3.46
+    ],
+    [
+     ",5%.",
+     3.46,
+     4.46
+    ],
+    [
+     "Fast",
+     4.46,
+     5.14
+    ],
+    [
+     "alles",
+     5.14,
+     5.44
+    ],
+    [
+     "davon",
+     5.44,
+     5.94
+    ],
+    [
+     "übers",
+     5.94,
+     6.26
+    ],
+    [
+     "Wochenende.",
+     6.26,
+     6.92
+    ],
+    [
+     "Da",
+     7.42,
+     7.7
+    ],
+    [
+     "handelt",
+     7.7,
+     8.16
+    ],
+    [
+     "Bert",
+     8.16,
+     8.38
+    ],
+    [
+     "nicht.",
+     8.38,
+     8.76
+    ]
+   ]
+  },
+  {
+   "szene": "s4",
+   "datei": "04.wav",
+   "dauer": 4.552,
+   "text": "Gute Nachricht: Bert war diesmal wach. Nur zwei Lücken gab es noch.",
+   "hash": "ff3d45233e5c52ae98ddd02120f29ec830b7d1a6",
+   "pruefung": 1.0,
+   "woerter": [
+    [
+     "gute",
+     0.0,
+     0.3
+    ],
+    [
+     "Nachricht,",
+     0.3,
+     0.88
+    ],
+    [
+     "Bert",
+     1.12,
+     1.32
+    ],
+    [
+     "war",
+     1.32,
+     1.64
+    ],
+    [
+     "diesmal",
+     1.64,
+     2.14
+    ],
+    [
+     "wach.",
+     2.14,
+     2.52
+    ],
+    [
+     "Nur",
+     2.86,
+     3.02
+    ],
+    [
+     "zwei",
+     3.02,
+     3.42
+    ],
+    [
+     "Lücken",
+     3.42,
+     3.76
+    ],
+    [
+     "gab",
+     3.76,
+     4.06
+    ],
+    [
+     "es",
+     4.06,
+     4.28
+    ],
+    [
+     "noch.",
+     4.28,
+     4.52
+    ]
+   ]
+  },
+  {
+   "szene": "s4",
+   "datei": "05.wav",
+   "dauer": 4.211,
+   "text": "Update acht: Er bleibt pro Lauf eine Viertelstunde länger wach.",
+   "hash": "e78c13ba8707f926613f039b1c6b3d8a61a23b6f",
+   "pruefung": 0.97,
+   "woerter": [
+    [
+     "Update",
+     0.0,
+     0.46
+    ],
+    [
+     "Aft,",
+     0.46,
+     0.94
+    ],
+    [
+     "er",
+     1.34,
+     1.48
+    ],
+    [
+     "bleibt",
+     1.48,
+     1.74
+    ],
+    [
+     "pro",
+     1.74,
+     2.14
+    ],
+    [
+     "Lauf",
+     2.14,
+     2.6
+    ],
+    [
+     "eine",
+     2.6,
+     2.86
+    ],
+    [
+     "Viertelstunde",
+     2.86,
+     3.58
+    ],
+    [
+     "länger",
+     3.58,
+     3.88
+    ],
+    [
+     "wach.",
+     3.88,
+     4.14
+    ]
+   ]
+  },
+  {
+   "szene": "s5",
+   "datei": "06.wav",
+   "dauer": 5.639,
+   "text": "Und Kurt? Einunddreißigmal Value gefunden. Aber jedes Mal beim Außenseiter.",
+   "hash": "6ed0e9952a71a666ecd3c27bf35a32791b60b86c",
+   "pruefung": 0.94,
+   "woerter": [
+    [
+     "und",
+     0.0,
+     0.18
+    ],
+    [
+     "Kurd",
+     0.18,
+     0.8
+    ],
+    [
+     "31",
+     0.8,
+     1.68
+    ],
+    [
+     "Mal",
+     1.68,
+     2.16
+    ],
+    [
+     "Ballu",
+     2.16,
+     2.62
+    ],
+    [
+     "gefunden,",
+     2.62,
+     3.0
+    ],
+    [
+     "aber",
+     3.7,
+     3.82
+    ],
+    [
+     "jedes",
+     3.82,
+     4.1
+    ],
+    [
+     "Mal",
+     4.1,
+     4.52
+    ],
+    [
+     "beim",
+     4.52,
+     4.78
+    ],
+    [
+     "Außenseiter.",
+     4.78,
+     5.48
+    ]
+   ]
+  },
+  {
+   "szene": "s6",
+   "datei": "07.wav",
+   "dauer": 4.423,
+   "text": "Kurz für alle Neuen: Value heißt, die Quote ist besser als fair.",
+   "hash": "473e56dba0bb0dbc214fa4ca910ce58888d522e3",
+   "pruefung": 1.0,
+   "woerter": [
+    [
+     "Kurz",
+     0.0,
+     0.28
+    ],
+    [
+     "für",
+     0.28,
+     0.54
+    ],
+    [
+     "alle",
+     0.54,
+     0.84
+    ],
+    [
+     "neuen,",
+     0.84,
+     1.18
+    ],
+    [
+     "value",
+     1.52,
+     1.76
+    ],
+    [
+     "heißt,",
+     1.76,
+     2.2
+    ],
+    [
+     "die",
+     2.56,
+     2.66
+    ],
+    [
+     "Quote",
+     2.66,
+     3.08
+    ],
+    [
+     "ist",
+     3.08,
+     3.28
+    ],
+    [
+     "besser",
+     3.28,
+     3.62
+    ],
+    [
+     "als",
+     3.62,
+     3.94
+    ],
+    [
+     "fair.",
+     3.94,
+     4.26
+    ]
+   ]
+  },
+  {
+   "szene": "s7",
+   "datei": "08.wav",
+   "dauer": 7.38,
+   "text": "Seit dem Start sechsundvierzig von sechsundvierzig Mal Außenseiter. Das ist wohl ein Fehler in Kurts Rechnung.",
+   "hash": "cbcccfee6b7bd42ba330c2c2c9c236321f4d37e4",
+   "pruefung": 0.98,
+   "woerter": [
+    [
+     "Seit",
+     0.0,
+     0.22
+    ],
+    [
+     "dem",
+     0.22,
+     0.62
+    ],
+    [
+     "Start",
+     0.62,
+     0.94
+    ],
+    [
+     "46",
+     0.94,
+     1.74
+    ],
+    [
+     "von",
+     1.74,
+     2.4
+    ],
+    [
+     "46",
+     2.4,
+     3.16
+    ],
+    [
+     "mal",
+     3.16,
+     3.62
+    ],
+    [
+     "Außenseiter,",
+     3.62,
+     4.56
+    ],
+    [
+     "das",
+     4.84,
+     5.14
+    ],
+    [
+     "ist",
+     5.14,
+     5.4
+    ],
+    [
+     "wohl",
+     5.4,
+     5.68
+    ],
+    [
+     "ein",
+     5.68,
+     5.92
+    ],
+    [
+     "Fehler",
+     5.92,
+     6.3
+    ],
+    [
+     "in",
+     6.3,
+     6.54
+    ],
+    [
+     "Kurzrechnung.",
+     6.54,
+     7.3
+    ]
+   ]
+  },
+  {
+   "szene": "s7",
+   "datei": "09.wav",
+   "dauer": 6.338,
+   "text": "Die Anbieter schlagen bei Außenseitern mehr drauf. Update neun: Kurt rechnet das jetzt raus.",
+   "hash": "b06f97c04998a33988cf16a160014bd45b12b173",
+   "pruefung": 0.98,
+   "woerter": [
+    [
+     "Anbieter",
+     0.0,
+     0.86
+    ],
+    [
+     "schlagen",
+     0.86,
+     1.38
+    ],
+    [
+     "bei",
+     1.38,
+     1.6
+    ],
+    [
+     "Außenseitern",
+     1.6,
+     2.52
+    ],
+    [
+     "mehr",
+     2.52,
+     2.84
+    ],
+    [
+     "drauf.",
+     2.84,
+     3.22
+    ],
+    [
+     "Update",
+     3.48,
+     3.82
+    ],
+    [
+     "9,",
+     3.82,
+     4.28
+    ],
+    [
+     "Kurt",
+     4.62,
+     4.9
+    ],
+    [
+     "rechnet",
+     4.9,
+     5.34
+    ],
+    [
+     "das",
+     5.34,
+     5.58
+    ],
+    [
+     "jetzt",
+     5.58,
+     5.8
+    ],
+    [
+     "raus.",
+     5.8,
+     6.14
+    ]
+   ]
+  },
+  {
+   "szene": "s8",
+   "datei": "10.wav",
+   "dauer": 3.445,
+   "text": "Am Sonntag spielen noch fünf Tipps nach der alten Rechnung.",
+   "hash": "30f883494f797f679ecaa8287adf4c057a620b94",
+   "pruefung": 0.99,
+   "woerter": [
+    [
+     "Am",
+     0.0,
+     0.14
+    ],
+    [
+     "Sonntag",
+     0.14,
+     0.72
+    ],
+    [
+     "spiele",
+     0.72,
+     1.1
+    ],
+    [
+     "noch",
+     1.1,
+     1.3
+    ],
+    [
+     "fünf",
+     1.3,
+     1.58
+    ],
+    [
+     "Tipps",
+     1.58,
+     2.14
+    ],
+    [
+     "nach",
+     2.14,
+     2.4
+    ],
+    [
+     "der",
+     2.4,
+     2.6
+    ],
+    [
+     "alten",
+     2.6,
+     2.86
+    ],
+    [
+     "Rechnung.",
+     2.86,
+     3.36
+    ]
+   ]
+  },
+  {
+   "szene": "s9",
+   "datei": "11.wav",
+   "dauer": 3.521,
+   "text": "Zwischenstand nach Woche zwei: Kurt knapp vorne.",
+   "hash": "f9f346dc235e642d71fe03c579fa5cd1cd080c76",
+   "pruefung": 0.97,
+   "woerter": [
+    [
+     "Zwischenstand",
+     0.0,
+     0.64
+    ],
+    [
+     "nach",
+     0.64,
+     1.18
+    ],
+    [
+     "Woche",
+     1.18,
+     1.54
+    ],
+    [
+     "2,",
+     1.54,
+     1.96
+    ],
+    [
+     "kurd",
+     2.34,
+     2.66
+    ],
+    [
+     "knapp",
+     2.66,
+     2.88
+    ],
+    [
+     "vorne.",
+     2.88,
+     3.3
+    ]
+   ]
+  },
+  {
+   "szene": "s10",
+   "datei": "12.wav",
+   "dauer": 4.818,
+   "text": "Trifft Kurt endlich? Und schafft Bert zwei Punkt null den ersten Gewinn?",
+   "hash": "8733982dc7cef927a2b13bc2d58ec774869d7508",
+   "pruefung": 0.86,
+   "woerter": [
+    [
+     "kürt",
+     0.0,
+     0.74
+    ],
+    [
+     "endlich",
+     0.74,
+     1.14
+    ],
+    [
+     "und",
+     1.14,
+     1.84
+    ],
+    [
+     "schafft",
+     1.84,
+     2.2
+    ],
+    [
+     "Wert",
+     2.2,
+     2.48
+    ],
+    [
+     "2",
+     2.48,
+     2.94
+    ],
+    [
+     ".0",
+     2.94,
+     3.72
+    ],
+    [
+     "den",
+     3.72,
+     3.96
+    ],
+    [
+     "ersten",
+     3.96,
+     4.3
+    ],
+    [
+     "Gewinn.",
+     4.3,
+     4.7
+    ]
+   ]
+  }
+ ]
+}
