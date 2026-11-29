@@ -1,5 +1,5 @@
 {
-  "kasse": 9300.0,
+  "kasse": 9900.0,
   "gecheckt": [
     "cae480fb1195f0032554a268cb80eb44",
     "c24cf629b4eaf0ebc4ca2c5beb73747c",
@@ -139,64 +139,10 @@
     "ca8aa566e27e1d05b47e8151b2066f9a",
     "b648a7246af1d3a839b0fcd212849a7c",
     "f1d2a6064d1452074570bbc656d36a20",
-    "3d57da6bdb20b65145bc2479ee5f2ae7"
+    "3d57da6bdb20b65145bc2479ee5f2ae7",
+    "c7aff6bfea3ca1c4b177694977831b85"
   ],
   "kandidaten": {
-    "698f4a7967ead89e10205a68ceb4bda4": {
-      "liga": "Bundesliga",
-      "liga_key": "soccer_germany_bundesliga",
-      "heim": "Werder Bremen",
-      "gast": "Borussia Monchengladbach",
-      "anstoss": "2026-11-27T19:30:00Z",
-      "tipp": "Borussia Monchengladbach",
-      "quote": 4.4,
-      "fair": 0.2274187815642225,
-      "value": 1.000642638882579
-    },
-    "40d95e660c301c2d8a5a7a6317017b65": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Nottingham Forest",
-      "gast": "Chelsea",
-      "anstoss": "2026-11-27T20:00:00Z",
-      "tipp": "Draw",
-      "quote": 3.64,
-      "fair": 0.27611033409653113,
-      "value": 1.0050416161113733
-    },
-    "80c92a163a81b69fef76530221e2edd0": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Levante",
-      "gast": "Real Racing Club de Santander",
-      "anstoss": "2026-11-27T20:00:00Z",
-      "tipp": "Draw",
-      "quote": 4.0,
-      "fair": 0.24725168630426805,
-      "value": 0.9890067452170722
-    },
-    "e9a663f13e7503c0ac20a54804338b60": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Venezia",
-      "gast": "Bologna",
-      "anstoss": "2026-11-27T19:45:00Z",
-      "tipp": "Venezia",
-      "quote": 3.6,
-      "fair": 0.2784301517694965,
-      "value": 1.0023485463701873
-    },
-    "02ff879cf54f6d1fec2664efee0431db": {
-      "liga": "Ligue 1",
-      "liga_key": "soccer_france_ligue_one",
-      "heim": "Brest",
-      "gast": "Paris FC",
-      "anstoss": "2026-11-27T19:45:00Z",
-      "tipp": "Brest",
-      "quote": 3.44,
-      "fair": 0.29558015257595976,
-      "value": 1.0167957248613015
-    },
     "2c30e2ebaf6c30aaa4e3fb56cffa6a29": {
       "liga": "Bundesliga",
       "liga_key": "soccer_germany_bundesliga",
@@ -603,6 +549,17 @@
       "quote": 5.11,
       "fair": 0.1951346864538138,
       "value": 0.9971382477789885
+    },
+    "c7aff6bfea3ca1c4b177694977831b85": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Coventry City",
+      "gast": "Ipswich Town",
+      "anstoss": "2026-12-01T20:00:00Z",
+      "tipp": "Coventry City",
+      "quote": 2.29,
+      "fair": 0.42887961073123504,
+      "value": 0.9821343085745282
     }
   },
   "notfall_wochenenden": [
