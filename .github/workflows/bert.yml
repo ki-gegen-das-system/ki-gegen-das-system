@@ -4,8 +4,11 @@ on:
   schedule:
     # Mo–Fr zwischen 13:00 und 21:59 UTC (deckt US-Börsenzeiten ab).
     # GitHub startet die Läufe nur ungefähr stündlich und oft verspätet.
-    # Darum bleibt jeder Lauf bis zu 70 Minuten wach (prüft alle 5 Minuten) und wartet vor
+    # Darum bleibt jeder Lauf bis zu 85 Minuten wach (prüft alle 5 Minuten) und wartet vor
     # Börsenbeginn auf den Start (Update #4). Der nächste Lauf wartet, bis der alte fertig ist.
+    # Update #8 (28.11., mit Mikas OK): 85 statt 70 Minuten – am 23.11. und 25.11. hat GitHub einen
+    # Start verschluckt (Lücken 17:45–18:03 und 17:42–18:05 Uhr). Mit 15 Minuten länger wach wären
+    # beide Lücken fast zu gewesen.
     # Kommen zwei neue Läufe, während einer noch läuft, bricht GitHub den älteren wartenden
     # ab („cancelled“) – das ist normal und kein Fehler.
     - cron: "7,37 13-21 * * 1-5"
@@ -21,18 +24,18 @@ concurrency:
 jobs:
   handeln:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 105
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main   # immer den neuesten Stand holen (nicht den vom Zeitpunkt, als der Lauf geplant wurde)
 
       - name: Bert handelt
-        timeout-minutes: 80
+        timeout-minutes: 95
         env:
           ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
-        run: python3 -u bert.py --minuten 70
+        run: python3 -u bert.py --minuten 85
 
       - name: Daten speichern
         if: always()

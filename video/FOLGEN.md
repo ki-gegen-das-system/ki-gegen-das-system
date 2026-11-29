@@ -54,6 +54,27 @@
   (1× Checkliste 5/5, 43× nur 4/5). Das ist NICHT passiert (Bert 2.0 handelt erst ab 27.11.) – im Video nur als
   „Probelauf: so hätte er entschieden“. Endgültig: `data/trockenlauf/2026-11-25.json` (erst verwenden, wenn
   `"vollstaendig": true`; sonst Workflow „Probelauf Bert 2.0“ per Hand starten, siehe Anleitung).
+- **Wochenanalyse 28.11.** (Daten 23.–27.11., Mikas OK am 29.11. nachts: „Ja und ja“): Bert-Regeln **nicht**
+  geändert (Bert 2.0 erst 1 Trade = Zufall), dafür Update #8 (Technik) und bei Kurt Update #9.
+- **Update #8** (29.11., Bert, mit Mikas OK): Grund = 2 Lücken im Kontostand (Mo 23.11. 17:45–18:03, Mi 25.11.
+  17:42–18:05) – GitHub hat einen Start verschluckt. Am Fr 27.11. kam Berts Meta-Kauf um 17:40, genau in diesem
+  Zeitfenster. **Läufe bleiben 85 statt 70 Minuten wach** (`.github/workflows/bert.yml`, Zeitlimits 95/105 Min.).
+  Keine Änderung an den Handelsregeln. Getestet mit nachgestellter Uhr (keine Orders): Lauf vom 25.11. hätte bis
+  ca. 18:00 Uhr geprüft → Lücke ca. 5 statt 23 Min. Schließt nicht jede denkbare Lücke (nur bis ca. 15 Min.).
+  Erster echter Einsatz: Mo 30.11.
+- **Update #9** (29.11., Kurt, mit Mikas OK): Grund = Value kam **46 von 46 Mal beim Außenseiter** (nie unter
+  Quote 3,90). Die Anbieter schlagen bei Außenseitern mehr Aufschlag drauf als bei Favoriten; Kurt hat ihn bisher
+  bei allen Ausgängen gleich abgezogen (proportional) → Außenseiter zu gut eingeschätzt. **Jetzt „Power-Methode“**
+  (`faire_chancen()` in `kurt.py`): Aufschlag ungleich abziehen, Außenseiter-Chancen schrumpfen stärker.
+  Sonst alles gleich (2 % Value, max. Quote 6,00, zweitbeste Quote, 100 €, Notfall-Tipp). Im Logbuch steht
+  „alte Rechnung: Tipp …“ bzw. „alte Rechnung: kein Tipp“, wenn die alte Rechnung anders entschieden hätte.
+  Getestet mit nachgestellter Quoten-API (keine echten Abfragen): Beispiel Außenseiter 4,75 (2 von 20 Anbietern):
+  alt +2,2 % Value → neu −0,5 %; Favorit 1,85: alt +0,4 % → neu +2,3 % (beides ausgedachte Testquoten, keine
+  echten Spiele). **Ehrliches Risiko:** mit den
+  gespeicherten Daten nicht nachrechenbar (Kurt speichert nur den besten Tipp, nicht alle Quoten) – kann sein,
+  dass Kurt deutlich seltener tippt. Gilt ab Kurts Lauf So 29.11. für alle noch nicht geprüften Spiele (praktisch
+  ab Di 1.12., Champions League – die Spiele bis Mo 30.11. hat er schon mit der alten Rechnung geprüft).
+  Die 6 offenen Tipps laufen unverändert weiter.
 - **Wochenanalyse 21.11.** (mit Mika): bei beiden Bots **nichts geändert**. Bert: erst 1 echter Trade, Update #4 läuft erst ab 23.11. – erst eine Woche ohne Pannen abwarten. Kurt: Update #3 erst seit 20.11. – nach einer Woche Daten bewerten.
 
 ## Für die nächsten Folgen merken

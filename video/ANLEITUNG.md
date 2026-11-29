@@ -8,7 +8,7 @@ Mika will ehrliches, kritisches Feedback.
 - **Börsen-Bert** (blau, `bert.py`): Daytrading mit US-Aktien auf Alpaca-Demokonto, 10.000 $ Spielgeld
   (das Demokonto hat 100.000 $, Bert nutzt nur 10.000 $ – im Video immer 10.000 sagen).
   8 Aktien: SPY (S&P 500), QQQ (Nasdaq 100), Apple, Microsoft, Nvidia, Amazon, Meta, Tesla.
-  US-Börse: 15:30–22:00 Uhr deutsche Zeit. Prüft alle 5 Minuten (Läufe bis 70 Min., Update #4).
+  US-Börse: 15:30–22:00 Uhr deutsche Zeit. Prüft alle 5 Minuten (Läufe bis 85 Min., Update #4 + #8).
   **Bert 1.0 (bis Mi 25.11.):** Kauf, wenn die schnelle Linie (EMA 9) die langsame (EMA 21) nach oben kreuzt
   und RSI < 70; Verkauf bei Gegen-Kreuzung, −1,5 %, +3 %, vor Börsenschluss alles.
   **Bert 2.0 (Update #7, ab dem ersten US-Handelstag ab 26.11. = Fr 27.11.):** handelt nur, wenn ALLE 5 Punkte
@@ -41,6 +41,11 @@ Mika will ehrliches, kritisches Feedback.
   **Value einfach erklärt** (für Zuschauer immer so): Münzwurf – Chance 50 %, faire Quote 2,00.
   Bietet jemand 2,04, bekommt man im Schnitt 102 € pro 100 € → +2 % Value. Nur im Durchschnitt, einzelne
   Tipps können verloren gehen.
+  **Faire Chance (Update #9, ab Kurts Lauf am So 29.11.):** Die Anbieter schlagen bei Außenseitern mehr
+  Aufschlag drauf als bei Favoriten. Bis Update #9 hat Kurt den Aufschlag überall gleich abgezogen → Value kam
+  46 von 46 Mal beim Außenseiter. Jetzt zieht er ihn ungleich ab (bei Außenseitern mehr). Für Zuschauer:
+  „Kurt hat Außenseiter zu gut eingeschätzt – jetzt rechnet er den Extra-Aufschlag raus.“ Hätte die alte
+  Rechnung anders entschieden, steht im Logbuch „alte Rechnung: …“ (gut für die Gegenprobe im Video).
 - Duell: Vergleich in Prozent. Kein echtes Geld.
 - Folgen-Log mit Inhalt, Stand und offenen Punkten: `video/FOLGEN.md` – **zuerst lesen**, am Ende ergänzen.
 

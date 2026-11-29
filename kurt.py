@@ -9,6 +9,10 @@ Strategie Version 2 ("Value-Tipps", seit Update #3 am 20.11.2026):
   Champions League, Europa League und Conference League (Spiele unter der Woche).
 - Aus allen Quoten zusammen berechnet er die "faire" Chance jedes Ausgangs
   (Heimsieg, Unentschieden, Auswärtssieg).
+  Update #9 (28.11., mit Mikas OK): Die Anbieter schlagen bei Außenseitern mehr Aufschlag drauf als bei
+  Favoriten. Bis Update #9 hat Kurt den Aufschlag bei allen Ausgängen gleich abgezogen – dadurch hat er
+  Außenseiter für besser gehalten, als sie sind (Value kam 46 von 46 Mal beim Außenseiter).
+  Jetzt zieht er ihn ungleich ab ("Power-Methode", siehe faire_chancen()).
 - "Value" = wie viel besser eine Quote ist als fair.
   Beispiel Münzwurf: Chance 50 %, faire Quote 2,00. Quote 2,04 -> im Schnitt 102 € pro 100 € -> +2 % Value.
 - Ab +2 % Value tippt Kurt mit 100 €. Quoten über 6,00 sind ihm zu riskant.
@@ -196,30 +200,63 @@ def settle(state, bets, now):
 
 
 # ---------------------------------------------------------------- Spiele bewerten
+def faire_chancen(inv):
+    """Update #9: faire Chancen aus den Quoten EINES Anbieters ("Power-Methode").
+    inv = {Ausgang: 1/Quote}. Zusammen sind das mehr als 100 % – der Rest ist der Aufschlag des Anbieters.
+    Statt alle Chancen gleich stark zu kürzen (alte Rechnung), sucht Kurt die Hochzahl k, mit der
+    (1/Quote)^k zusammen genau 100 % ergibt. Kleine Chancen (Außenseiter) schrumpfen dabei stärker als
+    große (Favoriten) – so, wie die Anbieter ihren Aufschlag meistens verteilen."""
+    lo, hi = 0.01, 20.0
+    for _ in range(100):
+        k = (lo + hi) / 2
+        if sum(v ** k for v in inv.values()) > 1:
+            lo = k
+        else:
+            hi = k
+    k = (lo + hi) / 2
+    return {name: v ** k for name, v in inv.items()}
+
+
 def analyse(event):
     """Rechnet für jeden Ausgang faire Chance, Quote und Value aus.
-    Gibt (liste, anzahl_anbieter) zurück; liste = [(name, quote, faire_chance, value), ...]"""
-    probs, prices = {}, {}
+    Gibt (liste, anzahl_anbieter, liste_alt) zurück; liste = [(name, quote, faire_chance, value), ...].
+    liste_alt = dasselbe mit der alten Rechnung (vor Update #9) – nur zum Vergleich im Logbuch."""
+    probs, probs_alt, prices = {}, {}, {}
     for b in event.get("bookmakers", []):
         if any(x in b["key"] for x in EXCLUDE_BOOKS):
             continue
         m = next((m for m in b.get("markets", []) if m["key"] == "h2h"), None)
         if not m or len(m["outcomes"]) != 3:
             continue
+        if any(float(o["price"]) <= 1.0 for o in m["outcomes"]):
+            continue  # kaputte Quote
         inv = {o["name"]: 1 / float(o["price"]) for o in m["outcomes"]}
         total = sum(inv.values())
+        for name, v in faire_chancen(inv).items():
+            probs.setdefault(name, []).append(v)
         for name, v in inv.items():
-            probs.setdefault(name, []).append(v / total)
+            probs_alt.setdefault(name, []).append(v / total)
         for o in m["outcomes"]:
             prices.setdefault(o["name"], []).append(float(o["price"]))
     n_books = min((len(v) for v in probs.values()), default=0)
-    out = []
+    out, out_alt = [], []
     for name, plist in probs.items():
-        fair = statistics.mean(plist)
+        fair, fair_alt = statistics.mean(plist), statistics.mean(probs_alt[name])
         top = sorted(prices[name], reverse=True)
         odds = top[1] if len(top) > 1 else top[0]   # zweitbeste Quote = Ausreißer ignorieren
         out.append((name, odds, fair, odds * fair))
-    return out, n_books
+        out_alt.append((name, odds, fair_alt, odds * fair_alt))
+    return out, n_books, out_alt
+
+
+def vergleich_alt(tip, outcomes_alt):
+    """Kurzer Hinweis fürs Logbuch, wenn die alte Rechnung (vor Update #9) anders entschieden hätte."""
+    tip_alt, _, _ = decide(outcomes_alt)
+    if tip_alt and (not tip or tip_alt[0] != tip[0]):
+        return f" · alte Rechnung: Tipp {tip_label(tip_alt[0])} (Value +{(tip_alt[3] - 1) * 100:.1f} %)"
+    if tip and not tip_alt:
+        return " · alte Rechnung: kein Tipp"
+    return ""
 
 
 def decide(outcomes):
@@ -265,7 +302,7 @@ def place_tips(state, bets, now):
                 continue
             kickoff = parse_ts(ev["commence_time"])
             match = f"{ev['home_team']} – {ev['away_team']}"
-            outcomes, n_books = analyse(ev)
+            outcomes, n_books, outcomes_alt = analyse(ev)
             if n_books < MIN_BOOKMAKERS:
                 continue  # später nochmal versuchen, wenn mehr Quoten da sind
             tip, cand, reason = decide(outcomes)
@@ -283,6 +320,7 @@ def place_tips(state, bets, now):
                         "liga": league_name, "liga_key": league_key, "heim": ev["home_team"],
                         "gast": ev["away_team"], "anstoss": ev["commence_time"], "tipp": cand[0],
                         "quote": cand[1], "fair": cand[2], "value": cand[3]}
+            why += vergleich_alt(tip, outcomes_alt)   # Update #9: offen zeigen, wo die alte Rechnung anders lag
             append_csv(LOG_FILE, LOG_HEADER, [local(now), league_name, match, local(kickoff), decision, why])
             append_csv(ANALYSE_FILE, ANALYSE_HEADER, [
                 local(now), league_name, ev["home_team"], ev["away_team"], local(kickoff), tip_label(shown[0]),
