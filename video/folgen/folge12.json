@@ -57,11 +57,7 @@
    "bis": "2026-11-29",
    "max": 6,
    "sprecher": [
-    "Jetzt Kurt. Rayo, Newcastle und Hull gewinnen. Die anderen drei Tipps verlieren.",
-    {
-     "sag": "Unterm Strich plus tausend Euro an einem Wochenende.",
-     "zeig": "Unterm Strich +1.000 € an einem Wochenende."
-    }
+    "Jetzt Kurt. Rayo, Newcastle und Hull gewinnen. Die anderen drei Tipps verlieren."
    ]
   },
   {
@@ -71,8 +67,14 @@
    "zeilen": [
     "Faire Chance je 18–26 %",
     "Normal wären 1–2 Treffer",
-    {"text": "Es wurden 3", "farbe": "gruen"},
-    {"text": "Alle 6 noch mit der alten Rechnung", "farbe": "orange"}
+    {
+     "text": "Es wurden 3",
+     "farbe": "gruen"
+    },
+    {
+     "text": "Alle 6 noch mit der alten Rechnung",
+     "farbe": "orange"
+    }
    ],
    "sprecher": [
     "Aber ehrlich: Nach Kurts eigener Rechnung wären ein bis zwei Treffer normal gewesen. Drei ist Glück.",

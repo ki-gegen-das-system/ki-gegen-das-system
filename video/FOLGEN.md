@@ -13,6 +13,7 @@
 | 9 | 26.11. (US-Börse zu, Thanksgiving) | Erklärfolge, keine Bert-Trades. Hook „~150 Strategien getestet, Ergebnis unbequem“. Bert 2.0 am echten Apple-Chart vom 25.11. (30-Min-Kasten, lila Tagesdurchschnitt, Pfeile aus dem **Probelauf**): 16:20 Ausbruch nach unten → hätte geshortet (Short einfach erklärt), `checkliste` 5/5, Apple stieg wieder → Stop-Loss −9,69 $, „nur Probelauf, kein echter Trade“. Strategie-Suche (`forschung/LOG.md`/`ERGEBNIS.md`): Regeln vorher fest, 2024–2026 weggesperrt, fast alles durchgefallen (Kosten), auch die Ausbruch-Idee hinter Bert 2.0. Endtest: nur Rauschzone SPY+QQQ knapp im Plus (+1.616 $ in fast 3 Jahren), SPY halten +51 %, gleiche Regel auf Berts 8 Aktien −2.085 $. Teaser „Bert bekommt Konkurrenz“ (kein Termin). Kurt: 36 EL/ECL-Spiele am 26.11. (geprüft 25.11.), 15× Value – alle beim Außenseiter (Quoten 6,50–24,00) → kein Tipp; bester nicht riskanter Value Celta Vigo +1,7 % (unter 2 %). Rayo läuft Sa. Technik heute: alle 7 Börsen-Bert-Läufe + Kurt-Lauf grün. Erste Vertonung ~94 Sek. → 4 Sätze gestrichen (stehen im Bild), Clips aus clips.json entfernt statt neu vertont. 75,9 Sek. | Bert 9.905,69 $ (−0,94 %) · Kurt 9.900 € (−1,00 %, 100 € offen) → Bert knapp vorne | Freitag Bert 2.0 live – kann er echt, was er im Test nicht konnte? |
 | 10 | 27.11. (kurzer Handelstag bis 19:00) | Erster echter Tag **Bert 2.0**. Hook −14,40 $. Markt stark (SPY 716,74 → 728,86 $, +1,7 % ggü. Mi). Meta-Chart: 17:40 Ausbruch über das 30-Min-Hoch (629,90), `checkliste` 5/5 (Volumen 2,0×, RSI 58) – die einzige 5/5 des Tages (15× 4/5, 73× 3/5). Vorher (16:20–17:35) war Meta zu weit über dem Kasten (> 0,5 ATR) bzw. RSI > 70 → „rennt nicht hinterher“. Kauf 4 Meta (Signal 630,15, ausgeführt 631,26 $), SCHUTZ Stop 627,75 / Ziel 634,96 (Risiko 10 $), 18:05 Stop-Loss à 627,66 = −14,40 $ (−0,57 %) – ehrlich: geplant 10 $, wegen teurerem Kauf 14,40 $. Ziel nie erreicht (Hoch danach 632,62), Meta schloss 630,00. Danach kein Trade. Technik: alle 7 Börsen-Bert-Läufe + Kurt grün, keine Lücke im Kontostand (15:31–18:56 alle 5 Min.). Kurt: 20 Sonntagsspiele, 5 Tipps à 100 € (Everton 4,75 / Newcastle 5,75 / Hull 4,25 / Man City 3,90 / Auxerre 4,00, Value +2,2 bis +4,4 %) – alle Außenseiter. Kein Probelauf im Video (lief noch nicht). 61,2 Sek. | Bert 9.891,29 $ (−1,09 %) · Kurt 9.900 € (−1,00 %, 600 € offen in 6 Tipps) → Kurt knapp vorne | Morgen Wochenrückblick – wer gewinnt Woche 2? |
 | 11 | 28.11. (Wochenrückblick Woche 2, Daten 23.–28.11.; gebaut So 29.11. nachts nach Mikas OK) | Hook −76,77 $ = Berts Woche 2: 15 Trades, 6 im Plus. Tage: Mo +20,53 (1) / Di −118,88 (9 Trades) / Mi +35,98 (4) / Do Börse zu / Fr −14,40 (1, Bert 2.0). `woche` SPY Mo–Fr: Freitag zu Freitag +5,5 % (690,68 → 728,86 $), aber fast alles im Sprung übers Wochenende (Mo-Eröffnung 724,29 $) – Mo–Fr nur +0,63 %, Bert handelt nur tagsüber. **Update #8** gezeigt („Bert war diesmal wach“, 2 Lücken Mo/Mi je ca. 20 Min. → 85 statt 70 Min. pro Lauf). Kurt: 91 Spiele in 8 Wettbewerben (22.–28.11.), 31× Value – 31 von 31 beim Außenseiter, 6 Tipps à 100 € offen („Auflösung Montag“). `value`-Szene (Münzwurf) für Neue. **Update #9** gezeigt (46 von 46 seit Start → „wohl ein Fehler in Kurts Rechnung“, Aufschlag bei Außenseitern rausrechnen; Risiko „evtl. viel seltener Tipps“ nur im Bild). `tipps`: 5 Sonntagstipps, „noch nach der alten Rechnung“. Nachrechnung NICHT im Video (zu lang; Datei gepusht, Ergebnis siehe unten). Baukasten: an kurzen Börsentagen zählt die nachbörsliche Kerze (27.11. 19:15) nicht mehr als „Schluss“. Alle 12 Sätze Prüfwert ≥ 0,86. 72,1 Sek. | Bert 9.891,29 $ (−1,09 %) · Kurt 9.900 € (−1,00 %, 600 € offen in 6 Tipps) → Kurt knapp vorne | Trifft Kurt am Sonntag? Schafft Bert 2.0 den ersten Gewinn? Wer gewinnt Woche 3? |
+| 12 | 30.11. | Hook +900 € (Kurt gesamt). Bert: **0 Trades**. SPY-Chart: seitwärts, ganze Tagesspanne < 1 % (728,95–735,73 $, Schluss 732,13 $). **Update #8 geprüft**: kein Lauf ausgefallen, keine Lücke (Kontostand 15:31–21:55 alle 5 Min.) ✓. `checkliste` SPY 19:15 (4/5, Volumen 1,2× statt 1,5×): 23× 4/5, nie 5/5 (fehlend: 12× Volumen, 8× Ausbruch/zu weit gelaufen, 3× Markt-Ampel bei Microsoft-Shorts). Kurt: Auflösung der 6 offenen Tipps – Rayo (+500), Newcastle (+475), Hull (+325) gewonnen; Everton, Man City, Auxerre verloren (je −100) → +1.000 € am Wochenende. Ehrlich eingeordnet: faire Chancen 18–26 %, normal 1–2 Treffer (Summe der fairen Chancen 1,34), 3 = Glück, alle 6 noch alte Rechnung. Erster Lauf neue Rechnung (Update #9): 10 Spiele (PL + La Liga, Mi 2.12.), 2 Tipps Leeds (bei Man City, 5,40, +2,2 %) und Brentford (gg. Arsenal, 4,40, +3,8 %) – wieder Außenseiter; 2× „alte Rechnung: Tipp“ (Hull–Nottingham, Liverpool–Sunderland Unentschieden). Baukasten: `tipps` kann jetzt 6 Zeilen (`"max": 6`), Hook ohne Hintergrund-Chart mit `"symbol": null`. Satz „Unterm Strich +1.000 €“ aus clips.json entfernt (steht im Bild), alle Prüfwerte ≥ 0,92. 74,2 Sek. | Bert 9.891,22 $ (−1,09 %) · Kurt 10.900 € (+9,00 %, 200 € offen in 2 Tipps) → Kurt klar vorne | Hat Kurt nur Glück gehabt? Wann findet Bert seinen nächsten Trade? |
 
 ## Updates (Übersicht)
 - **Update #1** (18.11.): Bert stellt nach jedem Kauf eine Verkaufsorder zum Börsenschluss.
@@ -79,13 +80,18 @@
 - **Wochenanalyse 21.11.** (mit Mika): bei beiden Bots **nichts geändert**. Bert: erst 1 echter Trade, Update #4 läuft erst ab 23.11. – erst eine Woche ohne Pannen abwarten. Kurt: Update #3 erst seit 20.11. – nach einer Woche Daten bewerten.
 
 ## Für die nächsten Folgen merken
-- **Mo 30.11.: Auflösung der 6 offenen Kurt-Tipps** (Rayo Sa 28.11. + 5 Sonntagsspiele) – in Folge 11 versprochen.
-  Kurt wertet Rayo bei seinem Lauf So ~11 Uhr aus, die Sonntagsspiele Mo ~11 Uhr. Alle 6 noch mit der alten Rechnung getippt.
-- **Update #8 prüfen (ab Mo 30.11.):** Lücken in `bert_kontostand.csv` (sonst alle ~5 Min.)? Läufe jetzt bis ~85 Min.?
-  Eine Lücke um 17:40–18:05 wäre ein Rückfall.
-- **Update #9 prüfen (ab Kurts Lauf So 29.11.):** Wie oft steht „alte Rechnung:“ in `kurt_entscheidungen.csv`? Kommt Value
-  jetzt auch bei Favoriten? Wie viele Tipps pro Woche? Erst in der Wochenanalyse Sa 5.12. bewerten (1 Woche Daten), vorher
-  nicht erneut ändern. Kommen kaum noch Tipps: ehrlich zeigen, nicht die Grenze senken, um Content zu haben.
+- **Update #8 weiter beobachten:** Mo 30.11. keine Lücke (15:31–21:55), alle 6 Börsen-Bert-Läufe grün.
+  Bis Fr 4.12. weiter prüfen, in der Wochenanalyse Sa 5.12. bewerten.
+- **Update #9 prüfen:** erster Lauf 30.11.: 10 Spiele, 2 Tipps (Leeds 5,40, Brentford 4,40 – wieder Außenseiter), 2× „alte
+  Rechnung: Tipp“ (Hull 3,0 % / Liverpool–Sunderland Unentschieden 4,0 %). Value bei Favoriten bisher nur unter 2 %
+  (Liverpool +1,7 %, Real Madrid +1,0 %). Erst in der Wochenanalyse Sa 5.12. bewerten, vorher nicht erneut ändern.
+  Kommen kaum noch Tipps: ehrlich zeigen, nicht die Grenze senken, um Content zu haben.
+- **Kurts +1.000 € am Wochenende 28./29.11. ehrlich einordnen:** 3 von 6 Außenseitern getroffen, nach Kurts eigener (alter,
+  wohl zu optimistischer) Rechnung wären ~1,3 Treffer normal gewesen. 7 Tipps sagen nichts über Können. In Folge 12 so gesagt.
+  Nicht als Beweis für die alte Rechnung verkaufen. Mi 2.12. spielen Leeds und Brentford (erste Tipps neue Rechnung).
+- **Gegenprobe 30.11. offen:** Probelauf (Workflow „Probelauf Bert 2.0“) lief bis 22:47 Uhr noch nicht (Zeitplan 22:25,
+  GitHub startet oft verspätet – am 27.11. erst 23:24). Bert echt: 0 Trades. Morgen prüfen, ob `data/trockenlauf/2026-11-30_trades.csv`
+  auch 0 Trades zeigt; sonst Grund suchen.
 - **Probelauf an kurzen Börsentagen:** `trockenlauf.py` (Simulator wie Backtest) kennt keine kurzen Tage. Am 27.11. hätte er
   um 18:00 noch SPY gekauft (+6,92 $) und bis 19:15 (nach Börsenschluss) gehalten – der echte Bert durfte ab 17:45 nichts
   Neues mehr (richtig so). `"vollstaendig"` bleibt dort `false`. Nächster kurzer Tag: Do 24.12. – Probelauf dann nicht als
@@ -119,7 +125,9 @@ Start geplant Mo 30.11. Videos: täglich der Bot mit der meisten Action im Fokus
 Ehrlich bleiben: laut Endtest eher leicht im Minus – Experiment, keine Gewinnversprechen. Content-Idee: eigene Folge „150 Strategien getestet – das kam raus“ (ehrlich, nur echte Zahlen aus
 `forschung/LOG.md`).
 
-## Offene Punkte (Stand 28.11.)
+## Offene Punkte (Stand 30.11.)
+- **30.11.**: kein fehlgeschlagener Lauf (6× Börsen-Bert, Kurt, Chartdaten, Stimme grün). Konto über Nacht 27.→30.11.
+  erneut −0,07 $ ohne Trade (9.891,29 → 9.891,22) – Ursache weiter unklar. Im Video nicht erwähnt.
 - **28.11.**: kein fehlgeschlagener Lauf (Kurt Sa: 3 Montagsspiele, kein Tipp). Woche 23.–28.11.: kein einziger
   fehlgeschlagener Bot-Lauf, nur 3× Forschung am 25.11. Konto über Nacht ohne Trade diese Woche zusammen −0,73 $
   (Konto −77,50 $ vs. Trades −76,77 $) – Ursache weiter unklar.

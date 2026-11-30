@@ -452,56 +452,6 @@
    ]
   },
   {
-   "szene": "s4",
-   "datei": "07.wav",
-   "dauer": 3.602,
-   "text": "Unterm Strich plus tausend Euro an einem Wochenende.",
-   "hash": "17c632e2c753e7a7c50575b7e20c5132f3389013",
-   "pruefung": 0.92,
-   "woerter": [
-    [
-     "Grundterm",
-     0.0,
-     0.46
-    ],
-    [
-     "stich",
-     0.46,
-     0.92
-    ],
-    [
-     "plus",
-     0.92,
-     1.28
-    ],
-    [
-     "1000",
-     1.28,
-     1.8
-    ],
-    [
-     "Euro",
-     1.8,
-     2.22
-    ],
-    [
-     "an",
-     2.22,
-     2.58
-    ],
-    [
-     "einem",
-     2.58,
-     2.84
-    ],
-    [
-     "Wochenende.",
-     2.84,
-     3.44
-    ]
-   ]
-  },
-  {
    "szene": "s5",
    "datei": "08.wav",
    "dauer": 6.746,
