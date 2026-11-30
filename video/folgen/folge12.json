@@ -1,0 +1,112 @@
+{
+ "folge": 12,
+ "titel": "TAG 8 · 30.11.",
+ "datum": "2026-11-30",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+900 €",
+   "farbe": "gruen",
+   "symbol": null,
+   "zeilen": [
+    "Kurt gesamt – nach 3 Treffern.",
+    "Bert heute: 0 Trades."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus neunhundert Euro. Kurt ist nach drei Außenseiter-Treffern im Plus. Aber erst Bert.",
+     "zeig": "+900 €. Kurt ist nach 3 Außenseiter-Treffern im Plus. Aber erst Bert."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "SPY",
+   "sprecher": [
+    {
+     "sag": "Null Trades heute. Der Markt lief seitwärts, die ganze Spanne unter einem Prozent.",
+     "zeig": "0 Trades heute. Der Markt lief seitwärts, die ganze Spanne unter 1 %."
+    },
+    {
+     "sag": "Immerhin: Kein Lauf ausgefallen, keine Lücke. Update acht hält.",
+     "zeig": "Immerhin: Kein Lauf ausgefallen, keine Lücke. Update #8 hält."
+    }
+   ]
+  },
+  {
+   "typ": "checkliste",
+   "symbol": "SPY",
+   "zeit": "19:15",
+   "welche": "knapp",
+   "titel": "Fast – aber nur fast",
+   "sprecher": [
+    {
+     "sag": "Dreiundzwanzigmal hatte Bert vier von fünf Punkten. Fünf von fünf kein einziges Mal.",
+     "zeig": "23-mal hatte Bert 4 von 5 Punkten. 5 von 5 kein einziges Mal."
+    },
+    {
+     "sag": "Meistens fehlte das Volumen. Hier eins Komma zwei statt eins Komma fünf mal so viel wie normal.",
+     "zeig": "Meistens fehlte das Volumen. Hier 1,2× statt 1,5× so viel wie normal."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "titel": "Kurts Wochenende",
+   "von": "2026-11-28",
+   "bis": "2026-11-29",
+   "max": 6,
+   "sprecher": [
+    "Jetzt Kurt. Rayo, Newcastle und Hull gewinnen. Die anderen drei Tipps verlieren.",
+    {
+     "sag": "Unterm Strich plus tausend Euro an einem Wochenende.",
+     "zeig": "Unterm Strich +1.000 € an einem Wochenende."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "Ehrlich: viel Glück",
+   "titel_farbe": "orange",
+   "zeilen": [
+    "Faire Chance je 18–26 %",
+    "Normal wären 1–2 Treffer",
+    {"text": "Es wurden 3", "farbe": "gruen"},
+    {"text": "Alle 6 noch mit der alten Rechnung", "farbe": "orange"}
+   ],
+   "sprecher": [
+    "Aber ehrlich: Nach Kurts eigener Rechnung wären ein bis zwei Treffer normal gewesen. Drei ist Glück.",
+    "Und alle sechs Tipps kamen noch aus der alten Rechnung. Die haben wir gerade erst geändert."
+   ]
+  },
+  {
+   "typ": "kurt",
+   "datum": "2026-11-30",
+   "max": 4,
+   "titel": "Neue Rechnung",
+   "sprecher": [
+    "Heute der erste Lauf mit der neuen Rechnung. Zwei Tipps für Mittwoch: Leeds und Brentford.",
+    "Wieder Außenseiter. Zweimal hätte die alte Rechnung getippt, die neue nicht."
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Zwischenstand: Kurt zieht davon. Plus neun Prozent gegen minus eins Komma eins.",
+     "zeig": "Zwischenstand: Kurt zieht davon. +9 % gegen −1,1 %."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Kurt: Glück oder Können?",
+    "Bert 2.0: wann kommt 5 von 5?"
+   ],
+   "sprecher": [
+    "Hat Kurt nur Glück gehabt? Und wann findet Bert endlich seinen nächsten Trade?"
+   ]
+  }
+ ]
+}

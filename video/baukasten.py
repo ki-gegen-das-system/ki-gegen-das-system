@@ -17,7 +17,8 @@ Szenen-Typen (Feld "typ"):
   trades  – Berts Entscheidungen (Log): optional "datum" (liest data/bert_entscheidungen.csv)
   konto   – Berts Kontoverlauf am Tag:  optional "datum"
   kurt    – Kurts Rechnung (Tabelle):   optional "datum", "max" (Standard 5)
-  tipps   – Kurts Tipps mit Ergebnis:   optional "von", "bis" (Anstoß-Datum JJJJ-MM-TT), "titel"
+  tipps   – Kurts Tipps mit Ergebnis:   optional "von", "bis" (Anstoß-Datum JJJJ-MM-TT), "titel",
+            "max" (Standard 5, höchstens 6 – dann etwas enger)
   value   – Erklärung „Was heißt Value?" (Münzwurf)
   update  – Update-Hinweis:             "nummer", "titel", "punkte": [..]
   stand   – Zwischenstand Bert vs. Kurt in Prozent
@@ -688,22 +689,24 @@ class Tipps(Scene):
                 ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%d")
         if von:
             rows = [r for r in rows if von <= kick(r) <= bis]
-        self.rows = rows[-5:]
+        self.rows = rows[-int(self.s.get("max", 5)):]
         self.kick = {id(r): kick(r) for r in self.rows}
+        # bis 5 Zeilen normal, bei 6 etwas enger (z. B. alle Wochenend-Tipps)
+        self.step, self.half = (128, 0) if len(self.rows) <= 5 else (106, 8)
 
     def draw(self, img, f, t):
         appear(img, self.s.get("titel", "Kurts Tipps"), 64, GREEN, 440, f, 0.0)
         if not self.rows:
             appear(img, "Noch keine Tipps.", 44, GREY, 700, f, 0.1, BOLD)
             return
-        y = 560
+        y = 560 if self.step == 128 else 548
         total = 0.0
         for i, r in enumerate(self.rows):
             a = ease_out(prog(f, 0.08 + i * 0.12, 0.08))
             st = r["status"]
             col = GREEN if st == "gewonnen" else RED if st == "verloren" else YELLOW
             if a > 0:
-                panel(img, (60, y - 52, 1020, y + 60), outline=col, alpha=a, r=20)
+                panel(img, (60, y - 52 + self.half, 1020, y + 60 - self.half), outline=col, alpha=a, r=20)
                 match = f"{team(r['heim'])} – {team(r['gast'])}"
                 T(img, match, fit(match, BLACK, 38, 600), WHITE, 90, y - 18, BLACK, a, anchor="l")
                 tip = r["tipp"] if r["tipp"] == "Unentschieden" else team(r["tipp"])
@@ -719,7 +722,7 @@ class Tipps(Scene):
                     T(img, f"{st} {r['ergebnis']}", 26, col, 990, y + 26, BOLD, a, anchor="r")
             if st != "offen":
                 total += float(r["gewinn_eur"] or 0)
-            y += 128
+            y += self.step
         if any(r["status"] != "offen" for r in self.rows):
             appear(img, f"Summe: {signed(total, 2, ' €')}", 56, GREEN if total >= 0 else RED, 1170, f, 0.6)
 
