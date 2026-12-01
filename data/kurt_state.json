@@ -150,174 +150,10 @@
     "28546d4aefd5efb320c2d2ceee11b66d",
     "0c405290d0f977236962e55ba90c2c04",
     "dc10f5ff4125d724e0fbfe7efe6d86aa",
-    "b8a455b28ca30fd95640228161c7c5c5"
+    "b8a455b28ca30fd95640228161c7c5c5",
+    "0c1ccc010b185ada698661a21316696c"
   ],
   "kandidaten": {
-    "2aa9aa95157eb36fed45135c995cdd80": {
-      "liga": "Bundesliga",
-      "liga_key": "soccer_germany_bundesliga",
-      "heim": "SC Freiburg",
-      "gast": "RB Leipzig",
-      "anstoss": "2026-11-29T14:30:00Z",
-      "tipp": "Draw",
-      "quote": 3.95,
-      "fair": 0.2490218202906473,
-      "value": 0.9836361901480568
-    },
-    "98dc79e39433bb4c59bf9753e35a5cdf": {
-      "liga": "Bundesliga",
-      "liga_key": "soccer_germany_bundesliga",
-      "heim": "TSG Hoffenheim",
-      "gast": "Augsburg",
-      "anstoss": "2026-11-29T16:30:00Z",
-      "tipp": "Augsburg",
-      "quote": 4.26,
-      "fair": 0.23444223924435137,
-      "value": 0.9987239391809368
-    },
-    "98415e21c147d701bd81e70b1af0f3a7": {
-      "liga": "Bundesliga",
-      "liga_key": "soccer_germany_bundesliga",
-      "heim": "Borussia Dortmund",
-      "gast": "Bayer Leverkusen",
-      "anstoss": "2026-11-29T18:30:00Z",
-      "tipp": "Draw",
-      "quote": 4.1,
-      "fair": 0.24307330677736416,
-      "value": 0.996600557787193
-    },
-    "56ea91809ff11d3a67557a21b3371cb9": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Fulham",
-      "gast": "Bournemouth",
-      "anstoss": "2026-11-29T14:05:00Z",
-      "tipp": "Draw",
-      "quote": 3.65,
-      "fair": 0.272581670707,
-      "value": 0.99492309808055
-    },
-    "09bb0ba9a9025d64fed410375c0c8f80": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Sunderland",
-      "gast": "Tottenham Hotspur",
-      "anstoss": "2026-11-29T14:05:00Z",
-      "tipp": "Sunderland",
-      "quote": 3.9,
-      "fair": 0.25774541437959336,
-      "value": 1.0052071160804141
-    },
-    "1ab9541320cecbe9f043565fd4a141e0": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Valencia",
-      "gast": "CA Osasuna",
-      "anstoss": "2026-11-29T13:00:00Z",
-      "tipp": "CA Osasuna",
-      "quote": 3.81,
-      "fair": 0.2654116580613545,
-      "value": 1.0112184172137608
-    },
-    "69fc06d019491be2aa1bf69b8f8041e3": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Deportivo La Coruña",
-      "gast": "Barcelona",
-      "anstoss": "2026-11-29T15:15:00Z",
-      "tipp": "Barcelona",
-      "quote": 1.26,
-      "fair": 0.7711689154117649,
-      "value": 0.9716728334188238
-    },
-    "20c78c2ef75c4a6d7f4af81dd32e97cd": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Celta Vigo",
-      "gast": "Villarreal",
-      "anstoss": "2026-11-29T17:30:00Z",
-      "tipp": "Villarreal",
-      "quote": 2.63,
-      "fair": 0.37872615109106644,
-      "value": 0.9960497773695047
-    },
-    "f892ea6d5eca105c36ca9468b12857f2": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Real Sociedad",
-      "gast": "Sevilla",
-      "anstoss": "2026-11-29T20:00:00Z",
-      "tipp": "Draw",
-      "quote": 3.78,
-      "fair": 0.2628605212332683,
-      "value": 0.9936127702617541
-    },
-    "d3d47b94324eb7cde85bd93993437d1c": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Udinese",
-      "gast": "Fiorentina",
-      "anstoss": "2026-11-29T11:30:00Z",
-      "tipp": "Draw",
-      "quote": 3.7,
-      "fair": 0.26614244653723024,
-      "value": 0.9847270521877519
-    },
-    "dc63586a1b1d938a461d71bf5b36d982": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Sassuolo",
-      "gast": "Napoli",
-      "anstoss": "2026-11-29T14:00:00Z",
-      "tipp": "Draw",
-      "quote": 4.47,
-      "fair": 0.22516698958589676,
-      "value": 1.0064964434489585
-    },
-    "c979bd4559d2d81a8e2fe8f2d4aec376": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "AS Roma",
-      "gast": "Monza",
-      "anstoss": "2026-11-29T17:00:00Z",
-      "tipp": "AS Roma",
-      "quote": 1.22,
-      "fair": 0.7911491597838264,
-      "value": 0.9652019749362681
-    },
-    "3876ad367184af2f8fc04a544fc894aa": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Como",
-      "gast": "Juventus",
-      "anstoss": "2026-11-29T19:45:00Z",
-      "tipp": "Draw",
-      "quote": 3.8,
-      "fair": 0.26556163058405113,
-      "value": 1.0091341962193943
-    },
-    "71c08940a73e9f42d503449f052a1bdf": {
-      "liga": "Ligue 1",
-      "liga_key": "soccer_france_ligue_one",
-      "heim": "Toulouse",
-      "gast": "Rennes",
-      "anstoss": "2026-11-29T16:15:00Z",
-      "tipp": "Draw",
-      "quote": 3.75,
-      "fair": 0.26455946911263384,
-      "value": 0.9920980091723769
-    },
-    "ca8aa566e27e1d05b47e8151b2066f9a": {
-      "liga": "Ligue 1",
-      "liga_key": "soccer_france_ligue_one",
-      "heim": "Lyon",
-      "gast": "AS Monaco",
-      "anstoss": "2026-11-29T19:45:00Z",
-      "tipp": "Draw",
-      "quote": 3.6,
-      "fair": 0.2815803663803524,
-      "value": 1.0136893189692686
-    },
     "b648a7246af1d3a839b0fcd212849a7c": {
       "liga": "La Liga",
       "liga_key": "soccer_spain_la_liga",
@@ -449,6 +285,17 @@
       "quote": 1.44,
       "fair": 0.7016865219221063,
       "value": 1.010428591567833
+    },
+    "0c1ccc010b185ada698661a21316696c": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Tottenham Hotspur",
+      "gast": "Fulham",
+      "anstoss": "2026-12-03T20:00:00Z",
+      "tipp": "Tottenham Hotspur",
+      "quote": 1.77,
+      "fair": 0.5647671839139426,
+      "value": 0.9996379155276786
     }
   },
   "notfall_wochenenden": [
