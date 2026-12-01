@@ -1,0 +1,122 @@
+{
+ "folge": 13,
+ "titel": "TAG 9 · 01.12.",
+ "datum": "2026-12-01",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+8,56 $",
+   "farbe": "gruen",
+   "symbol": "META",
+   "zeilen": [
+    "Erster Gewinn für Bert 2.0.",
+    "Aber: 2× über 30 Min. blind."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus acht Dollar sechsundfünfzig. Bert zwei Punkt null macht seinen ersten Gewinn. Aber nicht alles lief rund.",
+     "zeig": "+8,56 Dollar. Bert 2.0 macht seinen ersten Gewinn. Aber nicht alles lief rund."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "META",
+   "sprecher": [
+    {
+     "sag": "Wieder Meta. Um siebzehn Uhr zwanzig bricht der Kurs über den Kasten, Bert kauft vier Aktien.",
+     "zeig": "Wieder Meta. Um 17:20 Uhr bricht der Kurs über den Kasten, Bert kauft 4 Aktien."
+    },
+    {
+     "sag": "Sein Gewinnziel verpasst er um siebenundsechzig Cent. Um einundzwanzig Uhr fünfundvierzig verkauft er, wie geplant.",
+     "zeig": "Sein Gewinnziel verpasst er um 67 Cent. Um 21:45 Uhr verkauft er, wie geplant."
+    }
+   ],
+   "linien": [
+    {
+     "preis": 653.19,
+     "text": "Ziel 653,19"
+    },
+    {
+     "preis": 646.06,
+     "text": "Stop 646,06"
+    }
+   ]
+  },
+  {
+   "typ": "checkliste",
+   "symbol": "META",
+   "sprecher": [
+    {
+     "sag": "Alle fünf Punkte passten. Zwanzig Minuten vorher war Meta noch zu heiß, der RSI stand bei siebzig.",
+     "zeig": "Alle 5 Punkte passten. 20 Minuten vorher war Meta noch zu heiß, der RSI stand bei 70."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "Problem: Bert war blind",
+   "titel_farbe": "orange",
+   "zeilen": [
+    "GitHub hat Bert nur 3× gestartet",
+    {
+     "text": "17:35–18:22 Uhr: 47 Min. blind",
+     "farbe": "rot"
+    },
+    {
+     "text": "19:45–20:23 Uhr: 38 Min. blind",
+     "farbe": "rot"
+    },
+    {
+     "text": "Update #8 reicht nicht",
+     "farbe": "orange"
+    }
+   ],
+   "sprecher": [
+    "Jetzt das Problem. GitHub hat Bert heute nur dreimal gestartet. Zweimal war er über eine halbe Stunde blind.",
+    {
+     "sag": "Update acht reicht also nicht. Daran müssen wir ran.",
+     "zeig": "Update #8 reicht also nicht. Daran müssen wir ran."
+    }
+   ]
+  },
+  {
+   "typ": "konto",
+   "sprecher": [
+    {
+     "sag": "Berts Konto heute: plus acht sechsundfünfzig. Gesamt noch minus ein Prozent.",
+     "zeig": "Berts Konto heute: +8,56 Dollar. Gesamt noch −1 %."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "titel": "Kurts Tipps für Mittwoch",
+   "von": "2026-12-02",
+   "bis": "2026-12-02",
+   "sprecher": [
+    "Kurt hat heute nur ein Spiel geprüft. Kein Value, kein Tipp.",
+    "Aber morgen Abend spielen Leeds und Brentford. Die ersten Tipps mit der neuen Rechnung."
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Zwischenstand: Kurt plus neun Prozent, Bert minus eins.",
+     "zeig": "Zwischenstand: Kurt +9 %, Bert −1 %."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Kurt: trifft die neue Rechnung?",
+    "Bert: wie bleibt er wach?"
+   ],
+   "sprecher": [
+    "Trifft Kurt auch mit der neuen Rechnung? Und wie bleibt Bert endlich wach?"
+   ]
+  }
+ ]
+}

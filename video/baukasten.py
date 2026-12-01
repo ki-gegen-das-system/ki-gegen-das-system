@@ -649,7 +649,7 @@ class Kurt(Scene):
     def draw(self, img, f, t):
         appear(img, self.s.get("titel", "Kurts Rechnung"), 64, GREEN, 440, f, 0.0)
         ligen = f"{self.ligen} Liga" if self.ligen == 1 else f"{self.ligen} Ligen"
-        appear(img, f"{self.total} Spiele geprüft · {ligen} · {de_date(self.day)}", 30, GREY, 500, f, 0.03, SEMI)
+        appear(img, f"{self.total} {'Spiel' if self.total == 1 else 'Spiele'} geprüft · {ligen} · {de_date(self.day)}", 30, GREY, 500, f, 0.03, SEMI)
         y = 580
         for i, r in enumerate(self.rows):
             a = ease_out(prog(f, 0.08 + i * 0.1, 0.08))

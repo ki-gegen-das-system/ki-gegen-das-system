@@ -1,0 +1,12 @@
+# folge13 – automatisch aus video/folgen/folge13.json erzeugt
+s1|Plus acht Dollar sechsundfünfzig. Bert zwei Punkt null macht seinen ersten Gewinn. Aber nicht alles lief rund.
+s2|Wieder Meta. Um siebzehn Uhr zwanzig bricht der Kurs über den Kasten, Bert kauft vier Aktien.
+s2|Sein Gewinnziel verpasst er um siebenundsechzig Cent. Um einundzwanzig Uhr fünfundvierzig verkauft er, wie geplant.
+s3|Alle fünf Punkte passten. Zwanzig Minuten vorher war Meta noch zu heiß, der RSI stand bei siebzig.
+s4|Jetzt das Problem. GitHub hat Bert heute nur dreimal gestartet. Zweimal war er über eine halbe Stunde blind.
+s4|Update acht reicht also nicht. Daran müssen wir ran.
+s5|Berts Konto heute: plus acht sechsundfünfzig. Gesamt noch minus ein Prozent.
+s6|Kurt hat heute nur ein Spiel geprüft. Kein Value, kein Tipp.
+s6|Aber morgen Abend spielen Leeds und Brentford. Die ersten Tipps mit der neuen Rechnung.
+s7|Zwischenstand: Kurt plus neun Prozent, Bert minus eins.
+s8|Trifft Kurt auch mit der neuen Rechnung? Und wie bleibt Bert endlich wach?
