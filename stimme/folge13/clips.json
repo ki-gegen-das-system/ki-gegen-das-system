@@ -4,90 +4,90 @@
   {
    "szene": "s1",
    "datei": "01.wav",
-   "dauer": 7.062,
-   "text": "Plus acht Dollar sechsundfünfzig. Bert zwei Punkt null macht seinen ersten Gewinn. Aber nicht alles lief rund.",
-   "hash": "b058abf82502d28c5c9ae1ff602526075cb65120",
-   "pruefung": 0.96,
+   "dauer": 6.616,
+   "text": "Plus acht Dollar sechzig. Bert zwei Punkt null macht seinen ersten Gewinn. Aber nicht alles lief rund.",
+   "hash": "214b8763c020542c4fcc4d4869aae8cab79d0139",
+   "pruefung": 0.89,
    "woerter": [
     [
-     "plus",
+     "Plus",
      0.0,
-     0.16
+     0.2
     ],
     [
      "8",
-     0.16,
-     0.64
+     0.2,
+     0.68
     ],
     [
-     "Dollar",
-     0.64,
-     1.02
+     ",60",
+     0.68,
+     1.46
     ],
     [
-     "56.",
-     1.02,
-     1.78
+     "Dollar.",
+     1.46,
+     1.46
     ],
     [
-     "Wert",
-     2.4,
-     2.58
+     "Bert",
+     1.9,
+     2.26
     ],
     [
      "2",
-     2.58,
-     3.0
+     2.26,
+     2.7
     ],
     [
-     ".0",
-     3.0,
-     3.72
+     ",0",
+     2.7,
+     3.36
     ],
     [
      "macht",
-     3.72,
-     4.22
+     3.36,
+     3.82
     ],
     [
      "seinen",
-     4.22,
-     4.48
+     3.82,
+     4.08
     ],
     [
      "ersten",
-     4.48,
-     4.82
+     4.08,
+     4.42
     ],
     [
      "Gewinn,",
-     4.82,
-     5.3
+     4.42,
+     4.9
     ],
     [
      "aber",
-     5.56,
-     5.74
+     5.22,
+     5.4
     ],
     [
      "nicht",
-     5.74,
-     5.96
+     5.4,
+     5.6
     ],
     [
      "alles",
-     5.96,
-     6.28
+     5.6,
+     5.9
     ],
     [
      "lief",
-     6.28,
-     6.72
+     5.9,
+     6.28
     ],
     [
      "rund.",
-     6.72,
-     6.9
+     6.28,
+     6.46
     ]
    ]
   },
@@ -519,65 +519,60 @@
   {
    "szene": "s5",
    "datei": "07.wav",
-   "dauer": 5.3,
-   "text": "Berts Konto heute: plus acht sechsundfünfzig. Gesamt noch minus ein Prozent.",
-   "hash": "d30487395db5bade46df84baf365f49b9951cec0",
-   "pruefung": 0.95,
+   "dauer": 5.7,
+   "text": "Berts Konto heute: plus acht Dollar sechzig. Gesamt noch minus ein Prozent.",
+   "hash": "2f464b6cc5648370b797b785f028647a8d86b1a0",
+   "pruefung": 0.88,
    "woerter": [
     [
-     "der",
+     "Wertskonto",
      0.0,
-     0.0
-    ],
-    [
-     "Werts",
-     0.0,
-     0.5
-    ],
-    [
-     "-Konto",
-     0.5,
-     0.74
+     0.7
     ],
     [
      "heute",
-     0.74,
-     1.12
+     0.7,
+     1.04
     ],
     [
      "plus",
-     1.12,
+     1.04,
      1.74
     ],
     [
      "8",
      1.74,
-     2.16
+     2.22
     ],
     [
-     ",56.",
-     2.16,
-     2.88
+     ",60",
+     2.22,
+     3.08
+    ],
+    [
+     "$.",
+     3.08,
+     3.26
     ],
     [
      "Gesamt",
-     3.42,
-     3.82
+     3.52,
+     4.24
     ],
     [
      "noch",
-     3.82,
-     4.1
+     4.24,
+     4.54
     ],
     [
      "minus",
-     4.1,
-     4.4
+     4.54,
+     4.82
     ],
     [
      "1%.",
-     4.4,
-     5.08
+     4.82,
+     5.48
     ]
    ]
   },
