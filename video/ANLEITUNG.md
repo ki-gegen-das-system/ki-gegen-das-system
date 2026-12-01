@@ -8,7 +8,8 @@ Mika will ehrliches, kritisches Feedback.
 - **Börsen-Bert** (blau, `bert.py`): Daytrading mit US-Aktien auf Alpaca-Demokonto, 10.000 $ Spielgeld
   (das Demokonto hat 100.000 $, Bert nutzt nur 10.000 $ – im Video immer 10.000 sagen).
   8 Aktien: SPY (S&P 500), QQQ (Nasdaq 100), Apple, Microsoft, Nvidia, Amazon, Meta, Tesla.
-  US-Börse: 15:30–22:00 Uhr deutsche Zeit. Prüft alle 5 Minuten (Läufe bis 85 Min., Update #4 + #8).
+  US-Börse: 15:30–22:00 Uhr deutsche Zeit. Prüft alle 5 Minuten (Läufe je 85 Min., Update #4 + #8). Seit Update #10 (2.12.) „Staffellauf“: jeder Lauf meldet
+  selbst den nächsten an, solange die Börse offen ist (`staffel.py`) – für Zuschauer: „Bert weckt sich jetzt selbst.“
   **Bert 1.0 (bis Mi 25.11.):** Kauf, wenn die schnelle Linie (EMA 9) die langsame (EMA 21) nach oben kreuzt
   und RSI < 70; Verkauf bei Gegen-Kreuzung, −1,5 %, +3 %, vor Börsenschluss alles.
   **Bert 2.0 (Update #7, ab dem ersten US-Handelstag ab 26.11. = Fr 27.11.):** handelt nur, wenn ALLE 5 Punkte
@@ -140,6 +141,9 @@ nachprüfbar ist. Im Video immer klar sagen/zeigen: **Nachrechnung, keine echten
 ## Technik-Hinweise
 - GitHub nur über REST (`gh api …`), nicht GraphQL.
 - Fehlgeschlagene Läufe = `conclusion: failure`. Ein „cancelled“ Börsen-Bert-Lauf ist normal (GitHub ersetzt einen
-  wartenden Lauf durch einen neueren) und kein Fehler. Lücken prüfen: Zeiten in `bert_kontostand.csv` (alle ~5 Min.).
+  wartenden Lauf durch einen neueren) und kein Fehler – mit der Staffel (Update #10) gibt es davon mehr. Lücken prüfen: Zeiten
+  in `bert_kontostand.csv` (alle ~5 Min.). Schlägt nur das Anmelden des Folgelaufs fehl, bleibt der Lauf grün – im Log steht
+  dann „ACHTUNG: Folgelauf …“. Staffel-Technik-Test ohne Börse: Workflow „Börsen-Bert“ per Hand mit `staffel_test`
+  (`gh api -X POST …/workflows/bert.yml/dispatches -f ref=main -F 'inputs[staffel_test]=true'`).
 - Format 1080×1920, 30 fps. Inhalt zwischen y=390 und y=1215, Untertitel bei y≈1330, darunter TikTok-Beschreibung.
 - Alte Werkzeuge (Folge 1–3): `video/folge1.py` bis `folge3.py`, `video/mix.py` – nur noch als Bausteine.

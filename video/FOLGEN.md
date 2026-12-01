@@ -78,14 +78,27 @@
   dass Kurt deutlich seltener tippt. Gilt ab Kurts Lauf So 29.11. für alle noch nicht geprüften Spiele (praktisch
   ab Di 1.12., Champions League – die Spiele bis Mo 30.11. hat er schon mit der alten Rechnung geprüft).
   Die 6 offenen Tipps laufen unverändert weiter.
+- **Update #10** (1.12. abends, Bert, Mikas OK „Ja ändere den Vorschlag“): Grund = am Di 1.12. hat GitHub Bert in der ganzen
+  Börsenzeit nur 3× gestartet (Start 16:13, Lücken 17:35–18:22 und 19:45–20:23) – Update #8 reicht nicht. **Staffellauf**
+  (`staffel.py`, `.github/workflows/bert.yml`): (1) Jeder Lauf meldet ganz am Anfang selbst seinen Nachfolger an, solange die
+  Börse offen ist oder in ≤ 3 Std. 45 Min. öffnet. Der wartet in der Warteschlange und startet direkt, wenn der Lauf fertig ist
+  → keine Abhängigkeit mehr vom GitHub-Zeitplan. Nach Börsenschluss meldet niemand mehr an → Staffel endet von selbst.
+  (2) Zeitplan beginnt 2 Std. früher (11:07 statt 13:07 UTC = 12:07 deutsche Zeit, 7 statt 4 Chancen vor Börsenbeginn);
+  ein früher Lauf schläft bis 3 Min. vor Börsenbeginn. Zeitplan (alle 30 Min.) bleibt als Ersatz. (3) Klappt das Anmelden
+  nicht, handelt Bert trotzdem (Schritt darf scheitern). Läufe weiter 85 Min. (Speichern wie bisher). Handelsregeln unverändert.
+  Getestet: 14 Fälle mit nachgestellter Börsenuhr (offen / öffnet in 203 Min. / nach Schluss / Uhr nicht erreichbar / GitHub
+  lehnt ab) ✓; auf GitHub 1.12. 23:31 Uhr Technik-Test (`staffel_test`): Lauf meldete Nachfolger an (`github-actions[bot]`),
+  der wartete, startete danach und meldete nach Börsenschluss niemanden mehr an („Börse öffnet erst in 16,0 Std.“), beide grün,
+  keine neuen Daten ✓. Ehrlich: den allerersten Start am Morgen kann nur der GitHub-Zeitplan auslösen – fällt der stundenlang
+  aus, startet Bert weiter zu spät. Erster echter Einsatz: Mi 2.12.
 - **Wochenanalyse 21.11.** (mit Mika): bei beiden Bots **nichts geändert**. Bert: erst 1 echter Trade, Update #4 läuft erst ab 23.11. – erst eine Woche ohne Pannen abwarten. Kurt: Update #3 erst seit 20.11. – nach einer Woche Daten bewerten.
 
 ## Für die nächsten Folgen merken
-- **Update #8 reicht nicht (1.12.):** Mo 30.11. lückenlos, aber Di 1.12. hat GitHub Bert nur 3× in der Börsenzeit gestartet
-  (15:13, 17:22, 19:22 UTC; plus 21:34 UTC nach Schluss) statt alle 30 Min. → Start 16:13, Lücken 17:35–18:22 (47 Min.) und
-  19:45–20:23 (38 Min.). Im Video gezeigt („Daran müssen wir ran“). **Vorschlag an Mika (Update #10, nur mit OK):** Läufe deutlich
-  länger wach (GitHub erlaubt bis 6 Std. pro Lauf, z. B. 2 Läufe à ~3,5 Std.) und/oder jeder Lauf startet am Ende selbst den
-  nächsten. Bis dahin jeden Tag Lücken prüfen und in der Wochenanalyse Sa 5.12. bewerten.
+- **Update #10 prüfen (ab Mi 2.12.):** Kontostand ohne Lücken 15:31–21:55? Erster Lauf pünktlich vor 15:30? Im Actions-Log
+  steht in jedem Lauf „nächster Lauf angemeldet“ bzw. abends „die Staffel endet hier“; „ACHTUNG: Folgelauf …“ = Anmelden
+  fehlgeschlagen (Lauf bleibt trotzdem grün!). Mehr „cancelled“-Läufe sind normal. In **Folge 14** die `update`-Szene #10
+  zeigen (einfach: „Jeder Lauf weckt jetzt selbst den nächsten – wie ein Staffellauf“) und sagen, ob es geklappt hat.
+  In der Wochenanalyse Sa 5.12. zusammen mit Update #8 bewerten.
 - **Update #9 prüfen:** erster Lauf 30.11.: 10 Spiele, 2 Tipps (Leeds 5,40, Brentford 4,40 – wieder Außenseiter), 2× „alte
   Rechnung: Tipp“ (Hull 3,0 % / Liverpool–Sunderland Unentschieden 4,0 %). Value bei Favoriten bisher nur unter 2 %
   (Liverpool +1,7 %, Real Madrid +1,0 %). Erst in der Wochenanalyse Sa 5.12. bewerten, vorher nicht erneut ändern.
@@ -130,6 +143,7 @@ Ehrlich bleiben: laut Endtest eher leicht im Minus – Experiment, keine Gewinnv
 `forschung/LOG.md`).
 
 ## Offene Punkte (Stand 1.12.)
+- **1.12. abends**: Update #10 (Staffellauf) mit Mikas OK gebaut und getestet (siehe Updates).
 - **1.12.**: kein fehlgeschlagener Lauf (4× Börsen-Bert, Kurt, Chartdaten, 2× Stimme grün), aber nur 3 Bert-Starts in der
   Börsenzeit → Lücken (siehe oben). Konto über Nacht 30.11.→1.12. diesmal unverändert (9.891,22 $). Der Verkauf um 21:45
   wurde erst im Lauf 22:34 ins Logbuch geschrieben (Ausführung 650,39 $); das ist normal, wenn der Lauf direkt nach dem
