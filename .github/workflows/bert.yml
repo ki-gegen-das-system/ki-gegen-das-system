@@ -2,20 +2,30 @@ name: Börsen-Bert
 
 on:
   schedule:
-    # Mo–Fr zwischen 13:00 und 21:59 UTC (deckt US-Börsenzeiten ab).
-    # GitHub startet die Läufe nur ungefähr stündlich und oft verspätet.
-    # Darum bleibt jeder Lauf bis zu 85 Minuten wach (prüft alle 5 Minuten) und wartet vor
+    # Mo–Fr zwischen 11:00 und 21:59 UTC (deckt US-Börsenzeiten ab, Sommer- und Winterzeit).
+    # GitHub startet die Läufe nur „nach bestem Bemühen“ – oft verspätet, manchmal gar nicht.
+    # Jeder Lauf bleibt bis zu 85 Minuten wach (prüft alle 5 Minuten) und wartet vor
     # Börsenbeginn auf den Start (Update #4). Der nächste Lauf wartet, bis der alte fertig ist.
     # Update #8 (28.11., mit Mikas OK): 85 statt 70 Minuten – am 23.11. und 25.11. hat GitHub einen
-    # Start verschluckt (Lücken 17:45–18:03 und 17:42–18:05 Uhr). Mit 15 Minuten länger wach wären
-    # beide Lücken fast zu gewesen.
-    # Kommen zwei neue Läufe, während einer noch läuft, bricht GitHub den älteren wartenden
-    # ab („cancelled“) – das ist normal und kein Fehler.
-    - cron: "7,37 13-21 * * 1-5"
-  workflow_dispatch: {}   # erlaubt "Run workflow" per Hand
+    # Start verschluckt (Lücken 17:45–18:03 und 17:42–18:05 Uhr).
+    # Update #10 (1.12., mit Mikas OK): Staffellauf (staffel.py). Am 1.12. kamen nur 3 Starts in der
+    # ganzen Börsenzeit (Lücken 17:35–18:22 und 19:45–20:23 Uhr). Jetzt meldet jeder Lauf zu Beginn
+    # selbst seinen Nachfolger an, solange die Börse offen ist. Der Zeitplan beginnt 2 Std. früher
+    # (mehr Chancen für einen pünktlichen Start; ein früher Lauf schläft bis kurz vor Börsenbeginn)
+    # und bleibt als Ersatz, falls die Staffel einmal reißt.
+    # Kommen neue Läufe, während einer noch läuft, bricht GitHub den älteren wartenden
+    # ab („cancelled“) – das ist normal und kein Fehler (mit der Staffel passiert das öfter).
+    - cron: "7,37 11-21 * * 1-5"
+  workflow_dispatch:      # erlaubt "Run workflow" per Hand
+    inputs:
+      staffel_test:
+        description: "Nur Technik-Test (Update #10): meldet genau einen Folgelauf an"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  actions: write          # Update #10: Bert darf seinen nächsten Lauf selbst anmelden
 
 concurrency:
   group: boersen-bert     # eigene Gruppe: Berts Läufe kommen Kurt nicht in die Quere
@@ -24,11 +34,31 @@ concurrency:
 jobs:
   handeln:
     runs-on: ubuntu-latest
-    timeout-minutes: 105
+    timeout-minutes: 340  # Warten vor Börsenbeginn (max. 230) + Handeln (max. 95) + Speichern
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main   # immer den neuesten Stand holen (nicht den vom Zeitpunkt, als der Lauf geplant wurde)
+
+      - name: "Nächsten Lauf anmelden (Staffel, Update #10)"
+        continue-on-error: true   # klappt das nicht, handelt Bert trotzdem (der Zeitplan springt ein)
+        timeout-minutes: 5
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          STAFFEL_TEST: ${{ inputs.staffel_test }}
+        run: python3 -u staffel.py anmelden
+
+      - name: "Auf den Börsenstart warten (Update #10)"
+        continue-on-error: true
+        timeout-minutes: 230
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: |
+          python3 -u staffel.py warten
+          git pull -q --ff-only || true   # nach langem Warten den neuesten Stand holen
 
       - name: Bert handelt
         timeout-minutes: 95
