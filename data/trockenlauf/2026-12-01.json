@@ -1,0 +1,25 @@
+{
+ "datum": "2026-12-01",
+ "vollstaendig": true,
+ "stand_kerze_ny": "15:55",
+ "hinweis": "PROBELAUF – keine echten Trades. So hätte Bert 2.0 nach seinen Regeln (strategie.py) mit den echten Kursen gehandelt. Simulator wie im Backtest (backtest.py), 0,02 % Kursabweichung je Kauf/Verkauf.",
+ "trades": [
+  {
+   "tag": "2026-12-01",
+   "symbol": "META",
+   "seite": "long",
+   "ein": "11:20",
+   "aus": "15:45",
+   "einstieg": 648.46,
+   "ausstieg": 649.28,
+   "stueck": 4,
+   "gewinn": 3.28,
+   "grund": "Börsenschluss",
+   "ein_berlin": "2026-12-01 17:20",
+   "aus_berlin": "2026-12-01 21:45"
+  }
+ ],
+ "summe_usd": 3.28,
+ "checklisten_erfuellt": 2,
+ "checklisten_knapp": 60
+}
