@@ -5,7 +5,7 @@
  "szenen": [
   {
    "typ": "hook",
-   "gross": "+8,56 $",
+   "gross": "+8,60 $",
    "farbe": "gruen",
    "symbol": "META",
    "zeilen": [
@@ -14,8 +14,8 @@
    ],
    "sprecher": [
     {
-     "sag": "Plus acht Dollar sechsundfünfzig. Bert zwei Punkt null macht seinen ersten Gewinn. Aber nicht alles lief rund.",
-     "zeig": "+8,56 Dollar. Bert 2.0 macht seinen ersten Gewinn. Aber nicht alles lief rund."
+     "sag": "Plus acht Dollar sechzig. Bert zwei Punkt null macht seinen ersten Gewinn. Aber nicht alles lief rund.",
+     "zeig": "+8,60 Dollar. Bert 2.0 macht seinen ersten Gewinn. Aber nicht alles lief rund."
     }
    ]
   },
@@ -84,8 +84,8 @@
    "typ": "konto",
    "sprecher": [
     {
-     "sag": "Berts Konto heute: plus acht sechsundfünfzig. Gesamt noch minus ein Prozent.",
-     "zeig": "Berts Konto heute: +8,56 Dollar. Gesamt noch −1 %."
+     "sag": "Berts Konto heute: plus acht Dollar sechzig. Gesamt noch minus ein Prozent.",
+     "zeig": "Berts Konto heute: +8,60 Dollar. Gesamt noch −1 %."
     }
    ]
   },
