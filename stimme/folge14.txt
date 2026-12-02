@@ -1,0 +1,12 @@
+# folge14 – automatisch aus video/folgen/folge14.json erzeugt
+s1|Null Lücken. Zum ersten Mal war Bert den ganzen Börsentag wach. Gehandelt hat er trotzdem nicht.
+s2|Update zehn: Jeder Lauf weckt jetzt selbst den nächsten. Wie ein Staffellauf.
+s2|Heute hat das geklappt. Bis Börsenschluss alle fünf Minuten wach, kein Lauf ist ausgefallen.
+s3|Der Markt lief wieder seitwärts. Der S und P fünfhundert schließt fast genau wie gestern.
+s3|Ab etwa achtzehn Uhr lag er über seinem Tagesdurchschnitt. Das heißt für Bert: nur Käufe erlaubt.
+s4|Spannendster Moment: zwanzig Uhr zehn. Meta fällt unter den Kasten, mit zwei Komma vier mal so viel Volumen wie normal.
+s4|Aber die Ampel war grün. Also kein Short. Bis zum Schluss stieg Meta wieder auf sechshundertsechsundvierzig Dollar.
+s5|Kurt hat vier Spiele für Freitag geprüft. Mit der neuen Rechnung liegt der beste Wert jetzt beim Favoriten.
+s5|Aber überall unter zwei Prozent Value. Also kein Tipp.
+s6|Zwischenstand: Kurt plus neun Prozent, Bert minus eins.
+s7|Heute Abend spielen Leeds und Brentford, Kurts erste Tipps mit der neuen Rechnung. Treffen sie?

@@ -1,0 +1,108 @@
+{
+ "folge": 14,
+ "titel": "TAG 10 · 02.12.",
+ "datum": "2026-12-02",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "0 Lücken",
+   "farbe": "gruen",
+   "symbol": "SPY",
+   "zeilen": [
+    "Bert war den ganzen Tag wach.",
+    "Gehandelt hat er trotzdem nicht."
+   ],
+   "sprecher": [
+    "Null Lücken. Zum ersten Mal war Bert den ganzen Börsentag wach. Gehandelt hat er trotzdem nicht."
+   ]
+  },
+  {
+   "typ": "update",
+   "nummer": 10,
+   "titel": "Bert weckt sich selbst",
+   "punkte": [
+    "Jeder Lauf meldet den nächsten an",
+    "Wie ein Staffellauf",
+    "Heute: 15:27–21:55 Uhr alle 5 Min. wach",
+    "0 Lücken · 0 Fehler"
+   ],
+   "sprecher": [
+    {
+     "sag": "Update zehn: Jeder Lauf weckt jetzt selbst den nächsten. Wie ein Staffellauf.",
+     "zeig": "Update #10: Jeder Lauf weckt jetzt selbst den nächsten. Wie ein Staffellauf."
+    },
+    "Heute hat das geklappt. Bis Börsenschluss alle fünf Minuten wach, kein Lauf ist ausgefallen."
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "SPY",
+   "pfeile": false,
+   "markierungen": [
+    {
+     "zeit": "20:00",
+     "text": "Ampel grün"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Der Markt lief wieder seitwärts. Der S und P fünfhundert schließt fast genau wie gestern.",
+     "zeig": "Der Markt lief wieder seitwärts. Der S&P 500 schließt fast genau wie gestern."
+    },
+    {
+     "sag": "Ab etwa achtzehn Uhr lag er über seinem Tagesdurchschnitt. Das heißt für Bert: nur Käufe erlaubt.",
+     "zeig": "Ab etwa 18 Uhr lag er über seinem Tagesdurchschnitt. Das heißt für Bert: nur Käufe erlaubt."
+    }
+   ]
+  },
+  {
+   "typ": "checkliste",
+   "symbol": "META",
+   "zeit": "20:10",
+   "welche": "knapp",
+   "titel": "Fast: Short auf Meta",
+   "sprecher": [
+    {
+     "sag": "Spannendster Moment: zwanzig Uhr zehn. Meta fällt unter den Kasten, mit zwei Komma vier mal so viel Volumen wie normal.",
+     "zeig": "Spannendster Moment: 20:10 Uhr. Meta fällt unter den Kasten, mit 2,4× so viel Volumen wie normal."
+    },
+    {
+     "sag": "Aber die Ampel war grün. Also kein Short. Bis zum Schluss stieg Meta wieder auf sechshundertsechsundvierzig Dollar.",
+     "zeig": "Aber die Ampel war grün. Also kein Short. Bis zum Schluss stieg Meta wieder auf 646 Dollar."
+    }
+   ]
+  },
+  {
+   "typ": "kurt",
+   "datum": "2026-12-02",
+   "max": 4,
+   "titel": "Kurts Freitagsspiele",
+   "sprecher": [
+    "Kurt hat vier Spiele für Freitag geprüft. Mit der neuen Rechnung liegt der beste Wert jetzt beim Favoriten.",
+    {
+     "sag": "Aber überall unter zwei Prozent Value. Also kein Tipp.",
+     "zeig": "Aber überall unter 2 % Value. Also kein Tipp."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Zwischenstand: Kurt plus neun Prozent, Bert minus eins.",
+     "zeig": "Zwischenstand: Kurt +9 %, Bert −1 %."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Leeds + Brentford: trifft die neue Rechnung?",
+    "Bert: wann kommt 5 von 5?"
+   ],
+   "sprecher": [
+    "Heute Abend spielen Leeds und Brentford, Kurts erste Tipps mit der neuen Rechnung. Treffen sie?"
+   ]
+  }
+ ]
+}
