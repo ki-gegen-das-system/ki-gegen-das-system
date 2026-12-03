@@ -79,105 +79,45 @@
   {
    "szene": "s2",
    "datei": "02.wav",
-   "dauer": 8.639,
-   "text": "Manchester City gewinnt zwei zu null gegen Leeds. Brentford gegen Arsenal: eins zu eins. Kurt hatte jeweils auf Sieg getippt.",
-   "hash": "2b6f8e05f3dc956adf713e7a4a6f71596a2f4200",
-   "pruefung": 0.98,
+   "dauer": 3.467,
+   "text": "Leeds verliert, Brentford spielt nur unentschieden.",
+   "hash": "b093406321dce1d796ecc0f0deff5d1d759429eb",
+   "pruefung": 1.0,
    "woerter": [
     [
-     "Manchester",
+     "Leeds",
      0.0,
-     0.42
+     0.32
     ],
     [
-     "City",
-     0.42,
+     "verliert,",
+     0.32,
      0.92
     ],
     [
-     "gewinnt",
-     0.92,
-     1.46
-    ],
-    [
-     "2",
-     1.46,
-     1.78
-    ],
-    [
-     "-0",
-     1.78,
-     2.28
-    ],
-    [
-     "gegen",
-     2.28,
-     2.7
-    ],
-    [
-     "Leeds.",
-     2.7,
-     3.18
-    ],
-    [
      "Brent",
-     3.42,
-     3.66
+     1.1,
+     1.34
     ],
     [
      "Ford",
-     3.66,
-     4.0
+     1.34,
+     1.74
     ],
     [
-     "gegen",
-     4.0,
-     4.34
+     "spielt",
+     1.74,
+     2.16
     ],
     [
-     "Arsenal",
-     4.34,
-     4.84
+     "nur",
+     2.16,
+     2.5
     ],
     [
-     "1",
-     4.84,
-     5.52
-    ],
-    [
-     "-1.",
-     5.52,
-     6.04
-    ],
-    [
-     "Kurt",
-     6.34,
-     6.62
-    ],
-    [
-     "hatte",
-     6.62,
-     6.98
-    ],
-    [
-     "jeweils",
-     6.98,
-     7.58
-    ],
-    [
-     "auf",
-     7.58,
-     7.76
-    ],
-    [
-     "Sieg",
-     7.76,
-     8.14
-    ],
-    [
-     "getippt.",
-     8.14,
-     8.6
+     "unentschieden.",
+     2.5,
+     3.28
     ]
    ]
   },
@@ -274,9 +214,9 @@
   {
    "szene": "s3",
    "datei": "04.wav",
-   "dauer": 7.821,
-   "text": "Für Samstag hat Kurt fünfundzwanzig Spiele geprüft. Erster Tipp: Crystal Palace bei Aston Villa, wieder ein Außenseiter.",
-   "hash": "4bce0c90f0338f931378591909e382ae6d577780",
+   "dauer": 5.45,
+   "text": "Für Samstag hat Kurt zwei neue Tipps. Crystal Palace, wieder ein Außenseiter.",
+   "hash": "9f368991dd442aaacf850ca8ba9b6e7313c86350",
    "pruefung": 1.0,
    "woerter": [
     [
@@ -292,87 +232,62 @@
     [
      "hat",
      0.78,
-     1.04
+     1.06
     ],
     [
      "Kurt",
-     1.04,
+     1.06,
      1.32
     ],
     [
-     "25",
+     "zwei",
      1.32,
-     2.02
+     1.8
     ],
     [
-     "Spiele",
-     2.02,
-     2.68
+     "neue",
+     1.8,
+     2.12
     ],
     [
-     "geprüft.",
-     2.68,
-     3.22
-    ],
-    [
-     "Erster",
-     3.68,
-     4.02
-    ],
-    [
-     "Tipp,",
-     4.02,
-     4.34
+     "Tipps.",
+     2.12,
+     2.96
     ],
     [
      "Crystal",
-     4.7,
-     4.9
+     2.96,
+     3.42
     ],
     [
      "Palace",
-     4.9,
-     5.3
-    ],
-    [
-     "bei",
-     5.3,
-     5.5
-    ],
-    [
-     "Aston",
-     5.5,
-     5.76
-    ],
-    [
-     "Villa",
-     5.76,
-     6.08
+     3.42,
+     3.8
     ],
     [
      "wieder",
-     6.08,
-     6.68
+     3.8,
+     4.28
     ],
     [
      "ein",
-     6.68,
-     6.98
+     4.28,
+     4.62
     ],
     [
      "Außenseiter.",
-     6.98,
-     7.68
+     4.62,
+     5.3
     ]
    ]
   },
   {
    "szene": "s3",
    "datei": "05.wav",
-   "dauer": 6.76,
-   "text": "Und zum ersten Mal ein Favorit: Como in Monza. Faire Chance neunundsechzig Prozent, Quote eins Komma vier acht.",
-   "hash": "c4d436886051fc4c1e52552596f1679bbb8e1954",
-   "pruefung": 0.91,
+   "dauer": 8.1,
+   "text": "Und zum ersten Mal ein Favorit: Como. Fair wäre eine Quote von eins Komma vier vier, Kurt bekommt eins Komma vier acht.",
+   "hash": "35ca6725a01e2e2e6e262ee6a1234909534c8599",
+   "pruefung": 0.86,
    "woerter": [
     [
      "und",
@@ -387,167 +302,122 @@
     [
      "ersten",
      0.32,
-     0.76
+     0.7
     ],
     [
      "Mal",
-     0.76,
-     1.14
+     0.7,
+     1.04
     ],
     [
      "ein",
-     1.14,
-     1.4
+     1.04,
+     1.36
     ],
     [
      "Favorit,",
-     1.4,
-     2.02
+     1.36,
+     1.96
     ],
     [
-     "Komo",
-     2.16,
-     2.56
+     "Como,",
+     2.12,
+     2.4
     ],
     [
-     "in",
-     2.56,
-     2.64
+     "fair,",
+     2.68,
+     2.92
     ],
     [
-     "Monza.",
-     2.64,
-     3.08
+     "wäre",
+     3.44,
+     3.84
     ],
     [
-     "Faire",
-     3.36,
-     3.72
-    ],
-    [
-     "Chance",
-     3.72,
-     3.98
-    ],
-    [
-     "69%,",
-     3.98,
-     5.32
+     "eine",
+     3.84,
+     4.24
     ],
     [
      "Quote",
-     5.32,
-     6.22
+     4.24,
+     4.68
+    ],
+    [
+     "von",
+     4.68,
+     4.84
     ],
     [
      "1",
-     6.22,
-     6.54
+     4.84,
+     5.2
+    ],
+    [
+     ",44,",
+     5.2,
+     6.06
+    ],
+    [
+     "Kurt",
+     6.78,
+     7.0
+    ],
+    [
+     "bekommt",
+     7.0,
+     7.44
+    ],
+    [
+     "1",
+     7.44,
+     7.88
     ]
    ]
   },
   {
    "szene": "s3",
    "datei": "06.wav",
-   "dauer": 8.611,
-   "text": "Fair wäre eins Komma vier vier. Kurt bekommt mehr, also plus zwei Komma fünf Prozent Value. Mit der alten Rechnung kein Tipp.",
-   "hash": "0853ffe2aff31eba1e3e5cdf7ee3cebfee3c3adf",
-   "pruefung": 0.92,
+   "dauer": 3.3,
+   "text": "Die alte Rechnung hätte Como nicht getippt.",
+   "hash": "06c05f4406338f12f8419e03a7db9063f029a6bc",
+   "pruefung": 0.94,
    "woerter": [
     [
-     "fair",
+     "Die",
      0.0,
-     0.24
+     0.14
     ],
     [
-     "wäre",
-     0.24,
-     0.5
-    ],
-    [
-     "1",
-     0.5,
-     1.08
-    ],
-    [
-     ",44.",
-     1.08,
-     1.8
-    ],
-    [
-     "Kurt",
-     2.54,
-     2.86
-    ],
-    [
-     "bekommt",
-     2.86,
-     3.34
-    ],
-    [
-     "mehr,",
-     3.34,
-     3.62
-    ],
-    [
-     "also",
-     3.9,
-     4.06
-    ],
-    [
-     "plus",
-     4.06,
-     4.32
-    ],
-    [
-     "2",
-     4.32,
-     4.78
-    ],
-    [
-     ",5",
-     4.78,
-     5.48
-    ],
-    [
-     "%",
-     5.48,
-     5.84
-    ],
-    [
-     "Value,",
-     5.84,
-     6.48
-    ],
-    [
-     "mit",
-     6.74,
-     6.94
-    ],
-    [
-     "der",
-     6.94,
-     7.08
-    ],
-    [
-     "alten",
-     7.08,
-     7.36
+     "alte",
+     0.14,
+     0.46
     ],
     [
      "Rechnung",
-     7.36,
-     7.92
+     0.46,
+     1.08
     ],
     [
-     "kein",
-     7.92,
-     8.24
+     "hätte",
+     1.08,
+     1.44
     ],
     [
-     "Tipp.",
-     8.24,
-     8.52
+     "Komu",
+     1.44,
+     1.9
+    ],
+    [
+     "nicht",
+     1.9,
+     2.1
+    ],
+    [
+     "getippt.",
+     2.1,
+     3.08
     ]
    ]
   },
@@ -649,10 +519,10 @@
   {
    "szene": "s4",
    "datei": "08.wav",
-   "dauer": 10.312,
-   "text": "Gegen achtzehn Uhr springt Tesla mit dreimal so viel Volumen wie normal. Aber da war der Kurs schon zu weit über dem Kasten. Bert rennt nicht hinterher.",
-   "hash": "89e2ba2893eb4ce894a74f2ab027b3006ff75d72",
-   "pruefung": 0.96,
+   "dauer": 8.809,
+   "text": "Gegen achtzehn Uhr springt Tesla mit dreimal so viel Volumen. Aber da war der Kurs schon zu weit weg. Bert rennt nicht hinterher.",
+   "hash": "6ce1f040a7512cc3b7b260a4c628ff35b2425eb2",
+   "pruefung": 0.95,
    "woerter": [
     [
      "Wegen",
@@ -662,178 +532,118 @@
     [
      "18",
      0.26,
-     0.78
+     0.82
     ],
     [
      "Uhr",
-     0.78,
+     0.82,
      1.16
     ],
     [
-     "springt",
+     "schkönnt",
      1.16,
-     1.88
+     1.66
     ],
     [
      "Tesla",
-     1.88,
-     2.24
+     1.66,
+     1.98
     ],
     [
      "mit",
-     2.24,
-     2.64
+     1.98,
+     2.3
     ],
     [
      "dreimal",
-     2.64,
-     3.18
+     2.3,
+     2.86
     ],
     [
-     "Sophie",
-     3.18,
-     3.66
+     "so",
+     2.86,
+     3.14
     ],
     [
-     "-Volumen",
-     3.66,
-     4.38
+     "viel",
+     3.14,
+     3.44
     ],
     [
-     "wie",
-     4.38,
-     4.62
+     "Volumen.",
+     3.44,
+     3.96
     ],
     [
-     "normal,",
-     4.62,
-     4.88
-    ],
-    [
-     "aber",
-     5.62,
-     5.84
+     "Aber",
+     4.56,
+     4.8
     ],
     [
      "da",
-     5.84,
-     6.08
+     4.8,
+     5.08
     ],
     [
      "war",
-     6.08,
-     6.32
+     5.08,
+     5.32
     ],
     [
      "der",
-     6.32,
-     6.44
+     5.32,
+     5.46
     ],
     [
      "Kurs",
-     6.44,
-     6.84
+     5.46,
+     5.82
     ],
     [
      "schon",
-     6.84,
-     7.1
+     5.82,
+     6.1
     ],
     [
      "zu",
-     7.1,
-     7.32
+     6.1,
+     6.32
     ],
     [
      "weit",
-     7.32,
-     7.6
+     6.32,
+     6.58
     ],
     [
-     "über",
-     7.6,
-     7.84
+     "weg,",
+     6.58,
+     6.84
     ],
     [
-     "den",
-     7.84,
-     7.96
-    ],
-    [
-     "Kasten.",
-     7.96,
-     8.42
-    ],
-    [
-     "Wert",
-     8.74,
-     8.98
+     "Bert",
+     7.24,
+     7.46
     ],
     [
      "rennt",
-     8.98,
-     9.48
+     7.46,
+     7.94
     ],
     [
      "nicht",
-     9.48,
-     9.64
+     7.94,
+     8.14
     ],
     [
      "hinterher.",
-     9.64,
-     10.18
-    ]
-   ]
-  },
-  {
-   "szene": "s4",
-   "datei": "09.wav",
-   "dauer": 2.722,
-   "text": "Zum Schluss stand Tesla wieder im Kasten.",
-   "hash": "73ffe17e569c4a04189fa4e766a9138553526b72",
-   "pruefung": 0.97,
-   "woerter": [
-    [
-     "Zum",
-     0.0,
-     0.18
-    ],
-    [
-     "Schluss",
-     0.18,
-     0.64
-    ],
-    [
-     "stand",
-     0.64,
-     1.04
-    ],
-    [
-     "Tesla",
-     1.04,
-     1.52
-    ],
-    [
-     "wieder",
-     1.52,
-     1.96
-    ],
-    [
-     "in",
-     1.96,
-     2.18
-    ],
-    [
-     "Kasten.",
-     2.18,
-     2.54
+     8.14,
+     8.66
     ]
    ]
   },
   {
    "szene": "s5",
-   "datei": "10.wav",
+   "datei": "09.wav",
    "dauer": 7.798,
    "text": "Vorher, um siebzehn Uhr fünf: Ausbruch ja, aber weniger Volumen als normal. Vier von fünf, kein Kauf.",
    "hash": "3738af774f82cdb355740a9e6ff496b237d44bd3",
@@ -922,68 +732,8 @@
    ]
   },
   {
-   "szene": "s5",
-   "datei": "11.wav",
-   "dauer": 3.88,
-   "text": "Heute dreizehn Mal vier von fünf. Acht Mal davon Tesla.",
-   "hash": "7ac76a9762e7ff77096244d9d7b4a398f5b66244",
-   "pruefung": 0.91,
-   "woerter": [
-    [
-     "Heute",
-     0.0,
-     0.26
-    ],
-    [
-     "13",
-     0.26,
-     0.76
-    ],
-    [
-     "mal",
-     0.76,
-     1.14
-    ],
-    [
-     "4",
-     1.14,
-     1.62
-    ],
-    [
-     "von",
-     1.62,
-     1.9
-    ],
-    [
-     "Schunz",
-     1.9,
-     2.36
-    ],
-    [
-     "8",
-     2.36,
-     2.68
-    ],
-    [
-     "mal",
-     2.68,
-     3.0
-    ],
-    [
-     "davon",
-     3.0,
-     3.3
-    ],
-    [
-     "Tesla",
-     3.3,
-     3.66
-    ]
-   ]
-  },
-  {
    "szene": "s6",
-   "datei": "12.wav",
+   "datei": "10.wav",
    "dauer": 4.008,
    "text": "Zwischenstand: Kurt plus sieben Prozent, Bert minus eins.",
    "hash": "c70a259fe8d43606ad52bb7f7b1cc6ce3aab0634",
@@ -1033,7 +783,7 @@
   },
   {
    "szene": "s7",
-   "datei": "13.wav",
+   "datei": "11.wav",
    "dauer": 5.945,
    "text": "Morgen ist Berts letzter Börsentag der Woche. Schafft er noch einen Trade? Und trifft Kurts erster Favorit?",
    "hash": "ba583c6c1bd5d97315688413e482aaefe9308642",
