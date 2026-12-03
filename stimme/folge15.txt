@@ -1,14 +1,12 @@
 # folge15 – automatisch aus video/folgen/folge15.json erzeugt
 s1|Minus zweihundert Euro. Kurts erste zwei Tipps mit der neuen Rechnung: beide verloren.
-s2|Manchester City gewinnt zwei zu null gegen Leeds. Brentford gegen Arsenal: eins zu eins. Kurt hatte jeweils auf Sieg getippt.
+s2|Leeds verliert, Brentford spielt nur unentschieden.
 s2|Die fairen Chancen lagen bei neunzehn und vierundzwanzig Prozent. Dass beide verlieren, passiert etwa sechs von zehn Mal.
-s3|Für Samstag hat Kurt fünfundzwanzig Spiele geprüft. Erster Tipp: Crystal Palace bei Aston Villa, wieder ein Außenseiter.
-s3|Und zum ersten Mal ein Favorit: Como in Monza. Faire Chance neunundsechzig Prozent, Quote eins Komma vier acht.
-s3|Fair wäre eins Komma vier vier. Kurt bekommt mehr, also plus zwei Komma fünf Prozent Value. Mit der alten Rechnung kein Tipp.
+s3|Für Samstag hat Kurt zwei neue Tipps. Crystal Palace, wieder ein Außenseiter.
+s3|Und zum ersten Mal ein Favorit: Como. Fair wäre eine Quote von eins Komma vier vier, Kurt bekommt eins Komma vier acht.
+s3|Die alte Rechnung hätte Como nicht getippt.
 s4|Bert war wieder den ganzen Tag wach, ohne Lücke. Gehandelt hat er nicht. Am knappsten war Tesla.
-s4|Gegen achtzehn Uhr springt Tesla mit dreimal so viel Volumen wie normal. Aber da war der Kurs schon zu weit über dem Kasten. Bert rennt nicht hinterher.
-s4|Zum Schluss stand Tesla wieder im Kasten.
+s4|Gegen achtzehn Uhr springt Tesla mit dreimal so viel Volumen. Aber da war der Kurs schon zu weit weg. Bert rennt nicht hinterher.
 s5|Vorher, um siebzehn Uhr fünf: Ausbruch ja, aber weniger Volumen als normal. Vier von fünf, kein Kauf.
-s5|Heute dreizehn Mal vier von fünf. Acht Mal davon Tesla.
 s6|Zwischenstand: Kurt plus sieben Prozent, Bert minus eins.
 s7|Morgen ist Berts letzter Börsentag der Woche. Schafft er noch einen Trade? Und trifft Kurts erster Favorit?

@@ -22,10 +22,7 @@
    "bis": "2026-12-02",
    "titel": "Mittwoch: neue Rechnung",
    "sprecher": [
-    {
-     "sag": "Manchester City gewinnt zwei zu null gegen Leeds. Brentford gegen Arsenal: eins zu eins. Kurt hatte jeweils auf Sieg getippt.",
-     "zeig": "Manchester City gewinnt 2:0 gegen Leeds. Brentford gegen Arsenal: 1:1. Kurt hatte jeweils auf Sieg getippt."
-    },
+    "Leeds verliert, Brentford spielt nur unentschieden.",
     {
      "sag": "Die fairen Chancen lagen bei neunzehn und vierundzwanzig Prozent. Dass beide verlieren, passiert etwa sechs von zehn Mal.",
      "zeig": "Die fairen Chancen lagen bei 19 und 24 %. Dass beide verlieren, passiert etwa 6 von 10 Mal."
@@ -39,17 +36,14 @@
    "titel": "Kurts Samstagsspiele",
    "sprecher": [
     {
-     "sag": "Für Samstag hat Kurt fünfundzwanzig Spiele geprüft. Erster Tipp: Crystal Palace bei Aston Villa, wieder ein Außenseiter.",
-     "zeig": "Für Samstag hat Kurt 25 Spiele geprüft. Erster Tipp: Crystal Palace bei Aston Villa, wieder ein Außenseiter."
+     "sag": "Für Samstag hat Kurt zwei neue Tipps. Crystal Palace, wieder ein Außenseiter.",
+     "zeig": "Für Samstag hat Kurt 2 neue Tipps. Crystal Palace, wieder ein Außenseiter."
     },
     {
-     "sag": "Und zum ersten Mal ein Favorit: Como in Monza. Faire Chance neunundsechzig Prozent, Quote eins Komma vier acht.",
-     "zeig": "Und zum ersten Mal ein Favorit: Como in Monza. Faire Chance 69 %, Quote 1,48."
+     "sag": "Und zum ersten Mal ein Favorit: Como. Fair wäre eine Quote von eins Komma vier vier, Kurt bekommt eins Komma vier acht.",
+     "zeig": "Und zum ersten Mal ein Favorit: Como. Fair wäre eine Quote von 1,44, Kurt bekommt 1,48."
     },
-    {
-     "sag": "Fair wäre eins Komma vier vier. Kurt bekommt mehr, also plus zwei Komma fünf Prozent Value. Mit der alten Rechnung kein Tipp.",
-     "zeig": "Fair wäre 1,44. Kurt bekommt mehr, also +2,5 % Value. Mit der alten Rechnung: kein Tipp."
-    }
+    "Die alte Rechnung hätte Como nicht getippt."
    ]
   },
   {
@@ -65,10 +59,9 @@
    "sprecher": [
     "Bert war wieder den ganzen Tag wach, ohne Lücke. Gehandelt hat er nicht. Am knappsten war Tesla.",
     {
-     "sag": "Gegen achtzehn Uhr springt Tesla mit dreimal so viel Volumen wie normal. Aber da war der Kurs schon zu weit über dem Kasten. Bert rennt nicht hinterher.",
-     "zeig": "Gegen 18 Uhr springt Tesla mit 3× so viel Volumen wie normal. Aber da war der Kurs schon zu weit über dem Kasten. Bert rennt nicht hinterher."
-    },
-    "Zum Schluss stand Tesla wieder im Kasten."
+     "sag": "Gegen achtzehn Uhr springt Tesla mit dreimal so viel Volumen. Aber da war der Kurs schon zu weit weg. Bert rennt nicht hinterher.",
+     "zeig": "Gegen 18 Uhr springt Tesla mit 3× so viel Volumen. Aber da war der Kurs schon zu weit weg. Bert rennt nicht hinterher."
+    }
    ]
   },
   {
@@ -81,10 +74,6 @@
     {
      "sag": "Vorher, um siebzehn Uhr fünf: Ausbruch ja, aber weniger Volumen als normal. Vier von fünf, kein Kauf.",
      "zeig": "Vorher, um 17:05 Uhr: Ausbruch ja, aber weniger Volumen als normal. 4 von 5, kein Kauf."
-    },
-    {
-     "sag": "Heute dreizehn Mal vier von fünf. Acht Mal davon Tesla.",
-     "zeig": "Heute 13 Mal 4 von 5. 8 Mal davon Tesla."
     }
    ]
   },
