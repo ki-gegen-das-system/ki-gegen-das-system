@@ -1,0 +1,107 @@
+{
+ "folge": 16,
+ "titel": "TAG 12 · 04.12.",
+ "datum": "2026-12-04",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+23,96 $",
+   "farbe": "gruen",
+   "symbol": "MSFT",
+   "zeilen": [
+    "Berts erster Short –",
+    "sein bester Trade bisher."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus dreiundzwanzig Dollar sechsundneunzig. Berts erster Short. Und sein bester Trade bisher.",
+     "zeig": "+23,96 $. Berts erster Short. Und sein bester Trade bisher."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "MSFT",
+   "linien": [
+    {
+     "preis": 449.01,
+     "text": "Ziel 449,01",
+     "links": true
+    },
+    {
+     "preis": 454.8,
+     "text": "Stop 454,80"
+    }
+   ],
+   "sprecher": [
+    "Der Markt fällt heute. Also darf Bert nur auf fallende Kurse setzen.",
+    "Short heißt: Bert leiht sich die Aktie, verkauft sie und kauft sie später zurück. Fällt der Kurs, verdient er.",
+    {
+     "sag": "Um sechzehn Uhr fünfundfünfzig bricht Microsoft unter das Tief der ersten halben Stunde. Bert shortet sechs Stück.",
+     "zeig": "Um 16:55 Uhr bricht Microsoft unter das Tief der ersten halben Stunde. Bert shortet 6 Stück."
+    },
+    {
+     "sag": "Um neunzehn Uhr sieben trifft Microsoft das Gewinnziel. Das hat Bert noch nie geschafft.",
+     "zeig": "Um 19:07 Uhr trifft Microsoft das Gewinnziel. Das hat Bert noch nie geschafft."
+    }
+   ]
+  },
+  {
+   "typ": "checkliste",
+   "symbol": "MSFT",
+   "zeit": "16:55",
+   "titel": "Short Microsoft",
+   "sprecher": [
+    {
+     "sag": "Die Checkliste: alle fünf Punkte erfüllt, auch das Volumen.",
+     "zeig": "Die Checkliste: alle 5 Punkte erfüllt, auch das Volumen."
+    }
+   ]
+  },
+  {
+   "typ": "bilanz",
+   "titel": "Heute: 2 Trades",
+   "sprecher": [
+    {
+     "sag": "Am Abend shortet Bert noch den Nasdaq hundert. Der steigt kurz, Stop-Loss: minus fünf Dollar vierzehn.",
+     "zeig": "Am Abend shortet Bert noch den Nasdaq 100. Der steigt kurz, Stop-Loss: −5,14 $."
+    },
+    {
+     "sag": "Unterm Strich: plus achtzehn Dollar zweiundachtzig. Berts bester Tag mit den neuen Regeln.",
+     "zeig": "Unterm Strich: +18,82 $. Berts bester Tag mit den neuen Regeln."
+    }
+   ]
+  },
+  {
+   "typ": "kurt",
+   "datum": "2026-12-04",
+   "max": 4,
+   "titel": "Kurts Sonntagsspiele",
+   "sprecher": [
+    {
+     "sag": "Kurt hat sechzehn Sonntagsspiele geprüft. Kein Tipp. Am knappsten: Real Madrid mit plus eins Komma acht Prozent. Er braucht zwei.",
+     "zeig": "Kurt hat 16 Sonntagsspiele geprüft. Kein Tipp. Am knappsten: Real Madrid mit +1,8 %. Er braucht 2."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Zwischenstand: Kurt plus sieben Prozent, Bert minus null Komma acht.",
+     "zeig": "Zwischenstand: Kurt +7 %, Bert −0,8 %."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Kurt: trifft der erste Favorit?",
+    "Bert: erste Woche mit 2.0 – Bilanz?"
+   ],
+   "sprecher": [
+    "Morgen spielen Crystal Palace und Como. Trifft Kurts erster Favorit? Und wie fällt Berts erste ganze Woche aus?"
+   ]
+  }
+ ]
+}

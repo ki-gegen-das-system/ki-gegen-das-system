@@ -34,7 +34,8 @@ Szenen-Typen (Feld "typ"):
             oder von Hand (nur echte Werte!): "punkte": [{"text": "Ausbruch", "ok": true, "detail": ".."}],
             "unterzeile", "ergebnis"
   (chart ab Bert 2.0: zeigt automatisch die Spanne der ersten 30 Min. (Kasten) und den Tagesdurchschnitt
-   (lila); "bert2": true/false erzwingt das. "pfeile": false = keine Trade-Pfeile, "trockenlauf" = Pfeile aus
+   (lila); "bert2": true/false erzwingt das. "linien": [{"preis": .., "text": "..", "links": true}] = waagerechte
+   Linie, Beschriftung rechts (oder links). "pfeile": false = keine Trade-Pfeile, "trockenlauf" = Pfeile aus
    dem Probelauf (data/trockenlauf/, Hinweis PROBELAUF). Pfeile: KAUF/EINDECKEN grün unten, VERKAUF/SHORT rot oben)
   (trades: optional auch "symbol", "aktionen": ["KAUF", "VERKAUF"], "ergebnis": "summe")
   nachrechnung – „Was wäre, wenn …?":   "von", "bis", optional "titel"
@@ -353,6 +354,7 @@ class Chart(Scene):
         self.lo, self.hi = lo - pad, hi + pad
         self.box = (90, 565, 900, 1095)  # Plotbereich (rechts Preisachse)
         self.lines = [(float(l["preis"]), l.get("text", "")) for l in self.s.get("linien", [])]
+        self.lines_left = [bool(l.get("links")) for l in self.s.get("linien", [])]
         for v, _ in self.lines:
             lo, hi = min(lo, v - pad), max(hi, v + pad)
             self.lo, self.hi = min(self.lo, v - pad), max(self.hi, v + pad)
@@ -401,12 +403,15 @@ class Chart(Scene):
             st.alpha_composite(lay)
             ty = ya - 20 if ya - 20 > y0 + 12 else yb + 20
             T(st, "erste 30 Min.", 22, ORANGE, bx0, ty, SEMI, anchor="l")
-        for v, label in self.lines:
+        for (v, label), left in zip(self.lines, self.lines_left):
             y = self.y(v)
             for xx in range(x0, x1, 22):
                 dr.line([(xx, y), (xx + 12, y)], fill=GREY + (230,), width=3)
             if label:
-                T(st, label, 26, WHITE, x1 - 6, y - 22, SEMI, anchor="r")
+                if left:    # "links": true – Beschriftung links, wenn rechts Kerzen im Weg sind
+                    T(st, label, 26, WHITE, x0 + 6, y - 22, SEMI, anchor="l")
+                else:
+                    T(st, label, 26, WHITE, x1 - 6, y - 22, SEMI, anchor="r")
         self.static = st
         self.label_ok = self._labels()
 
@@ -862,7 +867,7 @@ class Bilanz(Scene):
                 col = GREEN if g > 0 else RED if g < 0 else GREY
                 T(img, f"{von}–{bis}  {NAMES.get(sym, sym).split(' (')[0]:<9}", 36, WHITE, 100, y, MONO, a, anchor="l")
                 if short:
-                    T(img, "SHORT", 24, RED, 590, y, MONO, a, anchor="l")
+                    T(img, "SHORT", 24, RED, 615, y, MONO, a, anchor="l")
                 T(img, signed(g, 2, " $"), 40, col, 985, y, MONO, a, anchor="r")
             y += step
         a = ease_out(prog(f, 0.06 + n * 0.05 + 0.05, 0.08))
