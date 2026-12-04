@@ -180,97 +180,25 @@
     "2d7cee4a6e6a6632dd46f252c9e379f2",
     "162927041eba2297840966c6f7955053",
     "ebe354c9e9e99226e30939d97baeca99",
-    "219b1f7a6a968c14cb9777d7b994cdb9"
+    "219b1f7a6a968c14cb9777d7b994cdb9",
+    "cd4d6b19f7f06ffc538fbbb6984fb4c4",
+    "a1b1684ab8d51cc6692d6337106459ce",
+    "b8725d38e30dcd0b3f19e689a65387d9",
+    "e6ead961d2200d2a81bb31c2e3e4b09b",
+    "cd691e8b28d5b604d02299341205b52c",
+    "b3ecf4f05571a5c613459857c9b3f7b0",
+    "59e9722830fbf906910c1526eddf110c",
+    "93deed2cc6f80d75270abbb13437c51c",
+    "24d5861f7f820bd4e070deaaa063fac9",
+    "388c70bbc3bc49af4a2245b4caebd730",
+    "7b643abf36a551631acaae1f1a8e01f6",
+    "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+    "c392b1fa1b32963c5daf3a415a0dfc2a",
+    "f518a80f5839eb0ed1dbb7a3a786b5ce",
+    "3160c4ebce077755037d4ff63025fca5",
+    "2c07c0c3ca22cd045e140f4054b91323"
   ],
   "kandidaten": {
-    "836ad618789e171f7357649ce8e62b49": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Chelsea",
-      "gast": "Crystal Palace",
-      "anstoss": "2026-12-02T19:30:00Z",
-      "tipp": "Chelsea",
-      "quote": 1.63,
-      "fair": 0.6177592781311594,
-      "value": 1.0069476233537897
-    },
-    "4bd9a6fe4abb6774b3e8700b3dbe8d00": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Hull City",
-      "gast": "Nottingham Forest",
-      "anstoss": "2026-12-02T19:30:00Z",
-      "tipp": "Hull City",
-      "quote": 4.2,
-      "fair": 0.23961397615651908,
-      "value": 1.0063786998573803
-    },
-    "9629fcc970336d106d144eaa25cec853": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Liverpool",
-      "gast": "Sunderland",
-      "anstoss": "2026-12-02T19:30:00Z",
-      "tipp": "Liverpool",
-      "quote": 1.36,
-      "fair": 0.7481329687549171,
-      "value": 1.0174608375066874
-    },
-    "2198fb9aab762e9e1c8c6af4113a1d31": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Aston Villa",
-      "gast": "Everton",
-      "anstoss": "2026-12-02T20:15:00Z",
-      "tipp": "Aston Villa",
-      "quote": 2.02,
-      "fair": 0.49407511790168046,
-      "value": 0.9980317381613946
-    },
-    "28546d4aefd5efb320c2d2ceee11b66d": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Bournemouth",
-      "gast": "Brighton and Hove Albion",
-      "anstoss": "2026-12-02T20:15:00Z",
-      "tipp": "Bournemouth",
-      "quote": 2.25,
-      "fair": 0.4442252215471437,
-      "value": 0.9995067484810733
-    },
-    "0c405290d0f977236962e55ba90c2c04": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Newcastle United",
-      "gast": "Manchester United",
-      "anstoss": "2026-12-02T20:15:00Z",
-      "tipp": "Newcastle United",
-      "quote": 2.3,
-      "fair": 0.431708079031162,
-      "value": 0.9929285817716725
-    },
-    "dc10f5ff4125d724e0fbfe7efe6d86aa": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Real Sociedad",
-      "gast": "Real Madrid",
-      "anstoss": "2026-12-02T18:00:00Z",
-      "tipp": "Real Madrid",
-      "quote": 1.5,
-      "fair": 0.6731063109618026,
-      "value": 1.0096594664427039
-    },
-    "b8a455b28ca30fd95640228161c7c5c5": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Barcelona",
-      "gast": "Atlético Madrid",
-      "anstoss": "2026-12-02T20:30:00Z",
-      "tipp": "Barcelona",
-      "quote": 1.44,
-      "fair": 0.7016865219221063,
-      "value": 1.010428591567833
-    },
     "0c1ccc010b185ada698661a21316696c": {
       "liga": "Premier League",
       "liga_key": "soccer_epl",
@@ -578,10 +506,187 @@
       "quote": 2.13,
       "fair": 0.46725517849799647,
       "value": 0.9952535302007325
+    },
+    "cd4d6b19f7f06ffc538fbbb6984fb4c4": {
+      "liga": "Bundesliga",
+      "liga_key": "soccer_germany_bundesliga",
+      "heim": "FC Schalke 04",
+      "gast": "Borussia Dortmund",
+      "anstoss": "2026-12-06T14:30:00Z",
+      "tipp": "Borussia Dortmund",
+      "quote": 1.67,
+      "fair": 0.6003452729226711,
+      "value": 1.0025766057808607
+    },
+    "a1b1684ab8d51cc6692d6337106459ce": {
+      "liga": "Bundesliga",
+      "liga_key": "soccer_germany_bundesliga",
+      "heim": "Elversberg",
+      "gast": "VfB Stuttgart",
+      "anstoss": "2026-12-06T16:30:00Z",
+      "tipp": "Elversberg",
+      "quote": 3.9,
+      "fair": 0.2563236281668753,
+      "value": 0.9996621498508137
+    },
+    "b8725d38e30dcd0b3f19e689a65387d9": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Everton",
+      "gast": "Fulham",
+      "anstoss": "2026-12-06T14:00:00Z",
+      "tipp": "Everton",
+      "quote": 2.41,
+      "fair": 0.4109002048870917,
+      "value": 0.9902694937778911
+    },
+    "e6ead961d2200d2a81bb31c2e3e4b09b": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Newcastle United",
+      "gast": "Sunderland",
+      "anstoss": "2026-12-06T14:00:00Z",
+      "tipp": "Newcastle United",
+      "quote": 1.83,
+      "fair": 0.5461831946230845,
+      "value": 0.9995152461602447
+    },
+    "cd691e8b28d5b604d02299341205b52c": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Tottenham Hotspur",
+      "gast": "Arsenal",
+      "anstoss": "2026-12-06T16:30:00Z",
+      "tipp": "Arsenal",
+      "quote": 2.02,
+      "fair": 0.4948018565130924,
+      "value": 0.9994997501564467
+    },
+    "b3ecf4f05571a5c613459857c9b3f7b0": {
+      "liga": "La Liga",
+      "liga_key": "soccer_spain_la_liga",
+      "heim": "CA Osasuna",
+      "gast": "Elche CF",
+      "anstoss": "2026-12-06T13:00:00Z",
+      "tipp": "CA Osasuna",
+      "quote": 2.1,
+      "fair": 0.4710810055499336,
+      "value": 0.9892701116548606
+    },
+    "59e9722830fbf906910c1526eddf110c": {
+      "liga": "La Liga",
+      "liga_key": "soccer_spain_la_liga",
+      "heim": "Athletic Bilbao",
+      "gast": "Real Madrid",
+      "anstoss": "2026-12-06T15:15:00Z",
+      "tipp": "Real Madrid",
+      "quote": 1.63,
+      "fair": 0.6246798738126699,
+      "value": 1.0182281943146518
+    },
+    "93deed2cc6f80d75270abbb13437c51c": {
+      "liga": "La Liga",
+      "liga_key": "soccer_spain_la_liga",
+      "heim": "Getafe",
+      "gast": "Valencia",
+      "anstoss": "2026-12-06T17:30:00Z",
+      "tipp": "Getafe",
+      "quote": 2.56,
+      "fair": 0.3889508328795762,
+      "value": 0.9957141321717151
+    },
+    "24d5861f7f820bd4e070deaaa063fac9": {
+      "liga": "La Liga",
+      "liga_key": "soccer_spain_la_liga",
+      "heim": "Atlético Madrid",
+      "gast": "Real Betis",
+      "anstoss": "2026-12-06T20:00:00Z",
+      "tipp": "Atlético Madrid",
+      "quote": 1.65,
+      "fair": 0.6040429133490176,
+      "value": 0.996670807025879
+    },
+    "388c70bbc3bc49af4a2245b4caebd730": {
+      "liga": "Serie A",
+      "liga_key": "soccer_italy_serie_a",
+      "heim": "Genoa",
+      "gast": "Torino",
+      "anstoss": "2026-12-06T11:30:00Z",
+      "tipp": "Genoa",
+      "quote": 2.3,
+      "fair": 0.4277953056038785,
+      "value": 0.9839292028889205
+    },
+    "7b643abf36a551631acaae1f1a8e01f6": {
+      "liga": "Serie A",
+      "liga_key": "soccer_italy_serie_a",
+      "heim": "Lazio",
+      "gast": "Atalanta BC",
+      "anstoss": "2026-12-06T14:00:00Z",
+      "tipp": "Lazio",
+      "quote": 2.04,
+      "fair": 0.4862380315980291,
+      "value": 0.9919255844599794
+    },
+    "7c5bfc26c8bcf7406d9ef8aa7dda19f1": {
+      "liga": "Serie A",
+      "liga_key": "soccer_italy_serie_a",
+      "heim": "Juventus",
+      "gast": "Udinese",
+      "anstoss": "2026-12-06T17:00:00Z",
+      "tipp": "Juventus",
+      "quote": 1.46,
+      "fair": 0.6910147235732408,
+      "value": 1.0088814964169315
+    },
+    "c392b1fa1b32963c5daf3a415a0dfc2a": {
+      "liga": "Serie A",
+      "liga_key": "soccer_italy_serie_a",
+      "heim": "AC Milan",
+      "gast": "Parma",
+      "anstoss": "2026-12-06T19:45:00Z",
+      "tipp": "AC Milan",
+      "quote": 1.23,
+      "fair": 0.8178154279537903,
+      "value": 1.005912976383162
+    },
+    "f518a80f5839eb0ed1dbb7a3a786b5ce": {
+      "liga": "Ligue 1",
+      "liga_key": "soccer_france_ligue_one",
+      "heim": "Troyes",
+      "gast": "Lyon",
+      "anstoss": "2026-12-06T14:00:00Z",
+      "tipp": "Lyon",
+      "quote": 2.0,
+      "fair": 0.4986877891571648,
+      "value": 0.9973755783143295
+    },
+    "3160c4ebce077755037d4ff63025fca5": {
+      "liga": "Ligue 1",
+      "liga_key": "soccer_france_ligue_one",
+      "heim": "Rennes",
+      "gast": "Brest",
+      "anstoss": "2026-12-06T16:15:00Z",
+      "tipp": "Rennes",
+      "quote": 2.06,
+      "fair": 0.4816865778984802,
+      "value": 0.9922743504708692
+    },
+    "2c07c0c3ca22cd045e140f4054b91323": {
+      "liga": "Ligue 1",
+      "liga_key": "soccer_france_ligue_one",
+      "heim": "Marseille",
+      "gast": "Nice",
+      "anstoss": "2026-12-06T19:45:00Z",
+      "tipp": "Nice",
+      "quote": 3.85,
+      "fair": 0.26258680147133867,
+      "value": 1.0109591856646538
     }
   },
   "notfall_wochenenden": [
     "2026-11-20",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-12-04"
   ]
 }
