@@ -81,3 +81,6 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-01 21:45,META,VERKAUF,Börsenschluss naht – alles schließen (Daytrading),650.44
 2026-12-04 16:55,MSFT,SHORT,Checkliste 5/5 · 6 Stück · Ausbruch nach unten,452.87
 2026-12-04 16:55,MSFT,SCHUTZ,"Stop 454,80 · Ziel 449,01 · Risiko 12 $",452.87
+2026-12-04 19:07,MSFT,EINDECKEN,"Gewinnziel bei 449,00 (+23,96 $)",449.00
+2026-12-04 19:35,QQQ,SHORT,Checkliste 5/5 · 4 Stück · Ausbruch nach unten,655.98
+2026-12-04 19:35,QQQ,SCHUTZ,"Stop 657,29 · Ziel 653,36 · Risiko 5 $",655.98
