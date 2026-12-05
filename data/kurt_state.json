@@ -196,20 +196,12 @@
     "c392b1fa1b32963c5daf3a415a0dfc2a",
     "f518a80f5839eb0ed1dbb7a3a786b5ce",
     "3160c4ebce077755037d4ff63025fca5",
-    "2c07c0c3ca22cd045e140f4054b91323"
+    "2c07c0c3ca22cd045e140f4054b91323",
+    "dce7c3c907eb304c1884dc9f87ecda2f",
+    "b179b898dfd55412a2e75dfe42752adc",
+    "e14f8c52d44db0f33abb0c108145fb09"
   ],
   "kandidaten": {
-    "0c1ccc010b185ada698661a21316696c": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Tottenham Hotspur",
-      "gast": "Fulham",
-      "anstoss": "2026-12-03T20:00:00Z",
-      "tipp": "Tottenham Hotspur",
-      "quote": 1.77,
-      "fair": 0.5647671839139426,
-      "value": 0.9996379155276786
-    },
     "4535d59d6670cc8342d5e6b40ce76fb4": {
       "liga": "Bundesliga",
       "liga_key": "soccer_germany_bundesliga",
@@ -682,6 +674,39 @@
       "quote": 3.85,
       "fair": 0.26258680147133867,
       "value": 1.0109591856646538
+    },
+    "dce7c3c907eb304c1884dc9f87ecda2f": {
+      "liga": "La Liga",
+      "liga_key": "soccer_spain_la_liga",
+      "heim": "Sevilla",
+      "gast": "Málaga",
+      "anstoss": "2026-12-07T20:00:00Z",
+      "tipp": "Sevilla",
+      "quote": 1.47,
+      "fair": 0.6843059727981046,
+      "value": 1.0059297800132136
+    },
+    "b179b898dfd55412a2e75dfe42752adc": {
+      "liga": "Serie A",
+      "liga_key": "soccer_italy_serie_a",
+      "heim": "Venezia",
+      "gast": "Sassuolo",
+      "anstoss": "2026-12-07T17:30:00Z",
+      "tipp": "Venezia",
+      "quote": 2.28,
+      "fair": 0.4366970716961254,
+      "value": 0.9956693234671659
+    },
+    "e14f8c52d44db0f33abb0c108145fb09": {
+      "liga": "Serie A",
+      "liga_key": "soccer_italy_serie_a",
+      "heim": "Fiorentina",
+      "gast": "Cagliari",
+      "anstoss": "2026-12-07T19:45:00Z",
+      "tipp": "Fiorentina",
+      "quote": 1.68,
+      "fair": 0.5923756364485624,
+      "value": 0.9951910692335848
     }
   },
   "notfall_wochenenden": [
