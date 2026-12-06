@@ -1,0 +1,111 @@
+{
+ "folge": 17,
+ "titel": "WOCHE 3",
+ "datum": "2026-12-06",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+27,42 $",
+   "farbe": "gruen",
+   "symbol": null,
+   "zeilen": [
+    "Berts erste Woche im Plus.",
+    "Kurt: 4 Tipps, 4 verloren."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus siebenundzwanzig Dollar zweiundvierzig. Berts erste Woche im Plus. Und Kurt verliert alle vier Tipps.",
+     "zeig": "+27,42 $. Berts erste Woche im Plus. Und Kurt verliert alle 4 Tipps."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "Berts Woche (Bert 2.0)",
+   "titel_farbe": "blau",
+   "zeilen": [
+    {"text": "Mo  kein Trade", "farbe": "grau"},
+    {"text": "Di  +8,60 $ · 1 Trade", "farbe": "gruen"},
+    {"text": "Mi  kein Trade", "farbe": "grau"},
+    {"text": "Do  kein Trade", "farbe": "grau"},
+    {"text": "Fr  +18,82 $ · 2 Trades", "farbe": "gruen"},
+    {"text": "161× 4 von 5 · 108× fehlte Volumen", "farbe": "orange"}
+   ],
+   "sprecher": [
+    {
+     "sag": "Nur drei Trades, zwei im Plus. An drei Tagen gar keiner. Meistens fehlte nur ein Punkt: das Volumen.",
+     "zeig": "Nur 3 Trades, 2 im Plus. An 3 Tagen gar keiner. Meistens fehlte nur ein Punkt: das Volumen."
+    }
+   ]
+  },
+  {
+   "typ": "woche",
+   "symbol": "SPY",
+   "von": "2026-11-30",
+   "bis": "2026-12-04",
+   "sprecher": [
+    "Der Markt: vier Tage fast seitwärts, am Freitag dann runter. Genau da verdient Bert zum ersten Mal mit einem Short."
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "Gegenprobe",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    {"text": "Probelauf: an 5 von 5 Tagen", "farbe": "gruen"},
+    {"text": "dieselben Trades wie echt", "farbe": "gruen"},
+    {"text": "Seit Mi keine Lücke (Staffellauf)", "farbe": "gruen"},
+    {"text": "0 fehlgeschlagene Läufe", "farbe": "gruen"}
+   ],
+   "sprecher": [
+    "Und die Technik? Seit Mittwoch keine einzige Lücke.",
+    {
+     "sag": "Der Probelauf findet an allen fünf Tagen dieselben Trades. Bert hat also nichts verpasst.",
+     "zeig": "Der Probelauf findet an allen 5 Tagen dieselben Trades. Bert hat also nichts verpasst."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "titel": "Kurts Woche: 4 Tipps",
+   "von": "2026-12-02",
+   "bis": "2026-12-05",
+   "sprecher": [
+    {
+     "sag": "Kurt dagegen: vier Tipps mit der neuen Rechnung, alle verloren. Auch sein erster Favorit Como verliert in Monza null zu zwei.",
+     "zeig": "Kurt dagegen: 4 Tipps mit der neuen Rechnung, alle verloren. Auch sein erster Favorit Como verliert in Monza 0:2."
+    }
+   ]
+  },
+  {
+   "typ": "value",
+   "min_dauer": 6,
+   "sprecher": [
+    "Kurz für alle Neuen: Kurt tippt nur, wenn die Quote besser ist als fair. Das zahlt sich nur im Schnitt aus.",
+    {
+     "sag": "Alle vier verlieren? Laut Kurts eigener Rechnung passiert das in etwa fünfzehn Prozent der Fälle.",
+     "zeig": "Alle 4 verlieren? Laut Kurts eigener Rechnung passiert das in etwa 15 % der Fälle."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Zwischenstand nach Woche drei: Kurt plus fünf Prozent, Bert minus null Komma acht.",
+     "zeig": "Zwischenstand nach Woche 3: Kurt +5 %, Bert −0,8 %."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Kurt: Pech oder Rechenfehler?",
+    "Bert: noch eine Woche im Plus?"
+   ],
+   "sprecher": [
+    "Hat Kurt nur Pech gehabt? Und schafft Bert noch eine Woche im Plus?"
+   ]
+  }
+ ]
+}

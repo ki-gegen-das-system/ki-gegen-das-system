@@ -1,0 +1,11 @@
+# folge17 – automatisch aus video/folgen/folge17.json erzeugt
+s1|Plus siebenundzwanzig Dollar zweiundvierzig. Berts erste Woche im Plus. Und Kurt verliert alle vier Tipps.
+s2|Nur drei Trades, zwei im Plus. An drei Tagen gar keiner. Meistens fehlte nur ein Punkt: das Volumen.
+s3|Der Markt: vier Tage fast seitwärts, am Freitag dann runter. Genau da verdient Bert zum ersten Mal mit einem Short.
+s4|Und die Technik? Seit Mittwoch keine einzige Lücke.
+s4|Der Probelauf findet an allen fünf Tagen dieselben Trades. Bert hat also nichts verpasst.
+s5|Kurt dagegen: vier Tipps mit der neuen Rechnung, alle verloren. Auch sein erster Favorit Como verliert in Monza null zu zwei.
+s6|Kurz für alle Neuen: Kurt tippt nur, wenn die Quote besser ist als fair. Das zahlt sich nur im Schnitt aus.
+s6|Alle vier verlieren? Laut Kurts eigener Rechnung passiert das in etwa fünfzehn Prozent der Fälle.
+s7|Zwischenstand nach Woche drei: Kurt plus fünf Prozent, Bert minus null Komma acht.
+s8|Hat Kurt nur Pech gehabt? Und schafft Bert noch eine Woche im Plus?
