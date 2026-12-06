@@ -199,53 +199,18 @@
     "2c07c0c3ca22cd045e140f4054b91323",
     "dce7c3c907eb304c1884dc9f87ecda2f",
     "b179b898dfd55412a2e75dfe42752adc",
-    "e14f8c52d44db0f33abb0c108145fb09"
+    "e14f8c52d44db0f33abb0c108145fb09",
+    "85c1782488b30523109ebc391efbd6b0",
+    "0e4ac9baa85b97d437b08b2f6a66e633",
+    "9aeb221243f84003c1857479e76c7c09",
+    "c9c3058395e023c35505d79c505f7c23",
+    "c37eddcccf96c6e365db48d92361243e",
+    "2f13c5da1a2d2a94e4ceb59feca66992",
+    "87632464088d5ba058a6778feb2dc1a7",
+    "be2b45def43d95fa2344420b4290e22c",
+    "afc6d69dfe736e86d3cab235f91c2c27"
   ],
   "kandidaten": {
-    "4535d59d6670cc8342d5e6b40ce76fb4": {
-      "liga": "Bundesliga",
-      "liga_key": "soccer_germany_bundesliga",
-      "heim": "Bayern Munich",
-      "gast": "SC Paderborn",
-      "anstoss": "2026-12-04T19:30:00Z",
-      "tipp": "Bayern Munich",
-      "quote": 1.2,
-      "fair": 0.8457608750359751,
-      "value": 1.01491305004317
-    },
-    "ae879dadcd548f1a496b6751b4d85bff": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Alavés",
-      "gast": "Espanyol",
-      "anstoss": "2026-12-04T20:00:00Z",
-      "tipp": "Alavés",
-      "quote": 2.02,
-      "fair": 0.4942858102323288,
-      "value": 0.9984573366693043
-    },
-    "7a3763ed676aa657abff78f841bb851c": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Bologna",
-      "gast": "AS Roma",
-      "anstoss": "2026-12-04T19:45:00Z",
-      "tipp": "AS Roma",
-      "quote": 1.74,
-      "fair": 0.5796938758932656,
-      "value": 1.0086673440542822
-    },
-    "2d7a5b011f0c4376e6b5ecf66eb23c38": {
-      "liga": "Ligue 1",
-      "liga_key": "soccer_france_ligue_one",
-      "heim": "Toulouse",
-      "gast": "Paris Saint Germain",
-      "anstoss": "2026-12-04T19:45:00Z",
-      "tipp": "Paris Saint Germain",
-      "quote": 1.5,
-      "fair": 0.6675097155562452,
-      "value": 1.0012645733343677
-    },
     "5089643216359c9456d425930e6c57d9": {
       "liga": "Bundesliga",
       "liga_key": "soccer_germany_bundesliga",
@@ -707,6 +672,105 @@
       "quote": 1.68,
       "fair": 0.5923756364485624,
       "value": 0.9951910692335848
+    },
+    "85c1782488b30523109ebc391efbd6b0": {
+      "liga": "Champions League",
+      "liga_key": "soccer_uefa_champs_league",
+      "heim": "Viking FK",
+      "gast": "Feyenoord",
+      "anstoss": "2026-12-08T17:45:00Z",
+      "tipp": "Feyenoord",
+      "quote": 2.55,
+      "fair": 0.392975739280132,
+      "value": 1.0020881351643365
+    },
+    "0e4ac9baa85b97d437b08b2f6a66e633": {
+      "liga": "Champions League",
+      "liga_key": "soccer_uefa_champs_league",
+      "heim": "Villarreal",
+      "gast": "Sabah FK",
+      "anstoss": "2026-12-08T17:45:00Z",
+      "tipp": "Villarreal",
+      "quote": 1.19,
+      "fair": 0.8459360957151879,
+      "value": 1.0066639539010735
+    },
+    "9aeb221243f84003c1857479e76c7c09": {
+      "liga": "Champions League",
+      "liga_key": "soccer_uefa_champs_league",
+      "heim": "AEK Athens",
+      "gast": "Galatasaray",
+      "anstoss": "2026-12-08T20:00:00Z",
+      "tipp": "Draw",
+      "quote": 3.9,
+      "fair": 0.2537998279178443,
+      "value": 0.9898193288795927
+    },
+    "c9c3058395e023c35505d79c505f7c23": {
+      "liga": "Champions League",
+      "liga_key": "soccer_uefa_champs_league",
+      "heim": "AS Roma",
+      "gast": "Sporting Lisbon",
+      "anstoss": "2026-12-08T20:00:00Z",
+      "tipp": "AS Roma",
+      "quote": 1.57,
+      "fair": 0.6414485594850253,
+      "value": 1.00707423839149
+    },
+    "c37eddcccf96c6e365db48d92361243e": {
+      "liga": "Champions League",
+      "liga_key": "soccer_uefa_champs_league",
+      "heim": "Aston Villa",
+      "gast": "Paris Saint Germain",
+      "anstoss": "2026-12-08T20:00:00Z",
+      "tipp": "Paris Saint Germain",
+      "quote": 1.91,
+      "fair": 0.5224435150463527,
+      "value": 0.9978671137385335
+    },
+    "2f13c5da1a2d2a94e4ceb59feca66992": {
+      "liga": "Champions League",
+      "liga_key": "soccer_uefa_champs_league",
+      "heim": "Barcelona",
+      "gast": "Manchester City",
+      "anstoss": "2026-12-08T20:00:00Z",
+      "tipp": "Barcelona",
+      "quote": 1.92,
+      "fair": 0.5205616392096655,
+      "value": 0.9994783472825577
+    },
+    "87632464088d5ba058a6778feb2dc1a7": {
+      "liga": "Champions League",
+      "liga_key": "soccer_uefa_champs_league",
+      "heim": "Bayern Munich",
+      "gast": "Slavia Praha",
+      "anstoss": "2026-12-08T20:00:00Z",
+      "tipp": "Bayern Munich",
+      "quote": 1.18,
+      "fair": 0.8564067427844283,
+      "value": 1.0105599564856254
+    },
+    "be2b45def43d95fa2344420b4290e22c": {
+      "liga": "Champions League",
+      "liga_key": "soccer_uefa_champs_league",
+      "heim": "Napoli",
+      "gast": "Club Brugge",
+      "anstoss": "2026-12-08T20:00:00Z",
+      "tipp": "Napoli",
+      "quote": 1.82,
+      "fair": 0.5505877443874231,
+      "value": 1.00206969478511
+    },
+    "afc6d69dfe736e86d3cab235f91c2c27": {
+      "liga": "Champions League",
+      "liga_key": "soccer_uefa_champs_league",
+      "heim": "Manchester United",
+      "gast": "RB Leipzig",
+      "anstoss": "2026-12-08T20:00:00Z",
+      "tipp": "Manchester United",
+      "quote": 2.05,
+      "fair": 0.4863897622003318,
+      "value": 0.9970990125106801
     }
   },
   "notfall_wochenenden": [
