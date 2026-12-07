@@ -5,13 +5,16 @@ on:
   workflow_dispatch:
     inputs:
       teil:
-        description: "kern, scanner oder iexcheck"
+        description: "kern, scanner, iexcheck oder tage"
         required: true
         default: "kern"
       start:
         description: "Start JJJJ-MM-TT"
         required: false
         default: "2018-01-01"
+
+permissions:
+  contents: write
 
 concurrency:
   group: forschung-daten-${{ inputs.teil }}   # Kern und Scanner dürfen parallel laufen
@@ -32,7 +35,17 @@ jobs:
           START: ${{ inputs.start }}
           MAX_PER_MIN: ${{ inputs.teil == 'scanner' && '120' || inputs.teil == 'iexcheck' && '70' || '170' }}
         run: python3 -u forschung/daten.py "$TEIL"
+      - name: Tageskerzen ins Repo (klein, für die tägliche Strategie-Suche)
+        if: ${{ inputs.teil == 'tage' }}
+        run: |
+          git config user.name "forschung"
+          git config user.email "forschung@users.noreply.github.com"
+          git add forschung/daten/tage.npz
+          git commit -m "Forschung: Tageskerzen aktualisiert" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          exit 1
       - uses: actions/upload-artifact@v4
+        if: ${{ inputs.teil != 'tage' }}
         with:
           name: forschung-${{ inputs.teil }}
           path: forschung_daten/

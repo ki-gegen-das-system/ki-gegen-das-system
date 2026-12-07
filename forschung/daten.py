@@ -295,5 +295,42 @@ def iexcheck(tage=120):
     print("Ø gleiche Aktien in den Top 20:", np.mean([r["gleich"] for r in res]))
 
 
+TAGE_SYMBOLE = [
+    # Index-, Sektor-, Anleihen-, Rohstoff-, Länder-ETFs und gehebelte ETFs
+    "SPY", "QQQ", "IWM", "DIA", "MDY", "XLB", "XLC", "XLE", "XLF", "XLI", "XLK", "XLP", "XLRE", "XLU", "XLV", "XLY",
+    "SMH", "XBI", "KRE", "XHB", "ITB", "XRT", "TLT", "IEF", "SHY", "LQD", "HYG", "TIP", "GLD", "SLV", "USO", "UNG",
+    "DBC", "EFA", "EEM", "FXI", "EWJ", "EWZ", "EWG", "EWU", "INDA", "VNQ", "TQQQ", "SQQQ", "UPRO", "SPXU", "VIXY",
+    # Paare und große Aktien
+    "KO", "PEP", "V", "MA", "XOM", "CVX", "HD", "LOW", "UPS", "FDX", "MCD", "YUM", "JPM", "BAC", "GS", "MS", "WMT",
+    "TGT", "COST", "AMD", "NVDA", "INTC", "AAPL", "MSFT", "GOOGL", "META", "AMZN", "NFLX", "TSLA", "ORCL", "CRM",
+    "ADBE", "AVGO", "QCOM", "TXN", "MU", "BA", "CAT", "DE", "GE", "HON", "MMM", "UNH", "LLY", "JNJ", "PFE", "MRK",
+    "ABBV", "PG", "CL", "KMB", "T", "VZ", "DIS", "CMCSA", "NKE", "SBUX", "PYPL", "SHOP", "UBER", "PLTR", "COIN",
+    "MSTR", "SMCI", "BRK.B", "C", "WFC", "AXP", "BLK", "SCHW", "COP", "SLB", "OXY", "NEE", "DUK", "SO",
+]
+
+
+def tage():
+    """Tageskerzen (SIP, ab 2016 – so weit reicht Alpaca) für ~130 Werte + BTC/ETH. Klein genug fürs Repo."""
+    os.makedirs(OUT, exist_ok=True)
+    start = iso(ny_dt(date(2016, 1, 1), 0, 0))
+    end = iso(ny_dt(date.fromisoformat(END), 23, 59))
+    out = {}
+    for i in range(0, len(TAGE_SYMBOLE), 50):
+        for s, lst in bars(TAGE_SYMBOLE[i:i + 50], "1Day", start, end).items():
+            out[s] = lst
+        print(f"{min(i + 50, len(TAGE_SYMBOLE))}/{len(TAGE_SYMBOLE)}", flush=True)
+    for s, lst in bars(["BTC/USD", "ETH/USD"], "1Day", "2016-01-01T00:00:00Z", end, crypto=True).items():
+        out[s.replace("/", "")] = lst
+    arr = {}
+    for s, lst in out.items():
+        a = to_arrays(lst)
+        arr[s + "_t"] = a["t"]
+        for k in ("o", "h", "l", "c", "v"):
+            arr[f"{s}_{k}"] = a[k].astype(np.float32 if k != "v" else np.float64)
+    os.makedirs("forschung/daten", exist_ok=True)
+    np.savez_compressed("forschung/daten/tage.npz", **arr)
+    print(f"{len(out)} Werte gespeichert:", round(os.path.getsize("forschung/daten/tage.npz") / 1e6, 1), "MB")
+
+
 if __name__ == "__main__":
-    {"kern": kern, "scanner": scanner, "iexcheck": iexcheck}[sys.argv[1]]()
+    {"kern": kern, "scanner": scanner, "iexcheck": iexcheck, "tage": tage}[sys.argv[1]]()

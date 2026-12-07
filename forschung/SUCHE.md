@@ -1,0 +1,66 @@
+# Tägliche Strategie-Suche (Auftrag Mika, 07.12.2026)
+
+Mika: „Ich möchte der eine von 100 sein.“ Jeden Tag höchstens **60 Minuten** nach einer profitablen Taktik suchen,
+so lange, bis eine gefunden ist – oder ehrlich feststeht, dass es nicht klappt. Mika nur melden, wenn etwas
+**wirklich Interessantes** gefunden wurde. Sonst nur eine Zeile ins Protokoll (die tägliche Folge meldet sie).
+
+## Ehrlichkeit zuerst (warum die Regeln so streng sind)
+Wer jeden Tag weitersucht, findet irgendwann eine Strategie, die in der Vergangenheit gut aussah – rein zufällig.
+Deshalb:
+1. **Jeder Versuch wird gezählt** (Zähler unten). Je mehr Versuche, desto höher muss die Hürde sein.
+2. **Ideen vor dem Rechnen aufschreiben** (Regel + Parameter) – nicht erst Parameter suchen, die gut aussehen.
+3. **Daten getrennt:** entwickeln nur mit Daten bis **2022-12-31**; prüfen mit **2023–2024**; 2025–2026 sind
+   der Rest-Endtest. ABER: 2024–2026 wurden am 25.11. schon einmal benutzt. Darum gilt am Ende IMMER:
+4. **Vorwärtstest ist Pflicht.** Ein Kandidat gilt erst als „gefunden“, wenn er danach **mindestens 6 Wochen** auf
+   NEUEN Daten (Probelauf ohne Orders, Kurse ab dem Tag des Fundes) im Plus bleibt. Vorher ist er nur „Kandidat“.
+5. **Kosten immer drin** (siehe forschung/LOG.md: ETFs 1 bp, große Aktien 2 bp, wilde 3 bp, kleinere 1 Cent + 2 bp,
+   Krypto 0,25 % je Seite) und Test mit **doppelten Kosten**. Leerverkauf über Nacht: +0,5 % pro Jahr Leihgebühr.
+6. **Bestanden (Kandidat)** heißt: Entwicklung UND Prüfzeitraum im Plus, Sharpe ≥ 0,8 in beiden, mindestens 70 % der
+   Jahre im Plus, mit doppelten Kosten noch im Plus, Nachbar-Einstellungen auch im Plus, mindestens 100 Trades.
+   Zusätzlich muss er **besser als SPY kaufen und halten** sein (nach Risiko, also Sharpe) – sonst lohnt es nicht.
+7. Nie Zahlen schönen, nie etwas als „gefunden“ melden, was nur Kandidat ist.
+
+## Daten (alles schon vorhanden oder per Workflow holbar)
+- `forschung/daten/tage.npz` – **Tageskerzen** ab 2016 für ~130 ETFs/Aktien + BTC/ETH (im Repo). Neu laden:
+  Workflow „Forschung: Daten laden“ mit `teil=tage` (ca. 5 Min., schreibt die Datei ins Repo).
+- **5-Min-Kerzen** (48 Werte, 2018–2026) und **Scanner-Daten** (alle US-Aktien): als Artefakt der Läufe
+  45689545222 (kern) und 45691734348 (scanner), gültig bis ca. 25.12.2026. Holen: Workflow „Forschung: Daten
+  übertragen“ (`run_id`, `teil`) → legt einen Zweig `forschung-daten-<teil>` an → `git fetch --depth 1 origin
+  forschung-daten-<teil>` und `git archive FETCH_HEAD | tar -x -C /home/claude/fl/daten` (große Dateien als
+  `*.teil-*` → mit `cat` zusammensetzen) → danach IMMER Workflow „Forschung: temporäre Datenzweige löschen“.
+  Abgelaufen? Neu laden mit „Forschung: Daten laden“ `teil=kern` (ca. 75 Min., Artefakt).
+- Werkzeuge: `forschung/labor.py` (Raster, `auswerten()` mit Kosten, Zeiträume), `forschung/strategien.py`,
+  `forschung/scanner_lab.py`, `backtest.py`/`strategie.py` (Bert 2.0). Alpaca ist aus der Arbeitsumgebung NICHT
+  erreichbar – Daten nur über die Workflows. numpy/pandas/sklearn sind da, Installationen gehen nicht.
+- Für Tageskerzen gilt: Signal am Schlusskurs → Ausführung am **nächsten** Eröffnungskurs (keine Zukunftsinfo).
+
+## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
+Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
+seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten.
+
+## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
+- [ ] Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
+      MCD/YUM, JPM/BAC, GS/MS, WMT/TGT; Tages- und 5-Min-Basis; Paare NUR vorher festgelegt, kein Durchsuchen
+- [ ] Kurzfristige Umkehr auf Tagesbasis (RSI 2 / 3 Tage runter) auf SPY, QQQ, Sektor-ETFs, mit Trendfilter 200 Tage
+- [ ] Monatswechsel-Effekt (letzte/erste Handelstage), Tage vor Feiertagen, Wochentag-Effekte
+- [ ] Trendfolge auf Tagesbasis über viele ETFs (Zeitreihen-Momentum 1–12 Monate), Rotation Sektoren/Länder
+- [ ] Über Nacht halten vs. tagsüber (Kombination mit Signalen), Montags-/Freitags-Effekt
+- [ ] Volatilitäts-Regime (VIXY/Schwankung) als Filter für bekannte Effekte
+- [ ] Krypto auf Tagesbasis (Trendfolge mit wenigen Trades – die Gebühr zählt dann weniger)
+- [ ] Gehebelte ETFs mit Trendfilter (TQQQ/UPRO nur über 200-Tage-Linie) – Risiko ehrlich zeigen
+- [ ] Kombinationen von Kandidaten (Portfolio aus unkorrelierten schwachen Effekten)
+
+## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
+1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
+2. Nächste offene Idee nehmen (oder eine bessere neue), Regel VORHER ins Protokoll schreiben, rechnen.
+3. Ergebnis ins Protokoll (Abschnitt „Tägliche Suche“ in forschung/LOG.md), Versuchs-Zähler hochsetzen,
+   Idee abhaken. Code nach `forschung/` committen und pushen (vorher git pull --rebase).
+4. **Statuszeile** als letzte Zeile im Abschnitt „Tägliche Suche“, genau so:
+   `STATUS JJJJ-MM-TT: nichts Gutes gefunden (heute: <Idee>)` oder `STATUS JJJJ-MM-TT: KANDIDAT <Name> – <1 Satz>`
+5. Nur bei KANDIDAT (oder wenn ein Kandidat den 6-Wochen-Vorwärtstest besteht/verliert): Mika mit SendUserMessage
+   kurz und ehrlich melden (was, wie oft, wie viel, welche Risiken, dass erst der Vorwärtstest zählt) und eine
+   PushNotification schicken. Sonst Mika NICHT anschreiben.
+6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
+
+## Versuchs-Zähler
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Weiter zählen im Abschnitt „Tägliche Suche“.

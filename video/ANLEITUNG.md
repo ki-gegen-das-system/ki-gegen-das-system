@@ -69,6 +69,12 @@ Mika will ehrliches, kritisches Feedback.
 - Duell: Vergleich in Prozent. Kein echtes Geld.
 - Folgen-Log mit Inhalt, Stand und offenen Punkten: `video/FOLGEN.md` – **zuerst lesen**, am Ende ergänzen.
 
+## Strategie-Suche (Mikas Auftrag 07.12.)
+Eine eigene geplante Aufgabe sucht jede Nacht max. 60 Min. nach einer profitablen Taktik (`forschung/SUCHE.md`).
+**In jeder Nachricht an Mika zur täglichen Folge am Ende genau einen Satz dazu**, aus der letzten `STATUS`-Zeile in
+`forschung/LOG.md`, z. B. „Strategie-Suche: noch nichts Gutes gefunden.“ Bei einem KANDIDATEN: „Strategie-Suche:
+Kandidat <Name> – läuft jetzt im Vorwärtstest.“ Mehr nicht. Nicht ins Video, solange Mika das nicht will.
+
 ## Daten (alles echt, alles öffentlich)
 - `data/bert_trades.csv` (Aktionen: Kauf, Verkauf, Short, Eindecken), `bert_entscheidungen.csv` (Grund jeder Aktion:
   KAUF, SHORT, SCHUTZ = Stop/Ziel, VERKAUF/EINDECKEN mit Grund Stop-Loss/Gewinnziel/21:45, TAGESLIMIT, AUSGELASSEN),

@@ -70,3 +70,7 @@ deutlich schwächer als 2018–2023, 2025/2026 ungefähr null, mit doppelten Kos
 Mai 2024 veröffentlicht – typisch: Bekannte Effekte werden danach schwächer (McLean & Pontiff 2016).
 **Keine getestete Strategie schafft viele Trades UND Gewinn.** Je mehr Trades, desto mehr fressen die Kosten.
 Insgesamt geprüfte Varianten: ca. 150 (+ 2 Endtests).
+
+## Tägliche Suche (ab 08.12.2026, Regeln in forschung/SUCHE.md)
+Versuchs-Zähler: 152
+STATUS 2026-12-07: Suche eingerichtet – noch nichts Gutes gefunden.
