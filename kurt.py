@@ -3,7 +3,8 @@
 Kicker-Kurt – Fußball-Tipp-Bot für "KI gegen das System".
 Tippt NUR mit Spielgeld. Es wird nirgendwo echt gewettet.
 
-Strategie Version 2 ("Value-Tipps", seit Update #3 am 20.11.2026):
+Strategie Version 2 ("Value-Tipps", seit Update #3 am 20.11.2026; Update #12 am 07.12.: + 2. Bundesliga,
+Eredivisie, Primeira Liga und „Über/Unter 2,5 Tore“ in den 5 Top-Ligen):
 - Kurt holt sich die Quoten vieler Anbieter für die Spiele der nächsten 3 Tage
   in 5 Ligen (Bundesliga, Premier League, La Liga, Serie A, Ligue 1) und seit 25.11. auch
   Champions League, Europa League und Conference League (Spiele unter der Woche).
@@ -57,7 +58,15 @@ LEAGUES = {
     "soccer_france_ligue_one": "Ligue 1",
     "soccer_uefa_europa_league": "Europa League",
     "soccer_uefa_europa_conference_league": "Conference League",
+    # Update #12 (07.12., Mikas Wunsch): mehr Spiele = mehr Chancen auf Tipps
+    "soccer_germany_bundesliga2": "2. Bundesliga",
+    "soccer_netherlands_eredivisie": "Eredivisie",
+    "soccer_portugal_primeira_liga": "Primeira Liga",
 }
+# Update #12: zusätzlich „Über/Unter 2,5 Tore“ – nur in den 5 Top-Ligen (kostet pro Abfrage 1 Credit mehr)
+TORE_LIGEN = ("soccer_germany_bundesliga", "soccer_epl", "soccer_spain_la_liga", "soccer_italy_serie_a",
+              "soccer_france_ligue_one")
+TORE_LINIE = 2.5
 EXCLUDE_BOOKS = ("betfair", "matchbook", "smarkets", "_ex")  # Wettbörsen ausschließen
 
 API = "https://api.the-odds-api.com/v4"
@@ -70,7 +79,7 @@ ANALYSE_FILE = os.path.join(DATA_DIR, "kurt_analyse.csv")
 
 BETS_HEADER = ["spiel_id", "liga", "liga_key", "getippt_am", "anstoss", "heim", "gast", "tipp", "quote",
                "faire_chance_prozent", "value_prozent", "einsatz_eur", "status", "ergebnis",
-               "auszahlung_eur", "gewinn_eur", "art"]
+               "auszahlung_eur", "gewinn_eur", "art", "markt"]
 EQUITY_HEADER = ["zeit", "kontostand_eur", "offene_einsaetze_eur", "gewinn_eur", "gewinn_prozent",
                  "tipps_gesamt", "gewonnen", "verloren", "offen"]
 LOG_HEADER = ["zeit", "liga", "spiel", "anstoss", "entscheidung", "grund"]
@@ -150,7 +159,7 @@ def load_state():
 
 
 def save_state(state, now):
-    state["gecheckt"] = state["gecheckt"][-800:]
+    state["gecheckt"] = state["gecheckt"][-2000:]   # Update #12: mehr Ligen + Tore-Merker
     # alte Kandidaten (Anstoß vorbei) wegwerfen
     state["kandidaten"] = {k: v for k, v in state["kandidaten"].items()
                            if parse_ts(v["anstoss"]) > now - timedelta(days=1)}
@@ -187,6 +196,9 @@ def settle(state, bets, now):
             if h is None or a is None:
                 continue
             winner = b["heim"] if h > a else b["gast"] if a > h else "Unentschieden"
+            if b.get("markt") == "Tore":   # Update #12: Über/Unter 2,5 Tore
+                winner = f"Über {TORE_LINIE:g} Tore".replace(".", ",") if h + a > TORE_LINIE else \
+                    f"Unter {TORE_LINIE:g} Tore".replace(".", ",")
             stake, odds = float(b["einsatz_eur"]), float(b["quote"])
             b["ergebnis"] = f"{h}:{a}"
             if b["tipp"] == winner:
@@ -249,6 +261,36 @@ def analyse(event):
     return out, n_books, out_alt
 
 
+def analyse_tore(event):
+    """Update #12: Über/Unter 2,5 Tore – gleiche Rechnung wie beim 1X2 (faire Chance, Value), nur 2 Ausgänge."""
+    probs, prices = {}, {}
+    for b in event.get("bookmakers", []):
+        if any(x in b["key"] for x in EXCLUDE_BOOKS):
+            continue
+        m = next((m for m in b.get("markets", []) if m["key"] == "totals"), None)
+        if not m:
+            continue
+        outs = [o for o in m["outcomes"] if abs(float(o.get("point", 0)) - TORE_LINIE) < 1e-9]
+        if len(outs) != 2 or any(float(o["price"]) <= 1.0 for o in outs):
+            continue
+        inv = {o["name"]: 1 / float(o["price"]) for o in outs}
+        for name, v in faire_chancen(inv).items():
+            probs.setdefault(name, []).append(v)
+        for o in outs:
+            prices.setdefault(o["name"], []).append(float(o["price"]))
+    if set(probs) != {"Over", "Under"}:
+        return [], 0
+    n_books = min(len(v) for v in probs.values())
+    out = []
+    for name, plist in probs.items():
+        fair = statistics.mean(plist)
+        top = sorted(prices[name], reverse=True)
+        odds = top[1] if len(top) > 1 else top[0]
+        label = f"{'Über' if name == 'Over' else 'Unter'} {TORE_LINIE:g} Tore".replace(".", ",")
+        out.append((label, odds, fair, odds * fair))
+    return out, n_books
+
+
 def vergleich_alt(tip, outcomes_alt):
     """Kurzer Hinweis fürs Logbuch, wenn die alte Rechnung (vor Update #9) anders entschieden hätte."""
     tip_alt, _, _ = decide(outcomes_alt)
@@ -274,7 +316,7 @@ def decide(outcomes):
     return None, best_ok, f"kein Value (bester Tipp {tip_label(shown[0])} nur {(shown[3] - 1) * 100:+.1f} %)"
 
 
-def add_bet(state, bets, ev_like, league_key, league_name, tip_tuple, stake, art, now):
+def add_bet(state, bets, ev_like, league_key, league_name, tip_tuple, stake, art, now, markt="1X2"):
     name, odds, fair, value = tip_tuple
     state["kasse"] -= stake
     bets.append({
@@ -283,21 +325,24 @@ def add_bet(state, bets, ev_like, league_key, league_name, tip_tuple, stake, art
         "heim": ev_like["home_team"], "gast": ev_like["away_team"], "tipp": tip_label(name),
         "quote": f"{odds:.2f}", "faire_chance_prozent": f"{fair * 100:.1f}",
         "value_prozent": f"{(value - 1) * 100:.1f}", "einsatz_eur": f"{stake:.2f}",
-        "status": "offen", "ergebnis": "", "auszahlung_eur": "", "gewinn_eur": "", "art": art,
+        "status": "offen", "ergebnis": "", "auszahlung_eur": "", "gewinn_eur": "", "art": art, "markt": markt,
     })
 
 
 def place_tips(state, bets, now):
     checked = set(state["gecheckt"])
     for league_key, league_name in LEAGUES.items():
+        tore = league_key in TORE_LIGEN and credits_ok(2)
         if not credits_ok(1):
             print(f"Zu wenige API-Abfragen übrig – {league_name} heute ausgelassen.")
             continue
         events = call(f"/sports/{league_key}/odds", {
-            "regions": "eu", "markets": "h2h", "oddsFormat": "decimal", "dateFormat": "iso",
+            "regions": "eu", "markets": "h2h,totals" if tore else "h2h", "oddsFormat": "decimal", "dateFormat": "iso",
             "commenceTimeFrom": iso_z(now), "commenceTimeTo": iso_z(now + timedelta(hours=LOOKAHEAD_HOURS)),
         })
         for ev in sorted(events, key=lambda e: e["commence_time"]):
+            if tore:
+                tore_pruefen(state, bets, ev, league_key, league_name, checked, now)
             if ev["id"] in checked:
                 continue
             kickoff = parse_ts(ev["commence_time"])
@@ -329,6 +374,36 @@ def place_tips(state, bets, now):
             print(f"{match}: {decision} – {why}")
             checked.add(ev["id"])
             state["gecheckt"].append(ev["id"])
+
+
+def tore_pruefen(state, bets, ev, league_key, league_name, checked, now):
+    """Update #12: Über/Unter 2,5 Tore für ein Spiel prüfen (eigener Merker, damit es unabhängig vom 1X2 ist)."""
+    key = ev["id"] + "|tore"
+    if key in checked:
+        return
+    outcomes, n_books = analyse_tore(ev)
+    if n_books < MIN_BOOKMAKERS:
+        return  # später nochmal, wenn genug Anbieter Tore-Quoten haben
+    kickoff = parse_ts(ev["commence_time"])
+    match = f"{ev['home_team']} – {ev['away_team']}"
+    tip, _, reason = decide(outcomes)
+    shown = tip or max(outcomes, key=lambda o: o[3])
+    if tip and state["kasse"] < STAKE:
+        tip, reason = None, "Kasse leer"
+    if tip:
+        add_bet(state, bets, ev, league_key, league_name, tip, STAKE, "Value", now, markt="Tore")
+        why = f"Quote {tip[1]:.2f}, faire Chance {tip[2] * 100:.0f} %, Value +{(tip[3] - 1) * 100:.1f} %"
+        decision = f"TIPP: {tip[0]}"
+    else:
+        why, decision = reason.replace("bester Tipp ", "bester Tore-Tipp "), "kein Tipp (Tore)"
+    append_csv(LOG_FILE, LOG_HEADER, [local(now), league_name, match, local(kickoff), decision, why])
+    append_csv(ANALYSE_FILE, ANALYSE_HEADER, [
+        local(now), league_name, ev["home_team"], ev["away_team"], local(kickoff), shown[0],
+        f"{shown[1]:.2f}", f"{shown[2] * 100:.1f}", f"{1 / shown[2]:.2f}", f"{(shown[3] - 1) * 100:+.1f}",
+        n_books, decision, why])
+    print(f"{match} (Tore): {decision} – {why}")
+    checked.add(key)
+    state["gecheckt"].append(key)
 
 
 # ---------------------------------------------------------------- Notfall-Tipp
@@ -386,6 +461,8 @@ def main():
         b.setdefault("art", "")
         if not b["art"]:
             b["art"] = "Value"
+        if not b.get("markt"):
+            b["markt"] = "1X2"
 
     settle(state, bets, now)
     place_tips(state, bets, now)

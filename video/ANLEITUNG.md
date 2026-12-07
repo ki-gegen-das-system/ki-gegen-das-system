@@ -16,7 +16,8 @@ Mika will ehrliches, kritisches Feedback.
   seiner Checkliste erfüllt sind – und darf jetzt auch auf fallende Kurse setzen („Short“). Regeln in `strategie.py`.
   1. **Markt-Ampel:** S&P 500 über seinem Tagesdurchschnitt → nur Käufe. Darunter → nur Shorts.
   2. **Ausbruch:** Kurs bricht über das Hoch (Kauf) bzw. unter das Tief (Short) der ersten 30 Minuten (15:30–16:00 Uhr).
-  3. **Volumen:** mindestens 1,5× so viel gehandelt wie sonst um diese Uhrzeit (Schnitt der letzten 10 Tage).
+  3. **Volumen:** mindestens 1,2× so viel gehandelt wie sonst um diese Uhrzeit (Schnitt der letzten 10 Tage;
+     bis 07.12. 1,5× – Update #12 für mehr Trades, Backtest: ~1,8 statt 1,1 Trades/Tag, etwas mehr Minus).
   4. **Trend:** Kurs über dem Tagesdurchschnitt und schnelle Linie über der langsamen (Short: beides umgekehrt).
   5. **RSI** (Überhitzung) unter 70 (Short: über 30) – nicht hinterherrennen, wenn es schon zu weit gelaufen ist.
   Dann sofort mit **Stop-Loss** (unter dem 30-Min-Tief, max. 1 ATR entfernt) und **Gewinnziel** (2× so weit wie
@@ -51,7 +52,11 @@ Mika will ehrliches, kritisches Feedback.
   „Momentum-Max“ per Hand mit `probe` = Tag oder `letzter`.
 - **Kicker-Kurt** (grün, `kurt.py`): Tippt mit 10.000 € Spielgeld in 8 Wettbewerben (Bundesliga,
   Champions League, Premier League, La Liga, Serie A, Ligue 1, Europa League, Conference League – Update #6,
-  damit es auch unter der Woche Spiele gibt). 100 € pro Tipp ab **+2 % Value**, Quoten über 6,00 sind ihm zu riskant.
+  damit es auch unter der Woche Spiele gibt) und seit Update #12 (08.12.) auch **2. Bundesliga, Eredivisie und
+  Primeira Liga** = 11 Wettbewerbe. **Neu (Update #12): „Über/Unter 2,5 Tore“** in den 5 Top-Ligen (Bundesliga,
+  Premier League, La Liga, Serie A, Ligue 1) – gleiche Rechnung (faire Chance, Value), Tipp heißt dann
+  „Über 2,5 Tore“ bzw. „Unter 2,5 Tore“ (Spalte `markt` = „Tore“, sonst „1X2“). Für Zuschauer: „Fallen in dem Spiel
+  mindestens 3 Tore – ja oder nein?“ 100 € pro Tipp ab **+2 % Value**, Quoten über 6,00 sind ihm zu riskant.
   **Notfall-Tipp**: Hat er bis Freitag fürs ganze Wochenende keinen Tipp, tippt er sein bestes Spiel mit 50 €.
   **Value einfach erklärt** (für Zuschauer immer so): Münzwurf – Chance 50 %, faire Quote 2,00.
   Bietet jemand 2,04, bekommt man im Schnitt 102 € pro 100 € → +2 % Value. Nur im Durchschnitt, einzelne

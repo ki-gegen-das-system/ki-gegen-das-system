@@ -172,6 +172,16 @@ Ehrlich bleiben: laut Endtest eher leicht im Minus – Experiment, keine Gewinnv
   Vollgas“, ehrlich: Studie früher gut, zuletzt leicht im Minus). Prüfen: liefen die Max-Läufe lückenlos
   (`max_kontostand.csv` alle 5 Min.), gab es FEHLER-Zeilen?
 
+## Update #12 (Mikas OK 07.12., gilt ab Di 08.12.)
+- **Bert:** Volumen-Schwelle 1,2× statt 1,5× (strategie.py). Backtest 8 Aktien: 2018–23 1,1 → 1,8 Trades/Tag,
+  −2.097 → −3.780 $; 2024–26 −667 → −794 $. Ehrlich: mehr Action, etwas mehr Minus. Andere Ideen getestet und
+  verworfen (bringen fast nichts): „nochmal nach Gewinn“, ohne Grenze von 3 Positionen.
+- **Max:** bleibt bei 30 Min. (alle 5 Min.: 20 Trades/Tag, aber 2018–23 −8.956 $; 30 Min.: +5.311 $). Gut fürs Video.
+- **Kurt:** + 2. Bundesliga, Eredivisie, Primeira Liga; + „Über/Unter 2,5 Tore“ in den 5 Top-Ligen. Pokale bewusst
+  nicht (Verlängerung/Elfmeter vs. 90-Min.-Tipp; Halbzeit/Torschütze nicht abrechenbar, nur US-Anbieter).
+  Credits beobachten (500/Monat; jetzt 2 pro Top-Liga-Abfrage) – in der Wochenanalyse 12.12. prüfen.
+- **Erklärvideo „Die 3 Bots“** (Spezial, `video/folgen/spezial_bots.json`) mit diesen Regeln.
+
 ## Offene Punkte (Stand 6.12.)
 - **Woche 30.11.–6.12.**: 0 fehlgeschlagene Läufe (35 Börsen-Bert grün + 12 „cancelled“ = normal, 6 Kurt, 5 Chartdaten,
   5 Probelauf, 9 Stimme). Konto über Nacht ohne Trade diese Woche −0,14 $ (27.→30.11. und 1.→2.12. je −0,07 $) – Ursache

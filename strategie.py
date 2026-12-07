@@ -21,7 +21,7 @@ NY = ZoneInfo("America/New_York")
 
 V2 = dict(
     or_bars=6,            # Eröffnungsspanne = erste 30 Minuten (6 × 5 Min.)
-    vol_factor=1.5,       # Volumen ≥ 1,5× des üblichen Volumens um diese Uhrzeit (Ø 10 Tage)
+    vol_factor=1.2,  # Update #12 (07.12., Mikas OK): 1,2 statt 1,5 -> ca. 1,8 statt 1,1 Trades/Tag       # Volumen ≥ 1,5× des üblichen Volumens um diese Uhrzeit (Ø 10 Tage)
     max_chase_atr=0.5,    # höchstens 0,5 ATR über dem Ausbruchsniveau
     rsi_max=70, rsi_min=30,
     ema_fast=27, ema_slow=63,   # auf 5-Min-Kerzen ≈ Berts Linien (EMA 9/21 auf 15 Min.)
