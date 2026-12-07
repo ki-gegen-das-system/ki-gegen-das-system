@@ -249,70 +249,75 @@
   {
    "szene": "s2",
    "datei": "04.wav",
-   "dauer": 4.263,
-   "text": "Bert ist der Vorsichtige. Oft macht er den ganzen Tag gar nichts.",
-   "hash": "452771e12bb3c6b44eaebafecf3f9b838d8f965b",
-   "pruefung": 1.0,
+   "dauer": 5.974,
+   "text": "Bert ist der Vorsichtige. Meist ein, zwei Trades am Tag, manchmal gar keiner.",
+   "hash": "9fc8649b90e7b1c4f5a1addd1ccf2835abcdc0cd",
+   "pruefung": 0.96,
    "woerter": [
     [
-     "Bert",
+     "Bärd",
      0.0,
-     0.24
+     0.38
     ],
     [
      "ist",
-     0.24,
-     0.54
+     0.38,
+     0.56
     ],
     [
      "der",
-     0.54,
-     0.74
+     0.56,
+     0.88
     ],
     [
-     "Vorsichtige,",
-     0.74,
-     1.48
+     "Vorsichtige.",
+     0.88,
+     1.6
     ],
     [
-     "oft",
-     1.78,
-     2.04
+     "Meist",
+     2.14,
+     2.54
     ],
     [
-     "macht",
-     2.04,
-     2.36
+     "ein,",
+     2.54,
+     2.84
     ],
     [
-     "er",
-     2.36,
-     2.56
+     "zwei",
+     3.26,
+     3.54
     ],
     [
-     "den",
-     2.56,
-     2.74
+     "Trades",
+     3.54,
+     4.06
     ],
     [
-     "ganzen",
-     2.74,
-     2.98
+     "am",
+     4.06,
+     4.18
     ],
     [
-     "Tag",
-     2.98,
-     3.44
+     "Tag,",
+     4.18,
+     4.56
+    ],
+    [
+     "manchmal",
+     4.84,
+     5.1
     ],
     [
      "gar",
-     3.44,
-     3.78
+     5.1,
+     5.46
     ],
     [
-     "nichts.",
-     3.78,
-     4.04
+     "keine.",
+     5.46,
+     5.76
     ]
    ]
   },
@@ -619,6 +624,101 @@
   {
    "szene": "s4",
    "datei": "08.wav",
+   "dauer": 6.58,
+   "text": "Er prüft nur alle dreißig Minuten. Öfter wäre schlechter, dann zappelt der Kurs nur hin und her.",
+   "hash": "79ca6a3fb5600767191127386e40cb231e9dfefb",
+   "pruefung": 0.95,
+   "woerter": [
+    [
+     "Er",
+     0.0,
+     0.12
+    ],
+    [
+     "prüft",
+     0.12,
+     0.64
+    ],
+    [
+     "nur",
+     0.64,
+     0.92
+    ],
+    [
+     "alle",
+     0.92,
+     1.24
+    ],
+    [
+     "30",
+     1.24,
+     1.64
+    ],
+    [
+     "Minuten.",
+     1.64,
+     2.14
+    ],
+    [
+     "Öfter",
+     2.62,
+     3.08
+    ],
+    [
+     "mehrer",
+     3.08,
+     3.42
+    ],
+    [
+     "schlechter,",
+     3.42,
+     3.9
+    ],
+    [
+     "dann",
+     4.34,
+     4.46
+    ],
+    [
+     "zappelt",
+     4.46,
+     4.88
+    ],
+    [
+     "der",
+     4.88,
+     5.08
+    ],
+    [
+     "Kurs",
+     5.08,
+     5.42
+    ],
+    [
+     "nur",
+     5.42,
+     5.62
+    ],
+    [
+     "hin",
+     5.62,
+     5.84
+    ],
+    [
+     "und",
+     5.84,
+     6.1
+    ],
+    [
+     "her.",
+     6.1,
+     6.36
+    ]
+   ]
+  },
+  {
+   "szene": "s4",
+   "datei": "09.wav",
    "dauer": 8.344,
    "text": "Die Regel stammt aus einer Studie. Bis zweitausenddreiundzwanzig lief sie gut, zuletzt eher nicht. Schafft Max es trotzdem?",
    "hash": "c3aeb33e12f5490c97b9d27c59f3585f56365082",
@@ -718,107 +818,172 @@
   },
   {
    "szene": "s5",
-   "datei": "09.wav",
-   "dauer": 7.424,
-   "text": "Drittens: Kicker-Kurt. Er prüft jeden Tag die Spiele aus acht Wettbewerben, von der Bundesliga bis zur Champions League.",
-   "hash": "f82d334a77e108031b8a8da764ea94defbe84204",
-   "pruefung": 0.95,
+   "datei": "10.wav",
+   "dauer": 7.24,
+   "text": "Drittens: Kicker-Kurt. Er prüft jeden Tag die Spiele aus elf Wettbewerben, von der Bundesliga bis Portugal.",
+   "hash": "85767b130aed5e31235f80ca0fca251d158726bb",
+   "pruefung": 0.97,
    "woerter": [
     [
-     "Rittens",
+     "Rippens",
      0.0,
-     0.38
+     0.48
     ],
     [
      "Kickerkurt.",
-     0.38,
-     1.26
+     0.48,
+     1.3
     ],
     [
      "Er",
-     1.62,
+     1.68,
      1.84
     ],
     [
      "prüft",
      1.84,
-     2.28
+     2.32
     ],
     [
      "jeden",
-     2.28,
-     2.46
+     2.32,
+     2.52
     ],
     [
      "Tag",
-     2.46,
-     2.86
+     2.52,
+     2.96
     ],
     [
      "die",
-     2.86,
-     3.08
+     2.96,
+     3.24
     ],
     [
      "Spiele",
-     3.08,
-     3.46
+     3.24,
+     3.66
     ],
     [
      "aus",
-     3.46,
-     3.64
+     3.66,
+     3.84
     ],
     [
-     "acht",
-     3.64,
-     3.94
+     "elf",
+     3.84,
+     4.18
     ],
     [
-     "Wettbewerben,",
-     3.94,
-     4.7
+     "Wettbewerben",
+     4.18,
+     5.02
     ],
     [
      "von",
-     5.06,
-     5.18
+     5.02,
+     5.52
     ],
     [
      "der",
-     5.18,
-     5.32
+     5.52,
+     5.68
     ],
     [
      "Bundesliga",
-     5.32,
-     5.96
+     5.68,
+     6.3
     ],
     [
      "bis",
-     5.96,
-     6.32
+     6.3,
+     6.64
     ],
     [
-     "zur",
-     6.32,
-     6.54
+     "Portugal.",
+     6.64,
+     7.02
+    ]
+   ]
+  },
+  {
+   "szene": "s5",
+   "datei": "11.wav",
+   "dauer": 5.055,
+   "text": "Neu: Er tippt jetzt auch, ob in einem Spiel mindestens drei Tore fallen.",
+   "hash": "025f7b292e5f42c74cf57c142ca952df9e35ed86",
+   "pruefung": 1.0,
+   "woerter": [
+    [
+     "Neu,",
+     0.0,
+     0.52
     ],
     [
-     "Schammchens",
-     6.54,
-     7.04
+     "er",
+     0.66,
+     0.82
     ],
     [
-     "League.",
-     7.04,
-     7.26
+     "tippt",
+     0.82,
+     1.22
+    ],
+    [
+     "jetzt",
+     1.22,
+     1.3
+    ],
+    [
+     "auch,",
+     1.3,
+     1.76
+    ],
+    [
+     "ob",
+     2.1,
+     2.38
+    ],
+    [
+     "in",
+     2.38,
+     2.54
+    ],
+    [
+     "einem",
+     2.54,
+     2.78
+    ],
+    [
+     "Spiel",
+     2.78,
+     3.1
+    ],
+    [
+     "mindestens",
+     3.1,
+     3.92
+    ],
+    [
+     "drei",
+     3.92,
+     4.18
+    ],
+    [
+     "Tore",
+     4.18,
+     4.54
+    ],
+    [
+     "fallen.",
+     4.54,
+     4.82
     ]
    ]
   },
   {
    "szene": "s6",
-   "datei": "10.wav",
+   "datei": "12.wav",
    "dauer": 9.586,
    "text": "Aus den Quoten vieler Anbieter berechnet er die faire Chance. Ist eine Quote mindestens zwei Prozent besser als fair, tippt er hundert Euro.",
    "hash": "cd6affb365a3afaa320179b03d3166baf8ff8c6d",
@@ -943,7 +1108,7 @@
   },
   {
    "szene": "s6",
-   "datei": "11.wav",
+   "datei": "13.wav",
    "dauer": 8.43,
    "text": "Wie beim Münzwurf: Fair wäre eine Quote von zwei. Gibt es zwei Komma null vier, gewinnt man auf Dauer. Aber nur im Schnitt.",
    "hash": "67c7adacfdd98cc4ce97d34122d5e1d22422ab19",
@@ -1058,7 +1223,7 @@
   },
   {
    "szene": "s7",
-   "datei": "12.wav",
+   "datei": "14.wav",
    "dauer": 6.662,
    "text": "Wichtig: Es ist nur Spielgeld. Jeder Trade und jeder Tipp steht öffentlich auf GitHub, auch die Verluste.",
    "hash": "278260f51b9f8272336d13b822617c3d01ac4499",
@@ -1153,7 +1318,7 @@
   },
   {
    "szene": "s8",
-   "datei": "13.wav",
+   "datei": "15.wav",
    "dauer": 4.128,
    "text": "Vorsicht, Vollgas oder Fußball. Wer liegt am Ende vorne?",
    "hash": "23ad1c03826e1938e59276b8cf79f7b5e9556099",
