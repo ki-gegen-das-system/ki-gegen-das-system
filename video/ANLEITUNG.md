@@ -35,6 +35,20 @@ Mika will ehrliches, kritisches Feedback.
   **US-Börsenkalender:** Do 26.11. zu (Thanksgiving), Fr 27.11. nur bis 19:00 Uhr, Do 24.12. nur bis 19:00 Uhr,
   Fr 25.12. und Fr 1.1. zu. An geschlossenen Tagen handelt Bert nicht – Folge ohne Bert-Trades bauen
   (z. B. Erklärstück, Kurt im Fokus).
+- **Momentum-Max** (orange, `max.py`, ab **Di 08.12.2026**, Update #11 – Mikas Entscheidung 25.11.): zweiter
+  Trading-Bot, der „Actionbot“. Eigenes Alpaca-Demokonto (100.000 $, Max nutzt virtuell 10.000 $ wie Bert),
+  dieselben 8 Werte wie Bert → Duell **„Vorsicht gegen Vollgas“**. Strategie: Rauschzonen-Momentum aus einer
+  Studie von 2024 (siehe `forschung/ERGEBNIS.md`). **Einfach erklärt:** Jede Aktie schwankt nach der Eröffnung
+  normalerweise um einen bestimmten Betrag – die „Rauschzone“ (Schnitt der letzten 14 Tage zur selben Uhrzeit).
+  Bricht der Kurs nach oben raus, kauft Max; nach unten, shortet er. Er entscheidet nur zur vollen und halben
+  Stunde (16:00 … 21:30 Uhr). Raus, wenn der Kurs zurück in die Zone fällt oder unter den Tagesdurchschnitt
+  (Short: darüber), spätestens zum Schlusskurs (Order „SCHLUSS“ um 21:46 Uhr). Größe: Ziel 2 % Tagesschwankung,
+  höchstens 4-facher Hebel, verteilt auf 8 Werte → oft nur 1–10 Aktien pro Trade, also kleine Beträge.
+  **Ehrlich:** Studie 2018–2023 im Plus, im Endtest 2024–2026 mit diesen 8 Werten leicht im Minus → Max ist ein
+  Live-Experiment („Funktioniert die Studie noch?“), keine Gewinnversprechen. Daten: `data/max_trades.csv`,
+  `max_entscheidungen.csv` (KAUF/SHORT/VERKAUF/EINDECKEN/SCHLUSS mit Grund), `max_kontostand.csv`,
+  `max_signale.csv` (jede Entscheidung: Kurs, obere/untere Grenze, VWAP). Probelauf ohne Orders: Workflow
+  „Momentum-Max“ per Hand mit `probe` = Tag oder `letzter`.
 - **Kicker-Kurt** (grün, `kurt.py`): Tippt mit 10.000 € Spielgeld in 8 Wettbewerben (Bundesliga,
   Champions League, Premier League, La Liga, Serie A, Ligue 1, Europa League, Conference League – Update #6,
   damit es auch unter der Woche Spiele gibt). 100 € pro Tipp ab **+2 % Value**, Quoten über 6,00 sind ihm zu riskant.
@@ -96,6 +110,9 @@ Mika will ehrliches, kritisches Feedback.
    Hat er nichts gehandelt: Chart von SPY („so lief der Markt") und erklären, warum kein Signal kam.
    Optional `linien` (z. B. Kaufpreis vom Vortag, Stop und Ziel aus SCHUTZ) und `markierungen` (z. B. Börsenstart).
    Ab Bert 2.0 zeigt der Chart automatisch die 30-Min-Spanne (Kasten) und den Tagesdurchschnitt (lila Linie).
+   Für Momentum-Max: `"bot": "max"` – zeigt die Rauschzone (orange Stufen, alle 30 Min.) und den Tagesdurchschnitt,
+   Pfeile aus `max_trades.csv`. Auch `trades`, `bilanz`, `konto` kennen `"bot": "max"`; `stand` zeigt ab 08.12.
+   automatisch alle drei Bots. Pro Folge den Bot mit der meisten Action in den Fokus, die anderen im `stand`.
    `checkliste` – für jeden Trade (oder den spannendsten) die 5 Punkte mit Haken. Auch stark: eine fast
    erfüllte Checkliste („4 von 5 – das Volumen fehlte, darum kein Kauf“).
 3. `trades` – Berts Logbuch mit Gründen (+ Ergebnis abgeschlossener Trades). Bei vielen Zeilen lässt die Szene

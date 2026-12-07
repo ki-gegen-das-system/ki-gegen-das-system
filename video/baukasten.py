@@ -76,6 +76,7 @@ YELLOW = (255, 210, 63)
 ORANGE = (255, 159, 67)
 PURPLE = (190, 125, 255)    # Tagesdurchschnitt (VWAP), Bert 2.0
 V2_START = "2026-11-26"     # ab diesem US-Handelstag handelt Bert 2.0 (erster echter Tag: 27.11.)
+MAX_START = "2026-12-08"    # Momentum-Max (zweiter Trading-Bot, orange) handelt ab diesem Tag
 OPENING = {"Kauf", "Short"}         # eröffnet eine Position
 BUYS = {"Kauf", "Eindecken"}        # Kauf-Richtung (grüner Pfeil von unten)
 
@@ -201,16 +202,46 @@ def _base():
 
 
 BASE = _base()
+def make_max(size=420):
+    """Momentum-Max: orange, Blitz auf der Stirn, Pfeil nach oben (Momentum)."""
+    img = make_robot(ORANGE, "bert", size)
+    s = size
+    d = ImageDraw.Draw(img)
+    dark = (12, 17, 30, 255)
+    # „$“ und Krawatte von Bert übermalen
+    d.rounded_rectangle((s * .36, s * .21, s * .64, s * .31), int(s * .02), fill=ORANGE + (255,))
+    d.polygon([(s * .44, s * .84), (s * .56, s * .84), (s * .57, s * 1.0), (s * .43, s * 1.0)], fill=(0, 0, 0, 0))
+    # Blitz
+    d.polygon([(s * .53, s * .215), (s * .45, s * .27), (s * .5, s * .27), (s * .46, s * .31), (s * .56, s * .255),
+               (s * .51, s * .255)], fill=dark)
+    # Pfeil nach oben rechts unten
+    bx, by = s * .82, s * .84
+    d.ellipse((bx - s * .12, by - s * .12, bx + s * .12, by + s * .12), fill=YELLOW + (255,))
+    d.polygon([(bx, by - s * .08), (bx - s * .06, by), (bx - s * .02, by), (bx - s * .02, by + s * .07),
+               (bx + s * .02, by + s * .07), (bx + s * .02, by), (bx + s * .06, by)], fill=dark)
+    return img
+
+
 ICON_B = make_robot(BLUE, "bert", 120).resize((60, 60), Image.LANCZOS)
 ICON_K = make_robot(GREEN, "kurt", 120).resize((60, 60), Image.LANCZOS)
+ICON_M = make_max(120).resize((60, 60), Image.LANCZOS)
+ICON_B3, ICON_K3, ICON_M3 = (i.resize((50, 50), Image.LANCZOS) for i in (ICON_B, ICON_K, ICON_M))
 
 
 def chrome(img, ep):
     """Kopfzeile + Transparenz-Zeile (auf jeder Szene gleich)."""
-    img.alpha_composite(ICON_B, (70, 225))
-    img.alpha_composite(ICON_K, (118, 225))
-    T(img, "KI GEGEN DAS SYSTEM", 32, WHITE, 196, 256, SEMI, anchor="l")
-    T(img, f"FOLGE {ep['folge']} · {ep.get('titel', '')}".strip(" ·"), 28, GREY, 1010, 256, MONO, anchor="r")
+    if str(ep.get("datum", "")) >= MAX_START:   # drei Bots: Bert, Kurt, Max
+        for i, ic in enumerate((ICON_B3, ICON_K3, ICON_M3)):
+            img.alpha_composite(ic, (68 + i * 42, 231))
+        T(img, "KI GEGEN DAS SYSTEM", 30, WHITE, 208, 256, SEMI, anchor="l")
+        frei = 1010 - (208 + font(SEMI, 30).getlength("KI GEGEN DAS SYSTEM")) - 24
+    else:
+        img.alpha_composite(ICON_B, (70, 225))
+        img.alpha_composite(ICON_K, (118, 225))
+        T(img, "KI GEGEN DAS SYSTEM", 32, WHITE, 196, 256, SEMI, anchor="l")
+        frei = 1010 - (196 + font(SEMI, 32).getlength("KI GEGEN DAS SYSTEM")) - 24
+    kopf = f"FOLGE {ep['folge']} · {ep.get('titel', '')}".strip(" ·")
+    T(img, kopf, fit(kopf, MONO, 28, frei), GREY, 1010, 256, MONO, anchor="r")
     d = ImageDraw.Draw(img)
     d.line([(70, 302), (1010, 302)], fill=LINE + (255,), width=2)
     T(img, "Demokonto · kein echtes Geld · alle Trades öffentlich auf GitHub", 26, DIM, W / 2, 336, SEMI)
@@ -238,20 +269,20 @@ def boersenzeit(day, d):
     return {key: (v[:n] if isinstance(v, list) and len(v) == len(k) else v) for key, v in d.items()}
 
 
-def trades_on(day, symbol=None):
+def trades_on(day, symbol=None, bot="bert"):
     out = []
-    for r in read_csv("bert_trades.csv"):
+    for r in read_csv(f"{bot}_trades.csv"):
         if r["zeit"].startswith(day) and (symbol is None or r["symbol"] == symbol):
             out.append(r)
     return out
 
 
-def trade_rows(day, symbol=None, quelle=None):
+def trade_rows(day, symbol=None, quelle=None, bot="bert"):
     """Trades des Tages: echt (bert_trades.csv) oder aus dem Probelauf (data/trockenlauf/<Tag>_trades.csv)."""
     if quelle == "trockenlauf":
         rows = read_csv(os.path.join("trockenlauf", f"{day}_trades.csv"))
         return [r for r in rows if r["zeit"].startswith(day) and (symbol is None or r["symbol"] == symbol)]
-    return trades_on(day, symbol)
+    return trades_on(day, symbol, bot)
 
 
 def vwap15(k):
@@ -264,8 +295,8 @@ def vwap15(k):
     return out
 
 
-def equity_rows(day=None):
-    rows = read_csv("bert_kontostand.csv")
+def equity_rows(day=None, bot="bert"):
+    rows = read_csv(f"{bot}_kontostand.csv")
     return [r for r in rows if day is None or r["zeit"].startswith(day)]
 
 
@@ -338,15 +369,25 @@ class Chart(Scene):
         self.k, self.e9, self.e21 = d["kerzen"], d["ema9"], d["ema21"]
         pf = self.s.get("pfeile", True)
         self.probe = pf == "trockenlauf"
-        self.trades = [] if pf is False else trade_rows(self.day, self.sym, "trockenlauf" if self.probe else None)
-        self.v2 = bool(self.s.get("bert2", self.day >= V2_START))
+        self.bot = self.s.get("bot", "bert")
+        self.trades = [] if pf is False else trade_rows(self.day, self.sym, "trockenlauf" if self.probe else None,
+                                                        self.bot)
+        self.v2 = bool(self.s.get("bert2", self.day >= V2_START)) and self.bot == "bert"
         self.vwap, self.spanne = None, None
+        self.band = []
+        if self.bot == "max":   # Momentum-Max: Rauschzone (orange) + Tagesdurchschnitt, keine Bert-Linien
+            self.vwap = d.get("vwap") or vwap15(self.k)
+            for r in read_csv("max_signale.csv"):
+                if r["zeit"].startswith(self.day) and r["symbol"] == self.sym:
+                    self.band.append((r["zeit"][11:16], float(r["obere_grenze"]), float(r["untere_grenze"])))
+            self.e9 = self.e21 = []
         if self.v2:
             self.vwap = d.get("vwap") or vwap15(self.k)
             self.spanne = d.get("spanne")
             if not self.spanne and len(self.k) > 2 and self.k[0][0] == "15:30" and self.k[1][0] == "15:45":
                 self.spanne = [min(x[3] for x in self.k[:2]), max(x[2] for x in self.k[:2])]
-        extra = [v for v in (self.vwap or []) if v is not None] + list(self.spanne or [])
+        extra = [v for v in (self.vwap or []) if v is not None] + list(self.spanne or []) + \
+            [v for _, a, b in self.band for v in (a, b)]
         lows = [x[3] for x in self.k] + [float(t["preis_usd"]) for t in self.trades]
         highs = [x[2] for x in self.k] + [float(t["preis_usd"]) for t in self.trades]
         lo, hi = min(lows + self.e21 + self.e9 + extra), max(highs + self.e21 + self.e9 + extra)
@@ -382,7 +423,10 @@ class Chart(Scene):
             T(st, "PROBELAUF · kein echter Trade", 24, ORANGE, 990, 515, SEMI, anchor="r")
         else:
             T(st, "Quelle: Alpaca (IEX)", 24, DIM, 990, 515, SEMI, anchor="r")
-        if self.v2:
+        if self.bot == "max":
+            T(st, "▬ Rauschzone", 26, ORANGE, 90, 1170, SEMI, anchor="l")
+            T(st, "—— Tagesdurchschnitt", 26, PURPLE, 990, 1170, SEMI, anchor="r")
+        elif self.v2:
             T(st, "—— schnelle Linie", 26, BLUE, 90, 1170, SEMI, anchor="l")
             T(st, "—— langsame Linie", 26, YELLOW, W / 2 - 10, 1170, SEMI)
             T(st, "—— Tagesdurchschnitt", 26, PURPLE, 990, 1170, SEMI, anchor="r")
@@ -488,7 +532,19 @@ class Chart(Scene):
                 d.line(pts, fill=PURPLE + (255,), width=4, joint="curve")
         for vals, col in ((self.e21, YELLOW), (self.e9, BLUE)):
             pts = [(self.x(i), self.y(v)) for i, v in enumerate(vals[:m])]
-            d.line(pts, fill=col + (255,), width=5, joint="curve")
+            if len(pts) >= 2:
+                d.line(pts, fill=col + (255,), width=5, joint="curve")
+        if self.band:   # Rauschzone: Stufen zwischen den Entscheidungen (alle 30 Min.)
+            bx = [self.box[0] + (self.box[2] - self.box[0]) * (self.idx_of(z) + 0.5) / n for z, _, _ in self.band]
+            for j, (z, ob, un) in enumerate(self.band):
+                xa = bx[j]
+                xb = bx[j + 1] if j + 1 < len(bx) else self.box[2]
+                if (self.idx_of(z) + 0.5) > reveal:
+                    break
+                xb = min(xb, self.box[0] + (self.box[2] - self.box[0]) * reveal / n)
+                d.rectangle((xa, self.y(ob), xb, self.y(un)), fill=ORANGE + (28,))
+                for yy in (self.y(ob), self.y(un)):
+                    d.line([(xa, yy), (xb, yy)], fill=ORANGE + (230,), width=4)
         img.alpha_composite(lay)
         # Markierungen (z. B. „Bert wacht auf")
         for mk in self.s.get("markierungen", []):
@@ -535,13 +591,14 @@ class Chart(Scene):
 class Trades(Scene):
     def prepare(self, dur):
         super().prepare(dur)
-        rows = [r for r in read_csv("bert_entscheidungen.csv") if r["zeit"].startswith(self.day)]
+        self.bot = self.s.get("bot", "bert")
+        rows = [r for r in read_csv(f"{self.bot}_entscheidungen.csv") if r["zeit"].startswith(self.day)]
         if self.s.get("symbol"):  # optional: nur eine Aktie
             rows = [r for r in rows if r["symbol"] == self.s["symbol"]]
         if self.s.get("aktionen"):  # optional: z. B. ["KAUF", "VERKAUF"]
             rows = [r for r in rows if r["aktion"] in self.s["aktionen"]]
         # Platz für die Ergebnis-Zeilen unten lassen (sonst überlappen sie das Logbuch)
-        sells = [x for x in trades_on(self.day, self.s.get("symbol"))
+        sells = [x for x in trades_on(self.day, self.s.get("symbol"), self.bot)
                  if x["aktion"] in ("Verkauf", "Eindecken") and x.get("gewinn_usd")]
         max_rows = 4 if sells and self.s.get("ergebnis") != "summe" else 6
         if len(rows) > max_rows:  # zu voll: Stop/Ziel-Zeilen (SCHUTZ) zuerst weglassen
@@ -549,12 +606,13 @@ class Trades(Scene):
         self.rows = rows[-max_rows:]
 
     def draw(self, img, f, t):
-        appear(img, self.s.get("titel", "Berts Entscheidungen"), 64, WHITE, 450, f, 0.0)
+        appear(img, self.s.get("titel", "Max' Entscheidungen" if self.bot == "max" else "Berts Entscheidungen"),
+               64, WHITE, 450, f, 0.0)
         panel(img, (60, 520, 1020, 1190), fill=(6, 8, 15))
         d = ImageDraw.Draw(img)
         for i, c in enumerate((RED, YELLOW, GREEN)):
             d.ellipse((92 + i * 40, 548, 116 + i * 40, 572), fill=c + (255,))
-        T(img, "data/bert_entscheidungen.csv", 24, DIM, 990, 560, MONO_REG, anchor="r")
+        T(img, f"data/{self.bot}_entscheidungen.csv", 24, DIM, 990, 560, MONO_REG, anchor="r")
         if not self.rows:
             appear(img, "Heute keine Aktion – kein Signal.", 40, GREY, 800, f, 0.1, MONO)
             return
@@ -567,7 +625,7 @@ class Trades(Scene):
                 continue
             akt = r["aktion"]
             col = {"KAUF": GREEN, "EINDECKEN": GREEN, "VERKAUF": RED, "SHORT": RED, "SICHERUNG": YELLOW,
-                   "SCHUTZ": YELLOW, "TAGESLIMIT": ORANGE}.get(akt, GREY)
+                   "SCHUTZ": YELLOW, "SCHLUSS": YELLOW, "TAGESLIMIT": ORANGE}.get(akt, GREY)
             line = f"{r['zeit'][11:16]}  {r['symbol']:<5} {akt}"
             if r.get("preis_usd"):
                 line += f"  {num(float(r['preis_usd']))} $"
@@ -579,7 +637,7 @@ class Trades(Scene):
             y += 130 if big else 88 if summe else 98
         # Ergebnis abgeschlossener Trades
         ys = 1050
-        sells = [x for x in trades_on(self.day, self.s.get("symbol"))
+        sells = [x for x in trades_on(self.day, self.s.get("symbol"), self.bot)
                  if x["aktion"] in ("Verkauf", "Eindecken") and x.get("gewinn_usd")]
         if self.s.get("ergebnis") == "summe" and sells:  # optional: Summe statt der letzten zwei Verkäufe
             a = ease_out(prog(f, 0.45, 0.1))
@@ -599,14 +657,15 @@ class Trades(Scene):
 class Konto(Scene):
     def prepare(self, dur):
         super().prepare(dur)
-        self.rows = equity_rows(self.day)
-        allrows = equity_rows()
+        self.bot = self.s.get("bot", "bert")
+        self.rows = equity_rows(self.day, self.bot)
+        allrows = equity_rows(None, self.bot)
         self.last = latest_before(allrows, self.day)
         prev = [r for r in allrows if r["zeit"][:10] < self.day]
         self.start_day = float(prev[-1]["kontostand_usd"]) if prev else 10000.0
 
     def draw(self, img, f, t):
-        appear(img, "Berts Konto heute", 64, WHITE, 450, f, 0.0)
+        appear(img, "Max' Konto heute" if self.bot == "max" else "Berts Konto heute", 64, WHITE, 450, f, 0.0)
         panel(img, (60, 520, 1020, 1000))
         vals = [self.start_day] + [float(r["kontostand_usd"]) for r in self.rows]
         times = ["Start"] + [r["zeit"][11:16] for r in self.rows]
@@ -790,25 +849,32 @@ class Stand(Scene):
         super().prepare(dur)
         b = latest_before(equity_rows(), self.day)
         k = latest_before(read_csv("kurt_kontostand.csv"), self.day)
+        m = latest_before(equity_rows(None, "max"), self.day) if self.day >= MAX_START else None
         self.bert = (float(b["kontostand_usd"]), float(b["gewinn_prozent"])) if b else (10000.0, 0.0)
         self.kurt = (float(k["kontostand_eur"]), float(k["gewinn_prozent"])) if k else (10000.0, 0.0)
+        self.max = (float(m["kontostand_usd"]), float(m["gewinn_prozent"])) if m else None
 
     def draw(self, img, f, t):
         appear(img, "ZWISCHENSTAND", 92, YELLOW, 450, f, 0.0)
-        big_b = make_robot(BLUE, "bert", 160)
-        big_k = make_robot(GREEN, "kurt", 160)
-        for i, (name, icon, (amt, p), cur, col) in enumerate(
-                (("BERT", big_b, self.bert, "$", BLUE), ("KURT", big_k, self.kurt, "€", GREEN))):
-            cx = 290 + i * 500
+        bots = [("BERT", make_robot(BLUE, "bert", 160), self.bert, "$", BLUE),
+                ("KURT", make_robot(GREEN, "kurt", 160), self.kurt, "€", GREEN)]
+        if self.max:
+            bots.insert(1, ("MAX", make_max(160), self.max, "$", ORANGE))
+        n = len(bots)
+        breite = 450 if n == 2 else 300
+        for i, (name, icon, (amt, p), cur, col) in enumerate(bots):
+            cx = (290 + i * 500) if n == 2 else (200 + i * 340)
             a = ease_out(prog(f, 0.08 + i * 0.1, 0.1))
             if a <= 0:
                 continue
-            panel(img, (cx - 225, 540, cx + 225, 1060), outline=col, alpha=a, r=36, width=4)
-            put(img, icon, cx, 640, a)
-            T(img, name, 60, col, cx, 770, BLACK, a)
-            T(img, pct(p), 80, GREEN if p > 0 else RED if p < 0 else GREY, cx, 880, BLACK, a)
-            T(img, f"{num(amt)} {cur}", 40, WHITE, cx, 980, BOLD, a)
-        lead = "Bert führt" if self.bert[1] > self.kurt[1] else "Kurt führt" if self.kurt[1] > self.bert[1] else "Gleichstand"
+            panel(img, (cx - breite / 2, 540, cx + breite / 2, 1060), outline=col, alpha=a, r=36, width=4)
+            put(img, icon if n == 2 else icon.resize((130, 130), Image.LANCZOS), cx, 640, a)
+            T(img, name, 60 if n == 2 else 52, col, cx, 770, BLACK, a)
+            T(img, pct(p), 80 if n == 2 else 58, GREEN if p > 0 else RED if p < 0 else GREY, cx, 880, BLACK, a)
+            T(img, f"{num(amt)} {cur}", 40 if n == 2 else 32, WHITE, cx, 980, BOLD, a)
+        best = max(bots, key=lambda x: x[2][1])
+        gleich = sum(1 for x in bots if x[2][1] == best[2][1]) > 1
+        lead = "Gleichstand" if gleich else f"{best[0].capitalize()} führt"
         appear(img, lead, 72, WHITE, 1150, f, 0.4)
 
 
@@ -835,7 +901,8 @@ class Bilanz(Scene):
         super().prepare(dur)
         offen, self.rows = {}, []
         self.probe = self.s.get("quelle") == "trockenlauf"
-        for r in trade_rows(self.day, None, self.s.get("quelle")):
+        self.bot = self.s.get("bot", "bert")
+        for r in trade_rows(self.day, None, self.s.get("quelle"), self.bot):
             sym, n = r["symbol"], int(float(r["stueck"]))
             o = offen.setdefault(sym, {"start": r["zeit"][11:16], "stueck": 0, "gewinn": 0.0, "short": False})
             if r["aktion"] in OPENING:
@@ -857,7 +924,7 @@ class Bilanz(Scene):
         if self.probe:
             T(img, "PROBELAUF · data/trockenlauf/", 24, ORANGE, 990, 555, MONO_REG, anchor="r")
         else:
-            T(img, "data/bert_trades.csv", 24, DIM, 990, 555, MONO_REG, anchor="r")
+            T(img, f"data/{self.bot}_trades.csv", 24, DIM, 990, 555, MONO_REG, anchor="r")
         n = max(1, len(self.rows))
         step = min(62, 470 / n)
         y = 615

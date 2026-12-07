@@ -162,6 +162,16 @@ Start geplant Mo 30.11. Videos: täglich der Bot mit der meisten Action im Fokus
 Ehrlich bleiben: laut Endtest eher leicht im Minus – Experiment, keine Gewinnversprechen. Content-Idee: eigene Folge „150 Strategien getestet – das kam raus“ (ehrlich, nur echte Zahlen aus
 `forschung/LOG.md`).
 
+## Update #11 – Momentum-Max (gebaut Mo 07.12., erster Handelstag Di 08.12.)
+- Mika hat das zweite Demokonto angelegt (Keys als Secrets MAX_API_KEY/MAX_SECRET_KEY). Probelauf 04.12. mit
+  Max' Keys ✓ (Konto erreichbar, Short erlaubt): 8 Einstiege, −4,31 $ ohne Kosten – kleine Beträge, viel Action.
+- Rechnung live = Labor geprüft (Grenzen, VWAP, Hebel und Trades an einem Testtag identisch).
+- Workflow `max.yml` (Staffellauf wie Bert, eigene Warteschlange), Logbücher `data/max_*`.
+- Baukasten: `"bot": "max"` für chart/trades/bilanz/konto, Kopfzeile und `stand` mit drei Bots ab 08.12.
+- **Erste Folge mit Max (Di 08.12.):** Max vorstellen (Rauschzone einfach erklären, Duell „Vorsicht gegen
+  Vollgas“, ehrlich: Studie früher gut, zuletzt leicht im Minus). Prüfen: liefen die Max-Läufe lückenlos
+  (`max_kontostand.csv` alle 5 Min.), gab es FEHLER-Zeilen?
+
 ## Offene Punkte (Stand 6.12.)
 - **Woche 30.11.–6.12.**: 0 fehlgeschlagene Läufe (35 Börsen-Bert grün + 12 „cancelled“ = normal, 6 Kurt, 5 Chartdaten,
   5 Probelauf, 9 Stimme). Konto über Nacht ohne Trade diese Woche −0,14 $ (27.→30.11. und 1.→2.12. je −0,07 $) – Ursache
