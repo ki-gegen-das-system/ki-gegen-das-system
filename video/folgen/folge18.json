@@ -66,12 +66,33 @@
    "titel": "Fast: Short S&P 500",
    "sprecher": [
     {
-     "sag": "Um siebzehn Uhr bricht der S und P unter sein Tief. Aber nur eins Komma zwei mal so viel Volumen wie normal. Vier von fünf, kein Trade.",
-     "zeig": "Um 17 Uhr bricht der S&P unter sein Tief. Aber nur 1,2× so viel Volumen wie normal. 4 von 5, kein Trade."
+     "sag": "Um siebzehn Uhr bricht der S und P unter sein Tief. Aber nur etwa eins Komma zwei mal so viel Volumen wie normal. Vier von fünf, kein Trade.",
+     "zeig": "Um 17 Uhr bricht der S&P unter sein Tief. Aber nur etwa 1,2× so viel Volumen wie normal. 4 von 5, kein Trade."
     },
     {
      "sag": "Heute einundzwanzig Mal vier von fünf. Neunzehn Mal fehlte das Volumen.",
      "zeig": "Heute 21× 4 von 5. 19× fehlte das Volumen."
+    }
+   ]
+  },
+  {
+   "typ": "update",
+   "nummer": 12,
+   "titel": "Mehr Action ab morgen",
+   "punkte": [
+    "Bert: 1,2× Volumen statt 1,5×",
+    "Im Test: mehr Trades, etwas mehr Minus",
+    "Kurt: 3 Ligen mehr (11 Wettbewerbe)",
+    "Kurt: neu „Über/Unter 2,5 Tore“"
+   ],
+   "sprecher": [
+    {
+     "sag": "Darum gibt es Update zwölf. Ab morgen reicht Bert eins Komma zwei mal so viel Volumen. Im Test gab das mehr Trades, aber auch etwas mehr Minus.",
+     "zeig": "Darum gibt es Update #12. Ab morgen reicht Bert 1,2× so viel Volumen. Im Test gab das mehr Trades, aber auch etwas mehr Minus."
+    },
+    {
+     "sag": "Kurt bekommt drei Ligen dazu und tippt neu auch auf Tore: Fallen mindestens drei oder nicht?",
+     "zeig": "Kurt bekommt 3 Ligen dazu und tippt neu auch auf Tore: Fallen mindestens 3 oder nicht?"
     }
    ]
   },
@@ -82,8 +103,8 @@
    "titel": "Champions League Mittwoch",
    "sprecher": [
     {
-     "sag": "Kurt prüft neun Champions-League-Spiele für Mittwoch. Bester Wert: Real Madrid bei Arsenal, nur plus eins Komma vier Prozent. Kein Tipp.",
-     "zeig": "Kurt prüft 9 Champions-League-Spiele für Mittwoch. Bester Wert: Real Madrid bei Arsenal, nur +1,4 %. Kein Tipp."
+     "sag": "Heute prüft Kurt neun Champions-League-Spiele. Am knappsten: Real Madrid mit plus eins Komma vier Prozent. Kein Tipp.",
+     "zeig": "Heute prüft Kurt 9 Champions-League-Spiele. Am knappsten: Real Madrid mit +1,4 %. Kein Tipp."
     }
    ]
   },

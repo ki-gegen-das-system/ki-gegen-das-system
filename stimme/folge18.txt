@@ -4,8 +4,10 @@ s2|Der Absturz kam schon vor dem Börsenstart. Tesla startet fast zehn Prozent u
 s2|Danach bleibt Tesla den ganzen Tag im Kasten der ersten dreißig Minuten. Kein Ausbruch, also kein Trade.
 s2|Solche Sprünge vor dem Start kann ein Daytrader nicht mitnehmen.
 s3|Auch der ganze Markt fällt, der S und P fünfhundert ein Prozent unter Freitag. Fast den ganzen Tag unter dem Tagesdurchschnitt. Bert darf also nur shorten.
-s4|Um siebzehn Uhr bricht der S und P unter sein Tief. Aber nur eins Komma zwei mal so viel Volumen wie normal. Vier von fünf, kein Trade.
+s4|Um siebzehn Uhr bricht der S und P unter sein Tief. Aber nur etwa eins Komma zwei mal so viel Volumen wie normal. Vier von fünf, kein Trade.
 s4|Heute einundzwanzig Mal vier von fünf. Neunzehn Mal fehlte das Volumen.
-s5|Kurt prüft neun Champions-League-Spiele für Mittwoch. Bester Wert: Real Madrid bei Arsenal, nur plus eins Komma vier Prozent. Kein Tipp.
-s6|Zwischenstand: Kurt plus fünf Prozent, Bert minus null Komma acht.
-s7|Ab morgen bekommt Bert Konkurrenz: Momentum-Max, der Actionbot. Vorsicht gegen Vollgas. Wer liegt vorne?
+s5|Darum gibt es Update zwölf. Ab morgen reicht Bert eins Komma zwei mal so viel Volumen. Im Test gab das mehr Trades, aber auch etwas mehr Minus.
+s5|Kurt bekommt drei Ligen dazu und tippt neu auch auf Tore: Fallen mindestens drei oder nicht?
+s6|Heute prüft Kurt neun Champions-League-Spiele. Am knappsten: Real Madrid mit plus eins Komma vier Prozent. Kein Tipp.
+s7|Zwischenstand: Kurt plus fünf Prozent, Bert minus null Komma acht.
+s8|Ab morgen bekommt Bert Konkurrenz: Momentum-Max, der Actionbot. Vorsicht gegen Vollgas. Wer liegt vorne?
