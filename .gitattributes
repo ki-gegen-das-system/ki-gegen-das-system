@@ -3,3 +3,7 @@
 data/bert_kontostand.csv merge=union
 data/bert_entscheidungen.csv merge=union
 data/bert_trades.csv merge=union
+data/max_kontostand.csv merge=union
+data/max_entscheidungen.csv merge=union
+data/max_trades.csv merge=union
+data/max_signale.csv merge=union

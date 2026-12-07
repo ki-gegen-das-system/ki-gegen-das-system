@@ -33,7 +33,7 @@ import bert
 
 FENSTER_MIN = 225   # so früh vor Börsenbeginn darf ein Lauf schon anmelden und warten (3 Std. 45 Min.)
 VORLAUF_MIN = 3     # so viele Minuten vor Börsenbeginn aufwachen
-WORKFLOW = "bert.yml"
+WORKFLOW = os.environ.get("STAFFEL_WORKFLOW", "bert.yml")   # Momentum-Max nutzt dieselbe Staffel (max.yml)
 
 
 def naechsten_lauf_starten():

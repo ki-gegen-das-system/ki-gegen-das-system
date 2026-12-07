@@ -1,0 +1,93 @@
+name: Momentum-Max
+
+on:
+  schedule:
+    # Wie Börsen-Bert (Staffellauf, Update #10): Mo–Fr ab 12:12 Uhr dt. Zeit alle 30 Min. als Ersatz;
+    # jeder Lauf meldet selbst seinen Nachfolger an, solange die Börse offen ist (staffel.py).
+    # Momentum-Max entscheidet nur zur vollen/halben Stunde (16:00 … 21:30 Uhr), prüft aber alle 5 Min.
+    - cron: "12,42 11-21 * * 1-5"
+  workflow_dispatch:      # erlaubt "Run workflow" per Hand
+    inputs:
+      staffel_test:
+        description: "Nur Technik-Test: meldet genau einen Folgelauf an"
+        type: boolean
+        default: false
+      probe:
+        description: "Probelauf ohne Orders (Tag JJJJ-MM-TT oder 'letzter')"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  actions: write          # Update #10: Bert darf seinen nächsten Lauf selbst anmelden
+
+concurrency:
+  group: momentum-max     # eigene Warteschlange, kommt Bert und Kurt nicht in die Quere
+  cancel-in-progress: false
+
+jobs:
+  handeln:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340  # Warten vor Börsenbeginn (max. 230) + Handeln (max. 95) + Speichern
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # immer den neuesten Stand holen (nicht den vom Zeitpunkt, als der Lauf geplant wurde)
+
+      - name: "Probelauf (ohne Orders)"
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.probe != '' }}
+        env:
+          ALPACA_API_KEY: ${{ secrets.MAX_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.MAX_SECRET_KEY }}
+          TAG: ${{ inputs.probe }}
+        run: python3 -u max.py --probe "$( [ "$TAG" = letzter ] && echo "" || echo "$TAG" )"
+
+      - name: "Nächsten Lauf anmelden (Staffel, Update #10)"
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.probe != '') }}
+        continue-on-error: true   # klappt das nicht, handelt Bert trotzdem (der Zeitplan springt ein)
+        timeout-minutes: 5
+        env:
+          ALPACA_API_KEY: ${{ secrets.MAX_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.MAX_SECRET_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          STAFFEL_WORKFLOW: max.yml
+          STAFFEL_TEST: ${{ inputs.staffel_test }}
+        run: python3 -u staffel.py anmelden
+
+      - name: "Auf den Börsenstart warten (Update #10)"
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.probe != '') }}
+        continue-on-error: true
+        timeout-minutes: 230
+        env:
+          ALPACA_API_KEY: ${{ secrets.MAX_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.MAX_SECRET_KEY }}
+        run: |
+          python3 -u staffel.py warten
+          git pull -q --ff-only || true   # nach langem Warten den neuesten Stand holen
+
+      - name: Max handelt
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.probe != '') }}
+        timeout-minutes: 95
+        env:
+          ALPACA_API_KEY: ${{ secrets.MAX_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.MAX_SECRET_KEY }}
+        run: python3 -u max.py --minuten 85
+
+      - name: Daten speichern
+        if: always()
+        run: |
+          git config user.name "momentum-max"
+          git config user.email "momentum-max@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
+          git commit -m "Max: Update $(date -u +'%Y-%m-%d %H:%M') UTC"
+          # Bis zu 5 Versuche. Max' Logbücher (CSV) werden zusammengeführt (.gitattributes),
+          # bei allem anderen gilt der neueste Stand dieses Laufs.
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            echo "Speichern hat nicht geklappt – neuer Versuch in $((i * 10)) Sekunden."
+            sleep $((i * 10))
+          done
+          echo "Speichern endgültig fehlgeschlagen."
+          exit 1
