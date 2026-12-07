@@ -1,0 +1,33 @@
+{
+  "folge": "SPEZIAL",
+  "titel": "DIE 3 BOTS",
+  "datum": "2026-12-08",
+  "szenen": [
+    {"typ": "hook", "gross": "3 Bots", "farbe": "gelb", "symbol": null,
+     "zeilen": ["Was beobachten wir hier", "eigentlich genau?"],
+     "sprecher": [{"sag": "Drei Bots, jeder mit zehntausend Spielgeld. Was machen die eigentlich genau?", "zeig": "Drei Bots, jeder mit 10.000 Spielgeld. Was machen die eigentlich genau?"}]},
+    {"typ": "text", "titel": "1 · Börsen-Bert", "titel_farbe": "blau",
+     "zeilen": ["8 große US-Aktien", "Einstieg nur bei 5 von 5 Punkten", {"text": "Kauf oder Short – mit Stop & Ziel", "farbe": "gruen"}, {"text": "Der Vorsichtige: oft 0 Trades am Tag", "farbe": "grau"}],
+     "sprecher": ["Erstens: Börsen-Bert. Er handelt acht große US-Aktien.",
+                  "Er steigt nur ein, wenn alle fünf Punkte seiner Checkliste passen. Dann kauft er oder setzt auf fallende Kurse, mit Stop-Loss und Gewinnziel.",
+                  "Bert ist der Vorsichtige. Oft macht er den ganzen Tag gar nichts."]},
+    {"typ": "checkliste", "datum": "2026-12-04", "symbol": "MSFT", "zeit": "16:55", "titel": "Berts Checkliste",
+     "sprecher": ["So sah das am Freitag aus: alle fünf Punkte erfüllt, Bert shortet Microsoft."]},
+    {"typ": "text", "titel": "2 · Momentum-Max", "titel_farbe": "orange",
+     "zeilen": ["Neu ab Dienstag · gleiche 8 Aktien", "Kauft beim Ausbruch aus der Rauschzone", "Prüft alle 30 Minuten", {"text": "Der Actionbot: fast täglich Trades", "farbe": "orange"}],
+     "sprecher": ["Zweitens, neu ab Dienstag: Momentum-Max. Gleiche acht Aktien, eigenes Konto.",
+                  "Jede Aktie schwankt nach der Eröffnung normalerweise um einen gewissen Betrag. Das ist die Rauschzone. Bricht der Kurs nach oben raus, kauft Max. Nach unten, setzt er auf fallende Kurse.",
+                  "Die Regel stammt aus einer Studie. Bis zweitausenddreiundzwanzig lief sie gut, zuletzt eher nicht. Schafft Max es trotzdem?"]},
+    {"typ": "text", "titel": "3 · Kicker-Kurt", "titel_farbe": "gruen",
+     "zeilen": ["Fußball: 8 Wettbewerbe", "Vergleicht die Quoten vieler Anbieter", "Tippt nur bei Value ab +2 %", "100 € pro Tipp – nur Spielgeld"],
+     "sprecher": ["Drittens: Kicker-Kurt. Er prüft jeden Tag die Spiele aus acht Wettbewerben, von der Bundesliga bis zur Champions League."]},
+    {"typ": "value",
+     "sprecher": ["Aus den Quoten vieler Anbieter berechnet er die faire Chance. Ist eine Quote mindestens zwei Prozent besser als fair, tippt er hundert Euro.",
+                  "Wie beim Münzwurf: Fair wäre eine Quote von zwei. Gibt es zwei Komma null vier, gewinnt man auf Dauer. Aber nur im Schnitt."]},
+    {"typ": "text", "titel": "Alles echt – nichts geschönt", "titel_farbe": "gelb",
+     "zeilen": ["Nur Demokonten und Spielgeld", "Jeder Trade & Tipp öffentlich auf GitHub", "Verluste zeigen wir genauso"],
+     "sprecher": ["Wichtig: Es ist nur Spielgeld. Jeder Trade und jeder Tipp steht öffentlich auf GitHub, auch die Verluste."]},
+    {"typ": "frage", "zeilen": ["Vorsicht, Vollgas oder Fußball –", "wer liegt am Ende vorne?"],
+     "sprecher": ["Vorsicht, Vollgas oder Fußball. Wer liegt am Ende vorne?"]}
+  ]
+}

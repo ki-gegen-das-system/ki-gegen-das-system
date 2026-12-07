@@ -1,0 +1,14 @@
+# spezial_bots – automatisch aus video/folgen/spezial_bots.json erzeugt
+s1|Drei Bots, jeder mit zehntausend Spielgeld. Was machen die eigentlich genau?
+s2|Erstens: Börsen-Bert. Er handelt acht große US-Aktien.
+s2|Er steigt nur ein, wenn alle fünf Punkte seiner Checkliste passen. Dann kauft er oder setzt auf fallende Kurse, mit Stop-Loss und Gewinnziel.
+s2|Bert ist der Vorsichtige. Oft macht er den ganzen Tag gar nichts.
+s3|So sah das am Freitag aus: alle fünf Punkte erfüllt, Bert shortet Microsoft.
+s4|Zweitens, neu ab Dienstag: Momentum-Max. Gleiche acht Aktien, eigenes Konto.
+s4|Jede Aktie schwankt nach der Eröffnung normalerweise um einen gewissen Betrag. Das ist die Rauschzone. Bricht der Kurs nach oben raus, kauft Max. Nach unten, setzt er auf fallende Kurse.
+s4|Die Regel stammt aus einer Studie. Bis zweitausenddreiundzwanzig lief sie gut, zuletzt eher nicht. Schafft Max es trotzdem?
+s5|Drittens: Kicker-Kurt. Er prüft jeden Tag die Spiele aus acht Wettbewerben, von der Bundesliga bis zur Champions League.
+s6|Aus den Quoten vieler Anbieter berechnet er die faire Chance. Ist eine Quote mindestens zwei Prozent besser als fair, tippt er hundert Euro.
+s6|Wie beim Münzwurf: Fair wäre eine Quote von zwei. Gibt es zwei Komma null vier, gewinnt man auf Dauer. Aber nur im Schnitt.
+s7|Wichtig: Es ist nur Spielgeld. Jeder Trade und jeder Tipp steht öffentlich auf GitHub, auch die Verluste.
+s8|Vorsicht, Vollgas oder Fußball. Wer liegt am Ende vorne?
