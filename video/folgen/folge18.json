@@ -24,15 +24,11 @@
    "symbol": "TSLA",
    "pfeile": false,
    "sprecher": [
-    {
-     "sag": "Der Absturz kam schon vor dem Börsenstart. Tesla startet fast zehn Prozent unter dem Freitagskurs.",
-     "zeig": "Der Absturz kam schon vor dem Börsenstart. Tesla startet fast 10 % unter dem Freitagskurs."
-    },
+    "Der Absturz kam schon vor dem Börsenstart.",
     {
      "sag": "Danach bleibt Tesla den ganzen Tag im Kasten der ersten dreißig Minuten. Kein Ausbruch, also kein Trade.",
      "zeig": "Danach bleibt Tesla den ganzen Tag im Kasten der ersten 30 Minuten. Kein Ausbruch, also kein Trade."
-    },
-    "Solche Sprünge vor dem Start kann ein Daytrader nicht mitnehmen."
+    }
    ],
    "linien": [
     {
@@ -46,10 +42,7 @@
    "symbol": "SPY",
    "pfeile": false,
    "sprecher": [
-    {
-     "sag": "Auch der ganze Markt fällt, der S und P fünfhundert ein Prozent unter Freitag. Fast den ganzen Tag unter dem Tagesdurchschnitt. Bert darf also nur shorten.",
-     "zeig": "Auch der ganze Markt fällt, S&P 500 −1 % zum Freitag. Fast den ganzen Tag unter dem Tagesdurchschnitt. Bert darf also nur shorten."
-    }
+    "Der ganze Markt fällt. Fast den ganzen Tag unter dem Tagesdurchschnitt, also darf Bert nur shorten."
    ],
    "linien": [
     {
@@ -66,8 +59,8 @@
    "titel": "Fast: Short S&P 500",
    "sprecher": [
     {
-     "sag": "Um siebzehn Uhr bricht der S und P unter sein Tief. Aber nur etwa eins Komma zwei mal so viel Volumen wie normal. Vier von fünf, kein Trade.",
-     "zeig": "Um 17 Uhr bricht der S&P unter sein Tief. Aber nur etwa 1,2× so viel Volumen wie normal. 4 von 5, kein Trade."
+     "sag": "Um siebzehn Uhr bricht der S und P nach unten aus. Aber nur etwa eins Komma zwei mal so viel Volumen. Kein Trade.",
+     "zeig": "Um 17 Uhr bricht der S&P nach unten aus. Aber nur etwa 1,2× so viel Volumen. Kein Trade."
     },
     {
      "sag": "Heute einundzwanzig Mal vier von fünf. Neunzehn Mal fehlte das Volumen.",
@@ -87,12 +80,12 @@
    ],
    "sprecher": [
     {
-     "sag": "Darum gibt es Update zwölf. Ab morgen reicht Bert eins Komma zwei mal so viel Volumen. Im Test gab das mehr Trades, aber auch etwas mehr Minus.",
-     "zeig": "Darum gibt es Update #12. Ab morgen reicht Bert 1,2× so viel Volumen. Im Test gab das mehr Trades, aber auch etwas mehr Minus."
+     "sag": "Darum Update zwölf: Ab morgen reicht Bert eins Komma zwei mal so viel Volumen. Im Test: mehr Trades, aber etwas mehr Minus.",
+     "zeig": "Darum Update #12: Ab morgen reicht Bert 1,2× so viel Volumen. Im Test: mehr Trades, aber etwas mehr Minus."
     },
     {
-     "sag": "Kurt bekommt drei Ligen dazu und tippt neu auch auf Tore: Fallen mindestens drei oder nicht?",
-     "zeig": "Kurt bekommt 3 Ligen dazu und tippt neu auch auf Tore: Fallen mindestens 3 oder nicht?"
+     "sag": "Kurt bekommt drei Ligen dazu und tippt auch auf Tore.",
+     "zeig": "Kurt bekommt 3 Ligen dazu und tippt auch auf Tore."
     }
    ]
   },
@@ -103,8 +96,8 @@
    "titel": "Champions League Mittwoch",
    "sprecher": [
     {
-     "sag": "Heute prüft Kurt neun Champions-League-Spiele. Am knappsten: Real Madrid mit plus eins Komma vier Prozent. Kein Tipp.",
-     "zeig": "Heute prüft Kurt 9 Champions-League-Spiele. Am knappsten: Real Madrid mit +1,4 %. Kein Tipp."
+     "sag": "Heute: neun Champions-League-Spiele, kein Tipp. Am knappsten Real Madrid mit plus eins Komma vier Prozent.",
+     "zeig": "Heute: 9 Champions-League-Spiele, kein Tipp. Am knappsten Real Madrid mit +1,4 %."
     }
    ]
   },
