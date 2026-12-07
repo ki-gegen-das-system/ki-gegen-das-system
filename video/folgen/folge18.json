@@ -1,0 +1,110 @@
+{
+ "folge": 18,
+ "titel": "TAG 13 · 07.12.",
+ "datum": "2026-12-07",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "−10 %",
+   "farbe": "rot",
+   "symbol": null,
+   "zeilen": [
+    "Tesla stürzt ab.",
+    "Bert: 0 Trades."
+   ],
+   "sprecher": [
+    {
+     "sag": "Minus zehn Prozent. Tesla stürzt ab, und Bert macht keinen einzigen Trade. Warum?",
+     "zeig": "−10 %. Tesla stürzt ab, und Bert macht keinen einzigen Trade. Warum?"
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "TSLA",
+   "pfeile": false,
+   "sprecher": [
+    {
+     "sag": "Der Absturz kam schon vor dem Börsenstart. Tesla startet fast zehn Prozent unter dem Freitagskurs.",
+     "zeig": "Der Absturz kam schon vor dem Börsenstart. Tesla startet fast 10 % unter dem Freitagskurs."
+    },
+    {
+     "sag": "Danach bleibt Tesla den ganzen Tag im Kasten der ersten dreißig Minuten. Kein Ausbruch, also kein Trade.",
+     "zeig": "Danach bleibt Tesla den ganzen Tag im Kasten der ersten 30 Minuten. Kein Ausbruch, also kein Trade."
+    },
+    "Solche Sprünge vor dem Start kann ein Daytrader nicht mitnehmen."
+   ],
+   "linien": [
+    {
+     "preis": 410.61,
+     "text": "Freitag 410,61"
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "SPY",
+   "pfeile": false,
+   "sprecher": [
+    {
+     "sag": "Auch der ganze Markt fällt, der S und P fünfhundert ein Prozent unter Freitag. Fast den ganzen Tag unter dem Tagesdurchschnitt. Bert darf also nur shorten.",
+     "zeig": "Auch der ganze Markt fällt, S&P 500 −1 % zum Freitag. Fast den ganzen Tag unter dem Tagesdurchschnitt. Bert darf also nur shorten."
+    }
+   ],
+   "linien": [
+    {
+     "preis": 728.16,
+     "text": "Freitag 728,16"
+    }
+   ]
+  },
+  {
+   "typ": "checkliste",
+   "symbol": "SPY",
+   "zeit": "17:00",
+   "welche": "knapp",
+   "titel": "Fast: Short S&P 500",
+   "sprecher": [
+    {
+     "sag": "Um siebzehn Uhr bricht der S und P unter sein Tief. Aber nur eins Komma zwei mal so viel Volumen wie normal. Vier von fünf, kein Trade.",
+     "zeig": "Um 17 Uhr bricht der S&P unter sein Tief. Aber nur 1,2× so viel Volumen wie normal. 4 von 5, kein Trade."
+    },
+    {
+     "sag": "Heute einundzwanzig Mal vier von fünf. Neunzehn Mal fehlte das Volumen.",
+     "zeig": "Heute 21× 4 von 5. 19× fehlte das Volumen."
+    }
+   ]
+  },
+  {
+   "typ": "kurt",
+   "datum": "2026-12-07",
+   "max": 4,
+   "titel": "Champions League Mittwoch",
+   "sprecher": [
+    {
+     "sag": "Kurt prüft neun Champions-League-Spiele für Mittwoch. Bester Wert: Real Madrid bei Arsenal, nur plus eins Komma vier Prozent. Kein Tipp.",
+     "zeig": "Kurt prüft 9 Champions-League-Spiele für Mittwoch. Bester Wert: Real Madrid bei Arsenal, nur +1,4 %. Kein Tipp."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Zwischenstand: Kurt plus fünf Prozent, Bert minus null Komma acht.",
+     "zeig": "Zwischenstand: Kurt +5 %, Bert −0,8 %."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Ab morgen: Momentum-Max.",
+    "Vorsicht gegen Vollgas – wer trifft?"
+   ],
+   "sprecher": [
+    "Ab morgen bekommt Bert Konkurrenz: Momentum-Max, der Actionbot. Vorsicht gegen Vollgas. Wer liegt vorne?"
+   ]
+  }
+ ]
+}
