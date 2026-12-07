@@ -213,7 +213,7 @@
   },
   {
    "szene": "s3",
-   "datei": "05.wav",
+   "datei": "04.wav",
    "dauer": 8.4,
    "text": "Um siebzehn Uhr bricht der S und P nach unten aus. Aber nur etwa eins Komma zwei mal so viel Volumen. Kein Trade.",
    "hash": "51039d717d97f408dd750af5d7b5c19b0b9e97f8",
@@ -333,7 +333,7 @@
   },
   {
    "szene": "s3",
-   "datei": "06.wav",
+   "datei": "05.wav",
    "dauer": 5.48,
    "text": "Heute einundzwanzig Mal vier von fünf. Neunzehn Mal fehlte das Volumen.",
    "hash": "ceff32f4c7155a57caf1b19c737c7dddd8a8b1f4",
@@ -398,7 +398,7 @@
   },
   {
    "szene": "s4",
-   "datei": "07.wav",
+   "datei": "06.wav",
    "dauer": 9.529,
    "text": "Darum Update zwölf: Ab morgen reicht eins Komma zwei mal so viel Volumen. Im langen Test: mehr Trades, aber etwas mehr Minus.",
    "hash": "b03d3ee3d9d6c868e51449843b421309c62dcf45",
@@ -513,7 +513,7 @@
   },
   {
    "szene": "s5",
-   "datei": "09.wav",
+   "datei": "07.wav",
    "dauer": 8.58,
    "text": "Mit der neuen Regel hätte Bert heute den S und P geshortet. Probelauf, kein echter Trade: plus drei Dollar neunundachtzig.",
    "hash": "00998bd09bc1afcd14f22ff0a86dc05a13fd6ca1",
@@ -618,7 +618,7 @@
   },
   {
    "szene": "s6",
-   "datei": "10.wav",
+   "datei": "08.wav",
    "dauer": 7.0,
    "text": "Heute: neun Champions-League-Spiele, kein Tipp. Am knappsten Real Madrid mit plus eins Komma vier Prozent.",
    "hash": "e80d31de4e0e672b61eda8705366963f9be7dc86",
@@ -703,7 +703,7 @@
   },
   {
    "szene": "s7",
-   "datei": "11.wav",
+   "datei": "09.wav",
    "dauer": 4.759,
    "text": "Zwischenstand: Kurt plus fünf Prozent, Bert minus null Komma acht.",
    "hash": "bcb3269070c75ce2e6e884739f48cc0bf381a31f",
@@ -753,7 +753,7 @@
   },
   {
    "szene": "s8",
-   "datei": "12.wav",
+   "datei": "10.wav",
    "dauer": 7.726,
    "text": "Ab morgen bekommt Bert Konkurrenz: Momentum-Max, der Actionbot. Vorsicht gegen Vollgas. Wer liegt vorne?",
    "hash": "d6c2adfba4f6d88531069ac45456416046d2c128",
