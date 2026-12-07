@@ -38,26 +38,13 @@
    ]
   },
   {
-   "typ": "chart",
-   "symbol": "SPY",
-   "pfeile": false,
-   "sprecher": [
-    "Der ganze Markt fällt. Fast den ganzen Tag unter dem Tagesdurchschnitt, also darf Bert nur shorten."
-   ],
-   "linien": [
-    {
-     "preis": 728.16,
-     "text": "Freitag 728,16"
-    }
-   ]
-  },
-  {
    "typ": "checkliste",
    "symbol": "SPY",
    "zeit": "17:00",
    "welche": "knapp",
    "titel": "Fast: Short S&P 500",
    "sprecher": [
+    "Der ganze Markt fällt, Bert darf also nur shorten.",
     {
      "sag": "Um siebzehn Uhr bricht der S und P nach unten aus. Aber nur etwa eins Komma zwei mal so viel Volumen. Kein Trade.",
      "zeig": "Um 17 Uhr bricht der S&P nach unten aus. Aber nur etwa 1,2× so viel Volumen. Kein Trade."
@@ -80,12 +67,29 @@
    ],
    "sprecher": [
     {
-     "sag": "Darum Update zwölf: Ab morgen reicht Bert eins Komma zwei mal so viel Volumen. Im Test: mehr Trades, aber etwas mehr Minus.",
-     "zeig": "Darum Update #12: Ab morgen reicht Bert 1,2× so viel Volumen. Im Test: mehr Trades, aber etwas mehr Minus."
+     "sag": "Darum Update zwölf: Ab morgen reicht eins Komma zwei mal so viel Volumen. Im langen Test: mehr Trades, aber etwas mehr Minus.",
+     "zeig": "Darum Update #12: Ab morgen reicht 1,2× so viel Volumen. Im langen Test: mehr Trades, aber etwas mehr Minus."
     },
     {
      "sag": "Kurt bekommt drei Ligen dazu und tippt auch auf Tore.",
      "zeig": "Kurt bekommt 3 Ligen dazu und tippt auch auf Tore."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "SPY",
+   "pfeile": "trockenlauf",
+   "sprecher": [
+    {
+     "sag": "Mit der neuen Regel hätte Bert heute den S und P geshortet. Probelauf, kein echter Trade: plus drei Dollar neunundachtzig.",
+     "zeig": "Mit der neuen Regel hätte Bert heute den S&P geshortet. Probelauf, kein echter Trade: +3,89 $."
+    }
+   ],
+   "linien": [
+    {
+     "preis": 728.16,
+     "text": "Freitag 728,16"
     }
    ]
   },
