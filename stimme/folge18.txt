@@ -2,11 +2,9 @@
 s1|Minus zehn Prozent. Tesla stürzt ab, und Bert macht keinen einzigen Trade. Warum?
 s2|Der Absturz kam schon vor dem Börsenstart.
 s2|Danach bleibt Tesla den ganzen Tag im Kasten der ersten dreißig Minuten. Kein Ausbruch, also kein Trade.
-s3|Der ganze Markt fällt, Bert darf also nur shorten.
 s3|Um siebzehn Uhr bricht der S und P nach unten aus. Aber nur etwa eins Komma zwei mal so viel Volumen. Kein Trade.
 s3|Heute einundzwanzig Mal vier von fünf. Neunzehn Mal fehlte das Volumen.
 s4|Darum Update zwölf: Ab morgen reicht eins Komma zwei mal so viel Volumen. Im langen Test: mehr Trades, aber etwas mehr Minus.
-s4|Kurt bekommt drei Ligen dazu und tippt auch auf Tore.
 s5|Mit der neuen Regel hätte Bert heute den S und P geshortet. Probelauf, kein echter Trade: plus drei Dollar neunundachtzig.
 s6|Heute: neun Champions-League-Spiele, kein Tipp. Am knappsten Real Madrid mit plus eins Komma vier Prozent.
 s7|Zwischenstand: Kurt plus fünf Prozent, Bert minus null Komma acht.

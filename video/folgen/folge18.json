@@ -44,7 +44,6 @@
    "welche": "knapp",
    "titel": "Fast: Short S&P 500",
    "sprecher": [
-    "Der ganze Markt fällt, Bert darf also nur shorten.",
     {
      "sag": "Um siebzehn Uhr bricht der S und P nach unten aus. Aber nur etwa eins Komma zwei mal so viel Volumen. Kein Trade.",
      "zeig": "Um 17 Uhr bricht der S&P nach unten aus. Aber nur etwa 1,2× so viel Volumen. Kein Trade."
@@ -69,10 +68,6 @@
     {
      "sag": "Darum Update zwölf: Ab morgen reicht eins Komma zwei mal so viel Volumen. Im langen Test: mehr Trades, aber etwas mehr Minus.",
      "zeig": "Darum Update #12: Ab morgen reicht 1,2× so viel Volumen. Im langen Test: mehr Trades, aber etwas mehr Minus."
-    },
-    {
-     "sag": "Kurt bekommt drei Ligen dazu und tippt auch auf Tore.",
-     "zeig": "Kurt bekommt 3 Ligen dazu und tippt auch auf Tore."
     }
    ]
   },

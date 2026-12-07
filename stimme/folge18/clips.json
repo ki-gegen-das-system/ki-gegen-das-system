@@ -213,61 +213,6 @@
   },
   {
    "szene": "s3",
-   "datei": "04.wav",
-   "dauer": 3.485,
-   "text": "Der ganze Markt fällt, Bert darf also nur shorten.",
-   "hash": "64359687b2b5d9c311c181c36d92819d77c9be46",
-   "pruefung": 0.97,
-   "woerter": [
-    [
-     "der",
-     0.0,
-     0.14
-    ],
-    [
-     "ganze",
-     0.14,
-     0.46
-    ],
-    [
-     "Markt",
-     0.46,
-     0.9
-    ],
-    [
-     "fällt,",
-     0.9,
-     1.26
-    ],
-    [
-     "Wert",
-     1.66,
-     1.92
-    ],
-    [
-     "darf",
-     1.92,
-     2.28
-    ],
-    [
-     "also",
-     2.28,
-     2.66
-    ],
-    [
-     "nur",
-     2.66,
-     2.88
-    ],
-    [
-     "shorten.",
-     2.88,
-     3.38
-    ]
-   ]
-  },
-  {
-   "szene": "s3",
    "datei": "05.wav",
    "dauer": 8.4,
    "text": "Um siebzehn Uhr bricht der S und P nach unten aus. Aber nur etwa eins Komma zwei mal so viel Volumen. Kein Trade.",
@@ -563,66 +508,6 @@
      "Minus.",
      8.98,
      9.44
-    ]
-   ]
-  },
-  {
-   "szene": "s4",
-   "datei": "08.wav",
-   "dauer": 3.986,
-   "text": "Kurt bekommt drei Ligen dazu und tippt auch auf Tore.",
-   "hash": "165f08652455efbe91fcf143007069e6ec2c624f",
-   "pruefung": 0.97,
-   "woerter": [
-    [
-     "Turt",
-     0.0,
-     0.36
-    ],
-    [
-     "bekommt",
-     0.36,
-     0.66
-    ],
-    [
-     "drei",
-     0.66,
-     1.14
-    ],
-    [
-     "Liegen",
-     1.14,
-     1.58
-    ],
-    [
-     "dazu",
-     1.58,
-     1.96
-    ],
-    [
-     "und",
-     1.96,
-     2.48
-    ],
-    [
-     "tippt",
-     2.48,
-     2.96
-    ],
-    [
-     "auch",
-     2.96,
-     3.14
-    ],
-    [
-     "auf",
-     3.14,
-     3.46
-    ],
-    [
-     "Tore.",
-     3.46,
-     3.82
     ]
    ]
   },
