@@ -74,9 +74,9 @@
   {
    "szene": "s2",
    "datei": "02.wav",
-   "dauer": 6.94,
-   "text": "Der Absturz kam schon vor dem Börsenstart. Tesla startet fast zehn Prozent unter dem Freitagskurs.",
-   "hash": "d7109d4ac2e7f80233fd46313b847d29dff3f97a",
+   "dauer": 2.87,
+   "text": "Der Absturz kam schon vor dem Börsenstart.",
+   "hash": "c2222016471f25cfb9532471c0507c3f9ff74398",
    "pruefung": 0.96,
    "woerter": [
     [
@@ -87,11 +87,11 @@
     [
      "Abschurz",
      0.12,
-     0.92
+     0.9
     ],
     [
      "kam",
-     0.92,
+     0.9,
      1.26
     ],
     [
@@ -102,57 +102,17 @@
     [
      "vor",
      1.6,
-     1.92
-    ],
-    [
-     "den",
-     1.92,
-     2.08
-    ],
-    [
-     "Börsenstaat,",
-     2.08,
-     2.84
-    ],
-    [
-     "Tesla",
-     2.98,
-     3.38
-    ],
-    [
-     "startet",
-     3.38,
-     4.04
-    ],
-    [
-     "fast",
-     4.04,
-     4.2
-    ],
-    [
-     "10",
-     4.2,
-     4.64
-    ],
-    [
-     "%",
-     4.64,
-     5.06
-    ],
-    [
-     "unter",
-     5.06,
-     5.74
+     1.94
     ],
     [
      "dem",
-     5.74,
-     5.94
+     1.94,
+     2.1
     ],
     [
-     "Freitagskurs.",
-     5.94,
-     6.72
+     "Börsenstart.",
+     2.1,
+     2.68
     ]
    ]
   },
@@ -252,212 +212,67 @@
    ]
   },
   {
-   "szene": "s2",
+   "szene": "s3",
    "datei": "04.wav",
-   "dauer": 4.243,
-   "text": "Solche Sprünge vor dem Start kann ein Daytrader nicht mitnehmen.",
-   "hash": "d15d83fd69d4e17eadd9d3e23c2b8b530e3af559",
-   "pruefung": 0.98,
+   "dauer": 3.485,
+   "text": "Der ganze Markt fällt, Bert darf also nur shorten.",
+   "hash": "64359687b2b5d9c311c181c36d92819d77c9be46",
+   "pruefung": 0.97,
    "woerter": [
     [
-     "Solche",
+     "der",
      0.0,
-     0.44
+     0.14
     ],
     [
-     "Sprünge",
-     0.44,
-     0.98
+     "ganze",
+     0.14,
+     0.46
     ],
     [
-     "vor",
-     0.98,
-     1.16
+     "Markt",
+     0.46,
+     0.9
     ],
     [
-     "dem",
-     1.16,
-     1.32
+     "fällt,",
+     0.9,
+     1.26
     ],
     [
-     "Start",
-     1.32,
-     1.66
-    ],
-    [
-     "kann",
+     "Wert",
      1.66,
-     2.14
+     1.92
     ],
     [
-     "ein",
-     2.14,
-     2.38
+     "darf",
+     1.92,
+     2.28
     ],
     [
-     "Date",
-     2.38,
-     2.64
+     "also",
+     2.28,
+     2.66
     ],
     [
-     "-Rader",
-     2.64,
-     3.08
+     "nur",
+     2.66,
+     2.88
     ],
     [
-     "nicht",
-     3.08,
-     3.42
-    ],
-    [
-     "mitnehmen.",
-     3.42,
-     4.02
+     "shorten.",
+     2.88,
+     3.38
     ]
    ]
   },
   {
    "szene": "s3",
    "datei": "05.wav",
-   "dauer": 10.74,
-   "text": "Auch der ganze Markt fällt, der S und P fünfhundert ein Prozent unter Freitag. Fast den ganzen Tag unter dem Tagesdurchschnitt. Bert darf also nur shorten.",
-   "hash": "05cfb3c7ea64caf15306347441ae5c3f077d082f",
-   "pruefung": 0.99,
-   "woerter": [
-    [
-     "auch",
-     0.0,
-     0.22
-    ],
-    [
-     "der",
-     0.22,
-     0.46
-    ],
-    [
-     "ganze",
-     0.46,
-     0.8
-    ],
-    [
-     "Markt",
-     0.8,
-     1.24
-    ],
-    [
-     "fällt,",
-     1.24,
-     1.62
-    ],
-    [
-     "der",
-     2.1,
-     2.22
-    ],
-    [
-     "es",
-     2.22,
-     2.4
-    ],
-    [
-     "und",
-     2.4,
-     2.62
-    ],
-    [
-     "P500",
-     2.62,
-     3.28
-    ],
-    [
-     "1",
-     3.28,
-     3.94
-    ],
-    [
-     "%",
-     3.94,
-     4.32
-    ],
-    [
-     "unter",
-     4.32,
-     4.88
-    ],
-    [
-     "Freitag,",
-     4.88,
-     5.5
-    ],
-    [
-     "fast",
-     5.88,
-     6.1
-    ],
-    [
-     "den",
-     6.1,
-     6.32
-    ],
-    [
-     "ganzen",
-     6.32,
-     6.62
-    ],
-    [
-     "Tag",
-     6.62,
-     7.0
-    ],
-    [
-     "unter",
-     7.0,
-     7.36
-    ],
-    [
-     "dem",
-     7.36,
-     7.54
-    ],
-    [
-     "Tagesdurchschnitt.",
-     7.54,
-     8.34
-    ],
-    [
-     "Bert",
-     8.78,
-     9.08
-    ],
-    [
-     "darf",
-     9.08,
-     9.46
-    ],
-    [
-     "also",
-     9.46,
-     9.78
-    ],
-    [
-     "nur",
-     9.78,
-     9.98
-    ],
-    [
-     "schorten.",
-     9.98,
-     10.52
-    ]
-   ]
-  },
-  {
-   "szene": "s4",
-   "datei": "06.wav",
-   "dauer": 9.255,
-   "text": "Um siebzehn Uhr bricht der S und P unter sein Tief. Aber nur eins Komma zwei mal so viel Volumen wie normal. Vier von fünf, kein Trade.",
-   "hash": "918c5d18f63516b6a4fc2eba74c7fd2f65059147",
-   "pruefung": 0.98,
+   "dauer": 8.4,
+   "text": "Um siebzehn Uhr bricht der S und P nach unten aus. Aber nur etwa eins Komma zwei mal so viel Volumen. Kein Trade.",
+   "hash": "51039d717d97f408dd750af5d7b5c19b0b9e97f8",
+   "pruefung": 0.97,
    "woerter": [
     [
      "Um",
@@ -472,123 +287,108 @@
     [
      "Uhr",
      0.66,
-     1.04
+     1.02
     ],
     [
      "bricht",
-     1.04,
-     1.54
+     1.02,
+     1.58
     ],
     [
      "der",
-     1.54,
-     1.72
+     1.58,
+     1.78
     ],
     [
      "S",
-     1.72,
-     2.0
+     1.78,
+     2.08
     ],
     [
      "und",
-     2.0,
-     2.24
+     2.08,
+     2.28
     ],
     [
      "P",
-     2.24,
-     2.5
+     2.28,
+     2.58
     ],
     [
-     "unter",
-     2.5,
-     2.92
+     "nach",
+     2.58,
+     2.76
     ],
     [
-     "sein",
-     2.92,
-     3.14
+     "unten",
+     2.76,
+     2.98
     ],
     [
-     "Tief,",
-     3.14,
-     3.58
+     "aus,",
+     2.98,
+     3.42
     ],
     [
      "aber",
-     3.8,
-     3.94
+     3.98,
+     4.16
     ],
     [
      "nur",
-     3.94,
-     4.14
+     4.16,
+     4.42
+    ],
+    [
+     "etwa",
+     4.42,
+     4.72
     ],
     [
      "1",
-     4.14,
-     4.58
+     4.72,
+     5.14
     ],
     [
      ",2",
-     4.58,
-     5.24
+     5.14,
+     5.82
     ],
     [
      "mal",
-     5.24,
-     5.48
+     5.82,
+     6.12
     ],
     [
-     "soviel",
-     5.48,
-     6.08
+     "so",
+     6.12,
+     6.4
     ],
     [
-     "Volumen",
-     6.08,
+     "viel",
+     6.4,
      6.66
     ],
     [
-     "wie",
+     "Volumen,",
      6.66,
-     6.78
-    ],
-    [
-     "normal,",
-     6.78,
-     7.04
-    ],
-    [
-     "4",
-     7.52,
-     7.78
-    ],
-    [
-     "von",
-     7.78,
-     7.98
-    ],
-    [
-     "5",
-     7.98,
-     8.38
+     7.28
     ],
     [
      "kein",
-     8.38,
-     8.7
+     7.5,
+     7.72
     ],
     [
      "Trade.",
-     8.7,
-     9.14
+     7.72,
+     8.18
     ]
    ]
   },
   {
-   "szene": "s4",
-   "datei": "07.wav",
+   "szene": "s3",
+   "datei": "06.wav",
    "dauer": 5.48,
    "text": "Heute einundzwanzig Mal vier von fünf. Neunzehn Mal fehlte das Volumen.",
    "hash": "ceff32f4c7155a57caf1b19c737c7dddd8a8b1f4",
@@ -652,113 +452,373 @@
    ]
   },
   {
-   "szene": "s5",
-   "datei": "08.wav",
-   "dauer": 9.04,
-   "text": "Kurt prüft neun Champions-League-Spiele für Mittwoch. Bester Wert: Real Madrid bei Arsenal, nur plus eins Komma vier Prozent. Kein Tipp.",
-   "hash": "7f2fd7c396e163ed8493f3639ffeefd76024bd61",
-   "pruefung": 0.95,
+   "szene": "s4",
+   "datei": "07.wav",
+   "dauer": 9.529,
+   "text": "Darum Update zwölf: Ab morgen reicht eins Komma zwei mal so viel Volumen. Im langen Test: mehr Trades, aber etwas mehr Minus.",
+   "hash": "b03d3ee3d9d6c868e51449843b421309c62dcf45",
+   "pruefung": 0.93,
    "woerter": [
     [
-     "Kurt",
+     "Darum",
      0.0,
-     0.26
+     0.48
     ],
     [
-     "prüft",
-     0.26,
-     0.84
+     "Update",
+     0.48,
+     0.9
     ],
     [
-     "neun",
-     0.84,
-     1.26
+     "to",
+     0.9,
+     1.18
     ],
     [
-     "Champions",
-     1.26,
-     1.68
+     "12",
+     1.18,
+     1.56
     ],
     [
-     "-Leakspiele",
-     1.68,
-     2.6
+     "ab",
+     1.56,
+     2.12
     ],
     [
-     "für",
-     2.6,
-     2.76
+     "morgen",
+     2.12,
+     2.52
     ],
     [
-     "Mittwoch.",
-     2.76,
-     3.36
-    ],
-    [
-     "Fester",
-     3.48,
-     3.8
-    ],
-    [
-     "Wert.",
-     3.8,
-     4.04
-    ],
-    [
-     "Real",
-     4.46,
-     4.78
-    ],
-    [
-     "Madrid",
-     4.78,
-     5.16
-    ],
-    [
-     "bei",
-     5.16,
-     5.52
-    ],
-    [
-     "Arsenal",
-     5.52,
-     5.92
-    ],
-    [
-     "nur",
-     5.92,
-     6.56
-    ],
-    [
-     "plus",
-     6.56,
-     6.78
+     "zeigt",
+     2.52,
+     2.78
     ],
     [
      "1",
-     6.78,
-     7.18
+     2.78,
+     3.36
     ],
     [
-     ",4%,",
-     7.18,
-     8.22
+     ",2",
+     3.36,
+     4.1
+    ],
+    [
+     "mal",
+     4.1,
+     4.42
+    ],
+    [
+     "so",
+     4.42,
+     4.8
+    ],
+    [
+     "viel",
+     4.8,
+     5.14
+    ],
+    [
+     "Volumen.",
+     5.14,
+     5.7
+    ],
+    [
+     "Im",
+     6.14,
+     6.4
+    ],
+    [
+     "Landentest",
+     6.4,
+     7.04
+    ],
+    [
+     "mehr",
+     7.04,
+     7.34
+    ],
+    [
+     "Trades,",
+     7.34,
+     7.94
+    ],
+    [
+     "aber",
+     8.32,
+     8.42
+    ],
+    [
+     "etwas",
+     8.42,
+     8.74
+    ],
+    [
+     "mehr",
+     8.74,
+     8.98
+    ],
+    [
+     "Minus.",
+     8.98,
+     9.44
+    ]
+   ]
+  },
+  {
+   "szene": "s4",
+   "datei": "08.wav",
+   "dauer": 3.986,
+   "text": "Kurt bekommt drei Ligen dazu und tippt auch auf Tore.",
+   "hash": "165f08652455efbe91fcf143007069e6ec2c624f",
+   "pruefung": 0.97,
+   "woerter": [
+    [
+     "Turt",
+     0.0,
+     0.36
+    ],
+    [
+     "bekommt",
+     0.36,
+     0.66
+    ],
+    [
+     "drei",
+     0.66,
+     1.14
+    ],
+    [
+     "Liegen",
+     1.14,
+     1.58
+    ],
+    [
+     "dazu",
+     1.58,
+     1.96
+    ],
+    [
+     "und",
+     1.96,
+     2.48
+    ],
+    [
+     "tippt",
+     2.48,
+     2.96
+    ],
+    [
+     "auch",
+     2.96,
+     3.14
+    ],
+    [
+     "auf",
+     3.14,
+     3.46
+    ],
+    [
+     "Tore.",
+     3.46,
+     3.82
+    ]
+   ]
+  },
+  {
+   "szene": "s5",
+   "datei": "09.wav",
+   "dauer": 8.58,
+   "text": "Mit der neuen Regel hätte Bert heute den S und P geshortet. Probelauf, kein echter Trade: plus drei Dollar neunundachtzig.",
+   "hash": "00998bd09bc1afcd14f22ff0a86dc05a13fd6ca1",
+   "pruefung": 0.93,
+   "woerter": [
+    [
+     "Mit",
+     0.0,
+     0.16
+    ],
+    [
+     "der",
+     0.16,
+     0.34
+    ],
+    [
+     "neuen",
+     0.34,
+     0.64
+    ],
+    [
+     "Rede",
+     0.64,
+     1.06
+    ],
+    [
+     "hätte",
+     1.06,
+     1.46
+    ],
+    [
+     "Bert",
+     1.46,
+     1.78
+    ],
+    [
+     "heute",
+     1.78,
+     2.2
+    ],
+    [
+     "den",
+     2.2,
+     2.5
+    ],
+    [
+     "S",
+     2.5,
+     2.84
+    ],
+    [
+     "und",
+     2.84,
+     3.18
+    ],
+    [
+     "P",
+     3.18,
+     3.5
+    ],
+    [
+     "gesorted.",
+     3.5,
+     3.94
+    ],
+    [
+     "Probelauf",
+     4.5,
+     5.16
     ],
     [
      "kein",
-     8.22,
-     8.6
+     5.16,
+     5.56
     ],
     [
-     "Tipp.",
-     8.6,
-     8.82
+     "echter",
+     5.56,
+     5.92
+    ],
+    [
+     "Trade,",
+     5.92,
+     6.48
+    ],
+    [
+     "plus",
+     6.76,
+     7.02
+    ],
+    [
+     "$3",
+     7.02,
+     7.5
+    ],
+    [
+     ".89.",
+     7.5,
+     8.36
     ]
    ]
   },
   {
    "szene": "s6",
-   "datei": "09.wav",
+   "datei": "10.wav",
+   "dauer": 7.0,
+   "text": "Heute: neun Champions-League-Spiele, kein Tipp. Am knappsten Real Madrid mit plus eins Komma vier Prozent.",
+   "hash": "e80d31de4e0e672b61eda8705366963f9be7dc86",
+   "pruefung": 0.97,
+   "woerter": [
+    [
+     "Heute",
+     0.0,
+     0.28
+    ],
+    [
+     "9",
+     0.28,
+     0.82
+    ],
+    [
+     "Champions",
+     0.82,
+     1.3
+    ],
+    [
+     "-League",
+     1.3,
+     1.76
+    ],
+    [
+     "-Spiele",
+     1.76,
+     2.16
+    ],
+    [
+     "kein",
+     2.16,
+     2.52
+    ],
+    [
+     "Tipp,",
+     2.52,
+     2.84
+    ],
+    [
+     "am",
+     3.3,
+     3.58
+    ],
+    [
+     "knappsten",
+     3.58,
+     4.12
+    ],
+    [
+     "Real",
+     4.12,
+     4.44
+    ],
+    [
+     "Madrid",
+     4.44,
+     4.92
+    ],
+    [
+     "mit",
+     4.92,
+     5.26
+    ],
+    [
+     "plus",
+     5.26,
+     5.48
+    ],
+    [
+     "1",
+     5.48,
+     5.88
+    ],
+    [
+     ",4%.",
+     5.88,
+     6.78
+    ]
+   ]
+  },
+  {
+   "szene": "s7",
+   "datei": "11.wav",
    "dauer": 4.759,
    "text": "Zwischenstand: Kurt plus fünf Prozent, Bert minus null Komma acht.",
    "hash": "bcb3269070c75ce2e6e884739f48cc0bf381a31f",
@@ -807,8 +867,8 @@
    ]
   },
   {
-   "szene": "s7",
-   "datei": "10.wav",
+   "szene": "s8",
+   "datei": "12.wav",
    "dauer": 7.726,
    "text": "Ab morgen bekommt Bert Konkurrenz: Momentum-Max, der Actionbot. Vorsicht gegen Vollgas. Wer liegt vorne?",
    "hash": "d6c2adfba4f6d88531069ac45456416046d2c128",
