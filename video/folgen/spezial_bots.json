@@ -36,8 +36,14 @@
     }
    ],
    "sprecher": [
-    "Erstens: Börsen-Bert. Er handelt acht große US-Aktien.",
-    "Er steigt nur ein, wenn alle fünf Punkte seiner Checkliste passen. Dann kauft er oder setzt auf fallende Kurse, mit Stop-Loss und Gewinnziel.",
+    {
+     "sag": "Erstens: Börsen-Bert. Er handelt acht große US-Aktien.",
+     "zeig": "Erstens: Börsen-Bert. Er handelt 8 große US-Aktien."
+    },
+    {
+     "sag": "Er steigt nur ein, wenn alle fünf Punkte seiner Checkliste passen. Dann kauft er oder setzt auf fallende Kurse, mit Stop-Loss und Gewinnziel.",
+     "zeig": "Er steigt nur ein, wenn alle 5 Punkte seiner Checkliste passen. Dann kauft er oder setzt auf fallende Kurse, mit Stop-Loss und Gewinnziel."
+    },
     "Bert ist der Vorsichtige. Meist ein, zwei Trades am Tag, manchmal gar keiner."
    ]
   },
@@ -48,7 +54,10 @@
    "zeit": "16:55",
    "titel": "Berts Checkliste",
    "sprecher": [
-    "So sah das am Freitag aus: alle fünf Punkte erfüllt, Bert shortet Microsoft."
+    {
+     "sag": "So sah das am Freitag aus: alle fünf Punkte erfüllt, Bert shortet Microsoft.",
+     "zeig": "So sah das am Freitag aus: alle 5 Punkte erfüllt, Bert shortet Microsoft."
+    }
    ]
   },
   {
@@ -65,10 +74,19 @@
     }
    ],
    "sprecher": [
-    "Zweitens, neu ab Dienstag: Momentum-Max. Gleiche acht Aktien, eigenes Konto.",
+    {
+     "sag": "Zweitens, neu ab Dienstag: Momentum-Max. Gleiche acht Aktien, eigenes Konto.",
+     "zeig": "Zweitens, neu ab Dienstag: Momentum-Max. Gleiche 8 Aktien, eigenes Konto."
+    },
     "Jede Aktie schwankt nach der Eröffnung normalerweise um einen gewissen Betrag. Das ist die Rauschzone. Bricht der Kurs nach oben raus, kauft Max. Nach unten, setzt er auf fallende Kurse.",
-    "Er prüft nur alle dreißig Minuten. Öfter wäre schlechter, dann zappelt der Kurs nur hin und her.",
-    "Die Regel stammt aus einer Studie. Bis zweitausenddreiundzwanzig lief sie gut, zuletzt eher nicht. Schafft Max es trotzdem?"
+    {
+     "sag": "Er prüft nur alle dreißig Minuten. Öfter wäre schlechter, dann zappelt der Kurs nur hin und her.",
+     "zeig": "Er prüft nur alle 30 Minuten. Öfter wäre schlechter, dann zappelt der Kurs nur hin und her."
+    },
+    {
+     "sag": "Die Regel stammt aus einer Studie. Bis zweitausenddreiundzwanzig lief sie gut, zuletzt eher nicht. Schafft Max es trotzdem?",
+     "zeig": "Die Regel stammt aus einer Studie. Bis 2023 lief sie gut, zuletzt eher nicht. Schafft Max es trotzdem?"
+    }
    ]
   },
   {
@@ -85,28 +103,23 @@
     "Tipp nur bei Value ab +2 % · 100 €"
    ],
    "sprecher": [
-    "Drittens: Kicker-Kurt. Er prüft jeden Tag die Spiele aus elf Wettbewerben, von der Bundesliga bis Portugal.",
-    "Neu: Er tippt jetzt auch, ob in einem Spiel mindestens drei Tore fallen."
+    {
+     "sag": "Drittens: Kicker-Kurt. Er prüft jeden Tag die Spiele aus elf Wettbewerben, von der Bundesliga bis Portugal.",
+     "zeig": "Drittens: Kicker-Kurt. Er prüft jeden Tag die Spiele aus 11 Wettbewerben, von der Bundesliga bis Portugal."
+    },
+    {
+     "sag": "Neu: Er tippt jetzt auch, ob in einem Spiel mindestens drei Tore fallen.",
+     "zeig": "Neu: Er tippt jetzt auch, ob in einem Spiel mindestens 3 Tore fallen."
+    }
    ]
   },
   {
    "typ": "value",
    "sprecher": [
-    "Aus den Quoten vieler Anbieter berechnet er die faire Chance. Ist eine Quote mindestens zwei Prozent besser als fair, tippt er hundert Euro.",
-    "Wie beim Münzwurf: Fair wäre eine Quote von zwei. Gibt es zwei Komma null vier, gewinnt man auf Dauer. Aber nur im Schnitt."
-   ]
-  },
-  {
-   "typ": "text",
-   "titel": "Alles echt – nichts geschönt",
-   "titel_farbe": "gelb",
-   "zeilen": [
-    "Nur Demokonten und Spielgeld",
-    "Jeder Trade & Tipp öffentlich auf GitHub",
-    "Verluste zeigen wir genauso"
-   ],
-   "sprecher": [
-    "Wichtig: Es ist nur Spielgeld. Jeder Trade und jeder Tipp steht öffentlich auf GitHub, auch die Verluste."
+    {
+     "sag": "Aus den Quoten vieler Anbieter berechnet er die faire Chance. Ist eine Quote mindestens zwei Prozent besser als fair, tippt er hundert Euro.",
+     "zeig": "Aus den Quoten vieler Anbieter berechnet er die faire Chance. Ist eine Quote mindestens 2 % besser als fair, tippt er 100 €."
+    }
    ]
   },
   {
@@ -117,7 +130,8 @@
    ],
    "sprecher": [
     "Vorsicht, Vollgas oder Fußball. Wer liegt am Ende vorne?"
-   ]
+   ],
+   "id": "s8"
   }
  ]
 }

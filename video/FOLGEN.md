@@ -180,7 +180,7 @@ Ehrlich bleiben: laut Endtest eher leicht im Minus – Experiment, keine Gewinnv
 - **Kurt:** + 2. Bundesliga, Eredivisie, Primeira Liga; + „Über/Unter 2,5 Tore“ in den 5 Top-Ligen. Pokale bewusst
   nicht (Verlängerung/Elfmeter vs. 90-Min.-Tipp; Halbzeit/Torschütze nicht abrechenbar, nur US-Anbieter).
   Credits beobachten (500/Monat; jetzt 2 pro Top-Liga-Abfrage) – in der Wochenanalyse 12.12. prüfen.
-- **Erklärvideo „Die 3 Bots“** (Spezial, `video/folgen/spezial_bots.json`) mit diesen Regeln.
+- **Erklärvideo „Die 3 Bots“** (Spezial, `video/folgen/spezial_bots.json`) mit diesen Regeln. Fertig 07.12. (96 Sek., an Mika geschickt; 2 Sätze gekürzt: Münzwurf + „alles echt“).
 
 ## Offene Punkte (Stand 6.12.)
 - **Woche 30.11.–6.12.**: 0 fehlgeschlagene Läufe (35 Börsen-Bert grün + 12 „cancelled“ = normal, 6 Kurt, 5 Chartdaten,
