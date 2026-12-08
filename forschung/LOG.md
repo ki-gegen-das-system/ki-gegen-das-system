@@ -72,5 +72,39 @@ Mai 2024 veröffentlicht – typisch: Bekannte Effekte werden danach schwächer 
 Insgesamt geprüfte Varianten: ca. 150 (+ 2 Endtests).
 
 ## Tägliche Suche (ab 08.12.2026, Regeln in forschung/SUCHE.md)
-Versuchs-Zähler: 152
+Versuchs-Zähler: 167 (Stand 08.12.)
 STATUS 2026-12-07: Suche eingerichtet – noch nichts Gutes gefunden.
+
+### 08.12. – Idee 1: Pairs Trading auf Tagesbasis (Regel VOR dem Rechnen festgelegt)
+- Paare fest (aus SUCHE.md, nichts durchsucht): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX, MCD/YUM, JPM/BAC, GS/MS, WMT/TGT.
+- Abstand s = log(A) − log(B) (gleich viel Dollar je Seite), z = (s − Mittel 60 Tage) / Std 60 Tage (nur Vortage).
+- Einstieg bei |z| > 2,0 am Schlusskurs → Ausführung nächster Eröffnungskurs: teure Seite leer, billige Seite kaufen.
+  Ausstieg, wenn z die 0 kreuzt, spätestens nach 20 Handelstagen (ebenfalls nächster Eröffnungskurs).
+- Kapital: 10.000 $ gleich auf 9 Paare verteilt (je Paar 1/9: halb lang, halb leer). Kein Zins auf freies Geld.
+- Kosten: 2 bp je Seite und Bein (große Aktien), Leihgebühr 0,5 %/Jahr auf das leere Bein; Test mit doppelten Kosten.
+- Kurse in tage.npz sind NICHT bereinigt → Aktiensplits werden vorher herausgerechnet (Sprung über Nacht ≈ 1/k).
+  Dividenden fehlen (bei ähnlichen Paaren gleichen sie sich grob aus – kleiner Fehler, beide Richtungen möglich).
+- Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Nachbarn: Rückblick 40/90, Einstieg 1,5/2,5,
+  Ausstieg bei |z| < 0,5. Vergleich: SPY kaufen und halten (Sharpe).
+- **Ergebnis Idee 1:** ✗ durchgefallen. Hauptregel: Entwicklung Sharpe +0,08 (+1,3 % in 7 Jahren, 3 von 7 Jahren
+  im Plus, 313 Trades), Prüfung 2023–24 Sharpe −1,32 (−5,9 %, beide Jahre Minus), Rest 2025–26 +0,21. Kosten x2:
+  Entwicklung −0,01. Nachbarn: Entwicklung −0,02 … +0,46, Prüfung durchweg ≤ +0,05. Kein Paar ist in allen drei
+  Zeiträumen gut. SPY halten zum Vergleich: Sharpe 0,61 / 1,71 / 0,70. Code: forschung/paare.py.
+  Die 5-Min-Variante wird NICHT extra getestet: schon auf Tagesbasis kein Effekt, und mehr Trades = mehr Kosten.
+  Versuche: Hauptregel + Kosten x2 + 5 Nachbarn = 7 → Zähler 159.
+
+### 08.12. – Idee 2: Kurzfristige Umkehr auf Tagesbasis (Regel VOR dem Rechnen festgelegt)
+- Werte (fest): SPY, QQQ, IWM, DIA + Sektor-ETFs XLK, XLF, XLE, XLV, XLY, XLI, XLP, XLU, XLB, XLRE (14 ETFs).
+- Kauf, wenn am Schluss: Kurs > 200-Tage-Linie UND RSI(2) < 10 (Wilder) → Ausführung nächster Eröffnungskurs.
+  Verkauf, wenn Schluss > 5-Tage-Linie, spätestens nach 10 Handelstagen (nächster Eröffnungskurs). Nur lang.
+- Kapital: 10.000 $ gleich auf 14 ETFs (je 1/14), freies Geld ohne Zins. Kosten 1 bp je Seite, Test mit 2 bp.
+- Kurse unbereinigt (Dividenden fehlen bei Strategie UND beim SPY-Vergleich; Splits werden herausgerechnet).
+- Zeiträume wie oben. Nachbarn: RSI < 5, RSI < 15, RSI(3) < 10, Ausstieg 3- bzw. 10-Tage-Linie, ohne 200-Tage-Filter.
+- **Ergebnis Idee 2:** ✗ kein Kandidat (Hürde Sharpe ≥ 0,8 verfehlt). Hauptregel: Entwicklung Sharpe +0,25
+  (+8,3 % in 7 Jahren, 5 von 7 Jahren im Plus, 628 Trades), Prüfung 2023–24 Sharpe +0,71 (+4,5 %), Rest 2025–26
+  Sharpe +1,50 (+9,6 %). Kosten x2 kaum anders (0,22 / 0,65 / 1,45) – Kosten sind hier kein Problem (wenige Trades,
+  ETFs). Nachbarn alle ähnlich, Entwicklung −0,02 … +0,40. Geld ist nur ~13 % der Zeit im Markt, darum kleine Summen.
+  SPY halten ist besser (0,61 / 1,71 / 0,70 in Entwicklung/Prüfung). Beobachtung: Der Effekt ist 2023–26 stärker als
+  2016–22 – aber genau das darf man nicht nachträglich „einstellen“. Ohne 200-Tage-Filter: 2018 und 2020 je −8 %.
+  Code: forschung/umkehr.py. Versuche: Hauptregel + Kosten x2 + 6 Nachbarn = 8 → Zähler 167.
+STATUS 2026-12-08: nichts Gutes gefunden (heute: Pairs Trading Tagesbasis + kurzfristige Umkehr RSI 2 auf ETFs)

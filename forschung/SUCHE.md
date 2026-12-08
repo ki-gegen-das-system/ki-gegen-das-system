@@ -39,9 +39,9 @@ Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intrad
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten.
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
-- [ ] Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
+- [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
       MCD/YUM, JPM/BAC, GS/MS, WMT/TGT; Tages- und 5-Min-Basis; Paare NUR vorher festgelegt, kein Durchsuchen
-- [ ] Kurzfristige Umkehr auf Tagesbasis (RSI 2 / 3 Tage runter) auf SPY, QQQ, Sektor-ETFs, mit Trendfilter 200 Tage
+- [x] (08.12. ✗, Sharpe Entw +0,25 / Prüf +0,71 – zu schwach, nicht nachjustieren) Kurzfristige Umkehr auf Tagesbasis (RSI 2 / 3 Tage runter) auf SPY, QQQ, Sektor-ETFs, mit Trendfilter 200 Tage
 - [ ] Monatswechsel-Effekt (letzte/erste Handelstage), Tage vor Feiertagen, Wochentag-Effekte
 - [ ] Trendfolge auf Tagesbasis über viele ETFs (Zeitreihen-Momentum 1–12 Monate), Rotation Sektoren/Länder
 - [ ] Über Nacht halten vs. tagsüber (Kombination mit Signalen), Montags-/Freitags-Effekt
@@ -63,4 +63,4 @@ seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 08.12.2026: **167**. Weiter zählen im Abschnitt „Tägliche Suche“.
