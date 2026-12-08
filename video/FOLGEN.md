@@ -206,7 +206,7 @@ Ehrlich bleiben: laut Endtest eher leicht im Minus – Experiment, keine Gewinnv
 ## Offene Punkte (Stand 8.12.)
 - **8.12.**: kein fehlgeschlagener Lauf (Börsen-Bert + Momentum-Max je 7× grün, Rest „cancelled“ = normal; Kurt, Chartdaten grün).
   Bert und Max lückenlos 15:31–21:55. Bert-Konto über Nacht 7.→8.12. unverändert (9.918,44 $), Tag = Trade (+10,44 $).
-  Max: 2 Programmfehler (siehe „merken“), 3 MSFT über Nacht. Probelauf Bert 8.12. lief beim Bau der Folge noch nicht → Gegenprobe in Folge 20.
+  Max: 2 Programmfehler (siehe „merken“), 3 MSFT über Nacht. Gegenprobe 8.12. (Probelauf 22:23 UTC, nach dem Bau): MSFT Kauf 20:35 → Ziel 20:45, +10,84 $ = echt (20:35 → 20:48, +10,44 $) ✓, 1× 5/5, 23× 4/5.
 - **7.12.**: kein fehlgeschlagener Lauf (10× Börsen-Bert davon 5 „cancelled“ = normal, Kurt, Chartdaten, Momentum-Max-Test grün).
   Kontostand lückenlos 15:27–21:55 (83 Einträge). Konto übers Wochenende 4.→7.12. −0,13 $ ohne Trade (9.918,57 → 9.918,44) –
   Ursache weiter unklar, im Video nicht erwähnt. Stimme: Lauf für Folge 18 kollidierte beim Speichern mit dem Spezial-Lauf
