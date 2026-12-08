@@ -33,10 +33,7 @@
    "bot": "max",
    "titel": "Max: 6 Trades abgeschlossen",
    "sprecher": [
-    {
-     "sag": "Sechs Trades sind abgeschlossen. Nur einer im Plus, zusammen minus achtzehn Dollar einundvierzig.",
-     "zeig": "6 Trades sind abgeschlossen. Nur einer im Plus, zusammen −18,41 $."
-    }
+    "Sechs Trades sind abgeschlossen, nur einer davon im Plus. Unterm Strich ein Minus."
    ]
   },
   {
@@ -80,22 +77,6 @@
     {
      "sag": "Und Bert? Ein einziger Trade, auch Microsoft. Fünf von fünf Punkten, dreizehn Minuten später das Gewinnziel: plus zehn Dollar vierundvierzig.",
      "zeig": "Und Bert? Ein einziger Trade, auch Microsoft. 5 von 5 Punkten, 13 Minuten später das Gewinnziel: +10,44 $."
-    },
-    {
-     "sag": "Das Volumen war nur eins Komma vier mal so hoch wie sonst. Mit der alten Regel kein Trade.",
-     "zeig": "Das Volumen war nur 1,4× so hoch wie sonst. Mit der alten Regel kein Trade."
-    }
-   ]
-  },
-  {
-   "typ": "kurt",
-   "datum": "2026-12-08",
-   "max": 3,
-   "titel": "Europapokal Donnerstag",
-   "sprecher": [
-    {
-     "sag": "Kurt: sechsunddreißig Europapokal-Spiele, kein Tipp. Benfica lag ganz knapp unter zwei Prozent.",
-     "zeig": "Kurt: 36 Europapokal-Spiele, kein Tipp. Benfica lag ganz knapp unter 2 %."
     }
    ]
   },
