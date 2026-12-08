@@ -41,7 +41,11 @@ BUDGET = bert.START_BUDGET            # 10.000 $
 LOOKBACK = 14                         # Tage für die Rauschzone
 LEV_ZIEL, LEV_MAX = 0.02, 4.0         # 2 % Ziel-Tagesschwankung, max. 4x Hebel
 ERSTE, LETZTE = 600, 930              # Entscheidungen 10:00 … 15:30 New York (Minuten seit Mitternacht)
-MOC_MIN, NOTAUS_MIN = 14, 5           # Schlusskurs-Orders 14 Min. vor Schluss, Not-Aus 5 Min. vorher
+# Schlusskurs-Orders 20 Min. vor Schluss, Not-Aus 5 Min. vorher. Update #13: vorher 14 Min. – bei Checks um
+# :x0:40/:x5:40 ging die Order erst 15:50:40 New York raus, nach Alpacas Annahmeschluss 15:50 (8.12.).
+# Jetzt ca. 15:40:40, also 10 Min. Luft. Ausgeführt wird sie trotzdem erst zum Schlusskurs.
+MOC_MIN, NOTAUS_MIN = 20, 5
+ABGELEHNT = {"rejected", "canceled", "expired", "done_for_day"}
 
 
 def de(x, n=2):
@@ -229,6 +233,10 @@ def entscheidung(state, now, ny, tag, k):
                     bert.log(now, s, aktion, f"Ausbruch {richtung} aus der Rauschzone: Kurs {de(L['kurs'])}, Grenze "
                                              f"{de(grenze)} · {n} Stück · Hebel {L['hebel']:.1f}x", L["kurs"])
                     state.setdefault("opened", {})[s] = tag
+                    # Update #13: eigener Merker, den bert.book_fill nie löscht. (Bucht der nächste Check erst den
+                    # Verkauf und dann diesen Neukauf, löscht book_fill "opened" – am 8.12. wurde der Neukauf so
+                    # 2× als „Position vom Vortag“ verkauft.)
+                    state.setdefault("eroeffnet", {})[s] = tag
                 except Exception as e:
                     bert.log(now, s, "FEHLER", f"Order abgelehnt ({str(e)[:60]})", L["kurs"])
         bert.append_csv(SIGNAL_FILE, SIGNAL_HEADER, [bert.local(now)[:11] + zeit_berlin(ny), s, f"{L['kurs']:.2f}",
@@ -262,11 +270,13 @@ def main():
         rest = (bert.parse_ts(clock["next_close"]) - bert.parse_ts(clock["timestamp"])).total_seconds() / 60
         ny = now.astimezone(NY)
         tag = ny.date().isoformat()
-        # Reste vom Vortag sofort schließen (Daytrading)
+        # Reste vom Vortag sofort schließen (Daytrading). Update #13: Merker "eroeffnet" statt "opened",
+        # und vorher offene Orders dieser Aktie streichen (z. B. eine alte Schlusskurs-Order).
         for s, p in pos.items():
-            if state.get("opened", {}).get(s) != tag:
+            if state.get("eroeffnet", {}).get(s) != tag:
                 bert.log(now, s, "EINDECKEN" if float(p["qty"]) < 0 else "VERKAUF",
                          "Position vom Vortag übrig – wird geschlossen", float(p["current_price"]))
+                bert.cancel_open_orders(s)
                 schliessen(s)
         pos = positionen()
         # Börsenschluss: Schlusskurs-Orders (wie im Backtest: raus zum Schlusskurs), Not-Aus kurz vorher
@@ -276,18 +286,32 @@ def main():
                 if moc.get(s) == tag:
                     continue
                 n = abs(int(float(p["qty"])))
+                raus = "EINDECKEN" if float(p["qty"]) < 0 else "VERKAUF"
                 try:
-                    order(s, "sell" if float(p["qty"]) > 0 else "buy", n, tif="cls")
+                    o = order(s, "sell" if float(p["qty"]) > 0 else "buy", n, tif="cls")
                     moc[s] = tag
                     bert.log(now, s, "SCHLUSS", "Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht",
                              float(p["current_price"]))
+                    # Update #13: Alpaca kann eine Order auch NACH dem Annehmen ablehnen -> kurz nachsehen
+                    time.sleep(2)
+                    st = (bert.call("GET", bert.API, f"/v2/orders/{o['id']}") or {}).get("status", "") if o else ""
+                    if st in ABGELEHNT:
+                        bert.log(now, s, raus, f"Schlusskurs-Order abgelehnt ({st}) – sofort raus",
+                                 float(p["current_price"]))
+                        schliessen(s)
                 except Exception:   # Schlusskurs-Order abgelehnt -> sofort schließen
                     schliessen(s)
-                    bert.log(now, s, "EINDECKEN" if float(p["qty"]) < 0 else "VERKAUF",
-                             "Börsenschluss naht – alles raus", float(p["current_price"]))
+                    bert.log(now, s, raus, "Börsenschluss naht – alles raus", float(p["current_price"]))
             if rest <= NOTAUS_MIN:
+                # Not-Aus: jede Position ohne gültige (offene) Schlusskurs-Order sofort schließen –
+                # auch wenn Max schon eine Order geschickt hatte (Update #13, Fehler vom 8.12.)
+                offen_orders = {o["symbol"] for o in bert.call("GET", bert.API, "/v2/orders",
+                                                                 {"status": "open", "limit": 500}) or []}
                 for s, p in positionen().items():
-                    if moc.get(s) != tag:
+                    if moc.get(s) != tag or s not in offen_orders:
+                        bert.log(now, s, "EINDECKEN" if float(p["qty"]) < 0 else "VERKAUF",
+                                 "Not-Aus: keine gültige Schlusskurs-Order – sofort raus", float(p["current_price"]))
+                        bert.cancel_open_orders(s)
                         schliessen(s)
             return True
         # Entscheidung zur vollen und halben Stunde (10:00 … 15:30 New York = 16:00 … 21:30 Uhr)

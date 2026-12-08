@@ -97,6 +97,18 @@
   der wartete, startete danach und meldete nach Börsenschluss niemanden mehr an („Börse öffnet erst in 16,0 Std.“), beide grün,
   keine neuen Daten ✓. Ehrlich: den allerersten Start am Morgen kann nur der GitHub-Zeitplan auslösen – fällt der stundenlang
   aus, startet Bert weiter zu spät. Erster echter Einsatz: Mi 2.12.
+- **Update #13** (8.12. abends, Momentum-Max, Mikas OK „Starte die Reparatur“): Grund = 2 Fehler am ersten Tag (Folge 19).
+  (1) Verkauf + sofortiger Neukauf derselben Aktie: `bert.book_fill` löschte beim Buchen des Verkaufs den Merker `opened` → der
+  Neukauf galt 5 Min. später als „Position vom Vortag“ und wurde verkauft (2× MSFT). Jetzt eigener Merker `eroeffnet` in `max.py`,
+  den `book_fill` nicht anfasst; Reste vom Vortag werden weiter geschlossen, vorher werden offene Orders der Aktie gestrichen.
+  (2) Schlusskurs-Order kam 15:50:40 New York (MOC_MIN 14 + Check-Takt :x0:40) – nach Alpacas Annahmeschluss 15:50 → nicht
+  ausgeführt, 3 MSFT über Nacht. Jetzt MOC_MIN 20 (Order ca. 21:40 Uhr dt. Zeit, ausgeführt trotzdem zum Schlusskurs); nach dem
+  Abschicken prüft Max den Status (abgelehnt → sofort raus); Not-Aus (5 Min. vor Schluss) schließt jede Position, für die keine
+  offene Schlusskurs-Order mehr da ist. Handelsregeln unverändert (Verkauf + Neukauf im selben Moment bleibt – so steht es in der Studie).
+  Getestet mit nachgestelltem Alpaca (keine Orders), 8.12. nachgespielt: alter Code zeigt beide Fehler (2× „Vortag“ 16:35/17:35,
+  SCHLUSS 21:50, Position über Nacht), neuer Code 0× „Vortag“, SCHLUSS 21:40, nichts über Nacht; dazu „Order abgelehnt“ → sofort
+  raus ✓, „Order verschwunden“ → Not-Aus 21:55 ✓, Folgetag 15:31 Rest + alte Order weg ✓. Erster echter Einsatz: Mi 9.12.
+  (am 9.12. 15:31 wird zuerst der MSFT-Rest vom 8.12. als „Position vom Vortag“ verkauft – das ist gewollt).
 - **Wochenanalyse 5.12.** (Daten 30.11.–4.12., Mikas Antwort So 6.12.: „Du brauchst nichts ändern. Ein bisschen mehr
   Content kommt ja mit dem neuen Trading Bot.“): bei beiden Bots **nichts geändert**. Bert 2.0: 3 Trades, 2 im Plus,
   +27,42 $; 108 von 161× „4 von 5“ fehlte das Volumen – Volumen-Hürde senken bewusst NICHT vorgeschlagen (Regeln im Test
@@ -147,7 +159,8 @@
   Wochenende (Fr 690,68 → Mo-Eröffnung 724,29 $), Mo–Fr nur +0,63 %. Daytrader können solche Sprünge nicht mitnehmen.
   (In der Wochenanalyse an Mika stand zuerst nur „+5,5 %“ – im Video richtig eingeordnet, Mika informiert.)
 - **Bert 2.0 Trade-Größe:** wegen max. 3.000 $ pro Aktie war das Risiko nur ~10 $ (statt bis 50 $) – Gewinnziel damit nur ~20 $. Die Kauf-Ausführung lag 1,11 $ über dem Signalkurs (Verlust +4,44 $ höher als geplant). Beobachten, ob das öfter passiert (Änderung nur mit Mikas OK). 1.12.: Ausführung 0,19 $ UNTER dem Signal (648,24 statt 648,43) – also nicht immer teurer. 4.12. (Shorts): MSFT 452,99 statt 452,87 (0,12 $ besser), QQQ 656,00 statt 655,98; Risiko 12 $ bzw. 5 $ (3.000-$-Grenze).
-- **Momentum-Max – 2 Fehler vom 8.12. (Mika informiert, Reparatur NUR mit Mikas OK):** (1) Verkauf + Neukauf derselben Aktie in einer
+- **Momentum-Max – 2 Fehler vom 8.12. → mit Update #13 behoben (Mikas OK 8.12. abends). In Folge 20 Update #13 zeigen und prüfen:
+  9.12. 15:31 MSFT-Rest verkauft? Kein „Vortag“-Verkauf mehr nach Neukauf? SCHLUSS ca. 21:40 und nichts über Nacht?** Damals: (1) Verkauf + Neukauf derselben Aktie in einer
   Entscheidung → beim nächsten Check löscht `book_fill` den Eintrag `opened` → neuer Kauf wird als „Vortag“ geschlossen. Passiert jedes Mal,
   wenn Max wegen Tagesdurchschnitt raus und direkt wieder rein geht (heute 2×). (2) Schlusskurs-Order kommt mit MOC_MIN 14 und Takt :x0:40
   erst 15:50:40 New York → nicht ausgeführt, Position über Nacht. Erwartet am 9.12.: 15:31 „Position vom Vortag übrig“ → Verkauf 3 MSFT

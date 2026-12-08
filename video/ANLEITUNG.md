@@ -43,7 +43,8 @@ Mika will ehrliches, kritisches Feedback.
   normalerweise um einen bestimmten Betrag – die „Rauschzone“ (Schnitt der letzten 14 Tage zur selben Uhrzeit).
   Bricht der Kurs nach oben raus, kauft Max; nach unten, shortet er. Er entscheidet nur zur vollen und halben
   Stunde (16:00 … 21:30 Uhr). Raus, wenn der Kurs zurück in die Zone fällt oder unter den Tagesdurchschnitt
-  (Short: darüber), spätestens zum Schlusskurs (Order „SCHLUSS“ um 21:46 Uhr). Größe: Ziel 2 % Tagesschwankung,
+  (Short: darüber), spätestens zum Schlusskurs (Order „SCHLUSS“ um ca. 21:40 Uhr, ausgeführt zum Schlusskurs um 22:00; seit Update #13 –
+  davor kam sie am 8.12. zu spät). **Update #13 (8.12. abends, Mikas OK „Starte die Reparatur“):** 2 Fehler von Max' erstem Tag behoben. Größe: Ziel 2 % Tagesschwankung,
   höchstens 4-facher Hebel, verteilt auf 8 Werte → oft nur 1–10 Aktien pro Trade, also kleine Beträge.
   **Ehrlich:** Studie 2018–2023 im Plus, im Endtest 2024–2026 mit diesen 8 Werten leicht im Minus → Max ist ein
   Live-Experiment („Funktioniert die Studie noch?“), keine Gewinnversprechen. Daten: `data/max_trades.csv`,
