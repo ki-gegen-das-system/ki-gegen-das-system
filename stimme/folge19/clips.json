@@ -279,70 +279,70 @@
   {
    "szene": "s3",
    "datei": "04.wav",
-   "dauer": 6.16,
-   "text": "Sechs Trades sind abgeschlossen. Nur einer im Plus, zusammen minus achtzehn Dollar einundvierzig.",
-   "hash": "84ff0f473579271ad800fdf3c1a51105c4b9b426",
-   "pruefung": 0.93,
+   "dauer": 6.141,
+   "text": "Sechs Trades sind abgeschlossen, nur einer davon im Plus. Unterm Strich ein Minus.",
+   "hash": "1d42f1c48587e2dd05036ebb441760b71b9e4e40",
+   "pruefung": 0.97,
    "woerter": [
     [
      "6",
      0.0,
-     0.24
+     0.28
     ],
     [
-     "Trades",
-     0.24,
-     0.8
+     "Grades",
+     0.28,
+     0.98
     ],
     [
      "sind",
-     0.8,
-     1.18
+     0.98,
+     1.12
     ],
     [
-     "abgeschlossen.",
-     1.18,
-     1.88
+     "abgeschlossen,",
+     1.12,
+     1.86
     ],
     [
-     "Nur",
-     2.38,
-     2.62
+     "nur",
+     2.28,
+     2.52
     ],
     [
-     "einer",
-     2.62,
-     2.94
+     "eine",
+     2.52,
+     2.84
+    ],
+    [
+     "davon",
+     2.84,
+     3.2
     ],
     [
      "im",
-     2.94,
-     3.12
+     3.2,
+     3.46
     ],
     [
      "Plus",
-     3.12,
-     3.42
+     3.46,
+     3.82
     ],
     [
-     "zusammen",
-     3.42,
-     4.02
+     "unterm",
+     3.82,
+     4.48
     ],
     [
-     "minus",
-     4.02,
-     4.42
+     "Strich",
+     4.48,
+     4.94
     ],
     [
-     "$10",
-     4.42,
-     5.06
-    ],
-    [
-     ".41.",
-     5.06,
-     5.94
+     "1minus.",
+     4.94,
+     5.92
     ]
    ]
   },
@@ -687,168 +687,8 @@
    ]
   },
   {
-   "szene": "s5",
-   "datei": "08.wav",
-   "dauer": 6.52,
-   "text": "Das Volumen war nur eins Komma vier mal so hoch wie sonst. Mit der alten Regel kein Trade.",
-   "hash": "b2b3115483e8fcff50de6c41fcd6f05ce52dd791",
-   "pruefung": 0.93,
-   "woerter": [
-    [
-     "Das",
-     0.0,
-     0.2
-    ],
-    [
-     "Volumen",
-     0.2,
-     0.82
-    ],
-    [
-     "war",
-     0.82,
-     1.26
-    ],
-    [
-     "nur",
-     1.26,
-     1.46
-    ],
-    [
-     "1",
-     1.46,
-     1.96
-    ],
-    [
-     ",4",
-     1.96,
-     2.54
-    ],
-    [
-     "mal",
-     2.54,
-     2.82
-    ],
-    [
-     "so",
-     2.82,
-     3.2
-    ],
-    [
-     "hoch",
-     3.2,
-     3.54
-    ],
-    [
-     "wie",
-     3.54,
-     3.74
-    ],
-    [
-     "sonst,",
-     3.74,
-     3.98
-    ],
-    [
-     "mit",
-     4.62,
-     4.76
-    ],
-    [
-     "der",
-     4.76,
-     4.86
-    ],
-    [
-     "alten",
-     4.86,
-     5.16
-    ],
-    [
-     "Redi",
-     5.16,
-     5.58
-    ],
-    [
-     "kein",
-     5.58,
-     5.82
-    ],
-    [
-     "Trade.",
-     5.82,
-     6.3
-    ]
-   ]
-  },
-  {
    "szene": "s6",
-   "datei": "09.wav",
-   "dauer": 6.83,
-   "text": "Kurt: sechsunddreißig Europapokal-Spiele, kein Tipp. Benfica lag ganz knapp unter zwei Prozent.",
-   "hash": "20c1875893da5e56d7f5975630590e778a8aee95",
-   "pruefung": 0.99,
-   "woerter": [
-    [
-     "Kurt,",
-     0.0,
-     0.22
-    ],
-    [
-     "36",
-     0.5,
-     1.28
-    ],
-    [
-     "Europapokalspiele,",
-     1.28,
-     2.94
-    ],
-    [
-     "kein",
-     3.12,
-     3.32
-    ],
-    [
-     "Tipp,",
-     3.32,
-     3.6
-    ],
-    [
-     "Benfica",
-     3.94,
-     4.74
-    ],
-    [
-     "lag",
-     4.74,
-     5.04
-    ],
-    [
-     "ganz",
-     5.04,
-     5.32
-    ],
-    [
-     "knapp",
-     5.32,
-     5.62
-    ],
-    [
-     "unter",
-     5.62,
-     5.94
-    ],
-    [
-     "2%.",
-     5.94,
-     6.56
-    ]
-   ]
-  },
-  {
-   "szene": "s7",
-   "datei": "10.wav",
+   "datei": "08.wav",
    "dauer": 6.92,
    "text": "Zwischenstand: Kurt plus fünf Prozent, Max minus null Komma eins, Bert minus null Komma sieben.",
    "hash": "1ddd0542fbc246fe980501f68b530cdf2e1a67aa",
@@ -917,8 +757,8 @@
    ]
   },
   {
-   "szene": "s8",
-   "datei": "11.wav",
+   "szene": "s7",
+   "datei": "09.wav",
    "dauer": 6.354,
    "text": "Morgen früh muss Max die Microsoft-Aktien loswerden. Mit Gewinn oder mit Verlust?",
    "hash": "d73f07395b5f6329ddfe4271ba3a19780d0dac6b",
