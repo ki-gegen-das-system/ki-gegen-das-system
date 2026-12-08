@@ -9,3 +9,5 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-08 17:35,MSFT,VERKAUF,Position vom Vortag übrig – wird geschlossen,468.42
 2026-12-08 18:00,MSFT,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 470,00, Grenze 467,53 · 3 Stück · Hebel 1.2x",470.00
 2026-12-08 18:00,AMZN,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 259,43, Grenze 259,32 · 4 Stück · Hebel 0.8x",259.43
+2026-12-08 18:30,AMZN,VERKAUF,"zurück in der Rauschzone: Kurs 259,10 | Zone 252,62–259,79, Ø 258,53",259.10
+2026-12-08 19:30,AMZN,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 260,33, Grenze 260,26 · 4 Stück · Hebel 0.8x",260.33
