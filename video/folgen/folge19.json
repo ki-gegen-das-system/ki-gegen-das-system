@@ -1,0 +1,123 @@
+{
+ "folge": 19,
+ "titel": "TAG 14 · 08.12.",
+ "datum": "2026-12-08",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "7 : 1",
+   "farbe": "gelb",
+   "symbol": null,
+   "zeilen": [
+    "Max: 7 Trades, 2 Fehler.",
+    "Bert: 1 Trade, +10,44 $."
+   ],
+   "sprecher": [
+    {
+     "sag": "Sieben Trades gegen einen. Tag eins von Vorsicht gegen Vollgas. Und Max macht gleich zwei Fehler.",
+     "zeig": "7 Trades gegen 1. Tag 1 von Vorsicht gegen Vollgas. Und Max macht gleich zwei Fehler."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "MSFT",
+   "bot": "max",
+   "sprecher": [
+    "Das ist Momentum-Max. Die orangen Stufen sind seine Rauschzone: So weit schwankt Microsoft normalerweise um diese Uhrzeit.",
+    "Bricht der Kurs nach oben raus, kauft Max. Fällt er unter den Tagesdurchschnitt, verkauft er wieder."
+   ]
+  },
+  {
+   "typ": "bilanz",
+   "bot": "max",
+   "titel": "Max: 6 Trades abgeschlossen",
+   "sprecher": [
+    {
+     "sag": "Sechs Trades sind abgeschlossen. Nur einer im Plus, zusammen minus achtzehn Dollar einundvierzig.",
+     "zeig": "6 Trades sind abgeschlossen. Nur einer im Plus, zusammen −18,41 $."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "2 Fehler an Tag 1",
+   "titel_farbe": "rot",
+   "zeilen": [
+    "1: Microsoft gekauft, 5 Min. später verkauft",
+    {
+     "text": "Max hielt den Kauf für einen Rest vom Vortag",
+     "farbe": "grau"
+    },
+    "2: Order zum Börsenschluss kam zu spät",
+    {
+     "text": "3 Microsoft-Aktien liegen über Nacht",
+     "farbe": "rot"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Fehler eins: Zweimal kauft Max Microsoft und verkauft fünf Minuten später wieder. Er hält den Kauf für einen Rest vom Vortag.",
+     "zeig": "Fehler 1: Zweimal kauft Max Microsoft und verkauft 5 Minuten später wieder. Er hält den Kauf für einen Rest vom Vortag."
+    },
+    {
+     "sag": "Fehler zwei: Seine Order zum Börsenschluss kam zu spät. Jetzt liegen drei Microsoft-Aktien über Nacht im Depot.",
+     "zeig": "Fehler 2: Seine Order zum Börsenschluss kam zu spät. Jetzt liegen 3 Microsoft-Aktien über Nacht im Depot."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "MSFT",
+   "linien": [
+    {
+     "preis": 477.14,
+     "text": "Ziel 477,14",
+     "links": true
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Und Bert? Ein einziger Trade, auch Microsoft. Fünf von fünf Punkten, dreizehn Minuten später das Gewinnziel: plus zehn Dollar vierundvierzig.",
+     "zeig": "Und Bert? Ein einziger Trade, auch Microsoft. 5 von 5 Punkten, 13 Minuten später das Gewinnziel: +10,44 $."
+    },
+    {
+     "sag": "Das Volumen war nur eins Komma vier mal so hoch wie sonst. Mit der alten Regel kein Trade.",
+     "zeig": "Das Volumen war nur 1,4× so hoch wie sonst. Mit der alten Regel kein Trade."
+    }
+   ]
+  },
+  {
+   "typ": "kurt",
+   "datum": "2026-12-08",
+   "max": 3,
+   "titel": "Europapokal Donnerstag",
+   "sprecher": [
+    {
+     "sag": "Kurt: sechsunddreißig Europapokal-Spiele, kein Tipp. Benfica lag ganz knapp unter zwei Prozent.",
+     "zeig": "Kurt: 36 Europapokal-Spiele, kein Tipp. Benfica lag ganz knapp unter 2 %."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Zwischenstand: Kurt plus fünf Prozent, Max minus null Komma eins, Bert minus null Komma sieben.",
+     "zeig": "Zwischenstand: Kurt +5 %, Max −0,1 %, Bert −0,7 %."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Morgen früh muss Max",
+    "die 3 Microsoft loswerden.",
+    "Mit Gewinn oder Verlust?"
+   ],
+   "sprecher": [
+    "Morgen früh muss Max die Microsoft-Aktien loswerden. Mit Gewinn oder mit Verlust?"
+   ]
+  }
+ ]
+}

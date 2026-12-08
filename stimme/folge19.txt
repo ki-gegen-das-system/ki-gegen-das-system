@@ -1,0 +1,12 @@
+# folge19 – automatisch aus video/folgen/folge19.json erzeugt
+s1|Sieben Trades gegen einen. Tag eins von Vorsicht gegen Vollgas. Und Max macht gleich zwei Fehler.
+s2|Das ist Momentum-Max. Die orangen Stufen sind seine Rauschzone: So weit schwankt Microsoft normalerweise um diese Uhrzeit.
+s2|Bricht der Kurs nach oben raus, kauft Max. Fällt er unter den Tagesdurchschnitt, verkauft er wieder.
+s3|Sechs Trades sind abgeschlossen. Nur einer im Plus, zusammen minus achtzehn Dollar einundvierzig.
+s4|Fehler eins: Zweimal kauft Max Microsoft und verkauft fünf Minuten später wieder. Er hält den Kauf für einen Rest vom Vortag.
+s4|Fehler zwei: Seine Order zum Börsenschluss kam zu spät. Jetzt liegen drei Microsoft-Aktien über Nacht im Depot.
+s5|Und Bert? Ein einziger Trade, auch Microsoft. Fünf von fünf Punkten, dreizehn Minuten später das Gewinnziel: plus zehn Dollar vierundvierzig.
+s5|Das Volumen war nur eins Komma vier mal so hoch wie sonst. Mit der alten Regel kein Trade.
+s6|Kurt: sechsunddreißig Europapokal-Spiele, kein Tipp. Benfica lag ganz knapp unter zwei Prozent.
+s7|Zwischenstand: Kurt plus fünf Prozent, Max minus null Komma eins, Bert minus null Komma sieben.
+s8|Morgen früh muss Max die Microsoft-Aktien loswerden. Mit Gewinn oder mit Verlust?
