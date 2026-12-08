@@ -1,0 +1,5 @@
+zeit,symbol,aktion,grund,preis_usd
+2026-12-08 16:00,MSFT,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 472,30, Grenze 464,48 · 3 Stück · Hebel 1.2x",472.30
+2026-12-08 16:30,MSFT,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 468,62 | Zone 454,92–465,47, Ø 469,85",468.62
+2026-12-08 16:30,MSFT,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 468,62, Grenze 465,47 · 3 Stück · Hebel 1.2x",468.62
+2026-12-08 16:35,MSFT,VERKAUF,Position vom Vortag übrig – wird geschlossen,468.48

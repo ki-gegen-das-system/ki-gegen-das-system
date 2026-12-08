@@ -1,0 +1,5 @@
+zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
+2026-12-08 16:00,MSFT,Kauf,3,472.94,,
+2026-12-08 16:30,MSFT,Verkauf,3,468.56,-13.14,-0.93
+2026-12-08 16:30,MSFT,Kauf,3,468.71,,
+2026-12-08 16:35,MSFT,Verkauf,3,468.38,-0.99,-0.07
