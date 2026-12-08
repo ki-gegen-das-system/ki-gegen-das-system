@@ -3,3 +3,9 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-08 16:30,MSFT,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 468,62 | Zone 454,92–465,47, Ø 469,85",468.62
 2026-12-08 16:30,MSFT,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 468,62, Grenze 465,47 · 3 Stück · Hebel 1.2x",468.62
 2026-12-08 16:35,MSFT,VERKAUF,Position vom Vortag übrig – wird geschlossen,468.48
+2026-12-08 17:00,MSFT,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 467,90, Grenze 466,02 · 3 Stück · Hebel 1.2x",467.90
+2026-12-08 17:30,MSFT,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 467,89 | Zone 453,52–466,89, Ø 469,36",467.89
+2026-12-08 17:30,MSFT,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 467,89, Grenze 466,89 · 3 Stück · Hebel 1.2x",467.89
+2026-12-08 17:35,MSFT,VERKAUF,Position vom Vortag übrig – wird geschlossen,468.42
+2026-12-08 18:00,MSFT,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 470,00, Grenze 467,53 · 3 Stück · Hebel 1.2x",470.00
+2026-12-08 18:00,AMZN,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 259,43, Grenze 259,32 · 4 Stück · Hebel 0.8x",259.43
