@@ -85,3 +85,6 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-04 19:35,QQQ,SHORT,Checkliste 5/5 · 4 Stück · Ausbruch nach unten,655.98
 2026-12-04 19:35,QQQ,SCHUTZ,"Stop 657,29 · Ziel 653,36 · Risiko 5 $",655.98
 2026-12-04 20:14,QQQ,EINDECKEN,"Stop-Loss bei 657,28 (-5,14 $)",657.28
+2026-12-08 20:35,MSFT,KAUF,Checkliste 5/5 · 6 Stück · Ausbruch nach oben,475.24
+2026-12-08 20:35,MSFT,SCHUTZ,"Stop 474,29 · Ziel 477,14 · Risiko 6 $",475.24
+2026-12-08 20:48,MSFT,VERKAUF,"Gewinnziel bei 477,17 (+10,44 $)",477.17
