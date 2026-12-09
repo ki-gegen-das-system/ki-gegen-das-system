@@ -33,8 +33,7 @@
     {
      "sag": "Erst die Auflösung: Die drei Microsoft-Aktien von gestern verkauft Max zum Börsenstart. Minus drei Dollar dreiunddreißig.",
      "zeig": "Erst die Auflösung: Die 3 Microsoft-Aktien von gestern verkauft Max zum Börsenstart. −3,33 $."
-    },
-    "Die Reparatur wirkt: kein falscher Verkauf mehr, und die Schluss-Order geht pünktlich raus."
+    }
    ]
   },
   {
@@ -84,20 +83,6 @@
     {
      "sag": "Um einundzwanzig Uhr vierzig schickt Max fünf Schluss-Orders. Nur Tesla wird geschlossen.",
      "zeig": "Um 21:40 Uhr schickt Max 5 Schluss-Orders. Nur Tesla wird geschlossen."
-    },
-    {
-     "sag": "Vier Shorts bleiben über Nacht liegen. Warum, ist noch unklar.",
-     "zeig": "4 Shorts bleiben über Nacht liegen. Warum, ist noch unklar."
-    }
-   ]
-  },
-  {
-   "typ": "konto",
-   "bot": "max",
-   "sprecher": [
-    {
-     "sag": "Dazu dreht der Markt in der letzten halben Stunde nach oben. Minus fünfundfünfzig Dollar in dreißig Minuten.",
-     "zeig": "Dazu dreht der Markt in der letzten halben Stunde nach oben. −55 Dollar in 30 Minuten."
     }
    ]
   },

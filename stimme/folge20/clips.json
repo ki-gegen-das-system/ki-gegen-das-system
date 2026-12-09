@@ -192,81 +192,6 @@
    ]
   },
   {
-   "szene": "s2",
-   "datei": "03.wav",
-   "dauer": 6.063,
-   "text": "Die Reparatur wirkt: kein falscher Verkauf mehr, und die Schluss-Order geht pünktlich raus.",
-   "hash": "8f81e9cd76b80b464c43d69cb84297fade9d8874",
-   "pruefung": 0.99,
-   "woerter": [
-    [
-     "Die",
-     0.0,
-     0.12
-    ],
-    [
-     "Reparatur",
-     0.12,
-     0.92
-    ],
-    [
-     "wirkt,",
-     0.92,
-     1.44
-    ],
-    [
-     "kein",
-     1.72,
-     2.0
-    ],
-    [
-     "falscher",
-     2.0,
-     2.54
-    ],
-    [
-     "Verkauf",
-     2.54,
-     3.0
-    ],
-    [
-     "mehr",
-     3.0,
-     3.18
-    ],
-    [
-     "und",
-     3.18,
-     3.78
-    ],
-    [
-     "die",
-     3.78,
-     4.08
-    ],
-    [
-     "Schlussorder",
-     4.08,
-     4.66
-    ],
-    [
-     "geht",
-     4.66,
-     5.06
-    ],
-    [
-     "prünktlich",
-     5.06,
-     5.62
-    ],
-    [
-     "raus.",
-     5.62,
-     5.86
-    ]
-   ]
-  },
-  {
    "szene": "s3",
    "datei": "04.wav",
    "dauer": 6.128,
@@ -557,157 +482,7 @@
    ]
   },
   {
-   "szene": "s5",
-   "datei": "08.wav",
-   "dauer": 4.103,
-   "text": "Vier Shorts bleiben über Nacht liegen. Warum, ist noch unklar.",
-   "hash": "c8abed658156a9dffef8f7ed48848beb214d011e",
-   "pruefung": 1.0,
-   "woerter": [
-    [
-     "Vier",
-     0.0,
-     0.28
-    ],
-    [
-     "Shorts",
-     0.28,
-     0.74
-    ],
-    [
-     "bleiben",
-     0.74,
-     1.1
-    ],
-    [
-     "über",
-     1.1,
-     1.44
-    ],
-    [
-     "Nacht",
-     1.44,
-     1.74
-    ],
-    [
-     "liegen,",
-     1.74,
-     2.12
-    ],
-    [
-     "warum",
-     2.62,
-     2.9
-    ],
-    [
-     "ist",
-     2.9,
-     3.28
-    ],
-    [
-     "noch",
-     3.28,
-     3.48
-    ],
-    [
-     "unklar?",
-     3.48,
-     3.96
-    ]
-   ]
-  },
-  {
    "szene": "s6",
-   "datei": "09.wav",
-   "dauer": 7.38,
-   "text": "Dazu dreht der Markt in der letzten halben Stunde nach oben. Minus fünfundfünfzig Dollar in dreißig Minuten.",
-   "hash": "b8d120bebb554e8f8ae0d7f1e8b5d03a5e441d21",
-   "pruefung": 0.89,
-   "woerter": [
-    [
-     "Dazu",
-     0.0,
-     0.46
-    ],
-    [
-     "dreht",
-     0.46,
-     0.92
-    ],
-    [
-     "der",
-     0.92,
-     1.04
-    ],
-    [
-     "Markt",
-     1.04,
-     1.48
-    ],
-    [
-     "in",
-     1.48,
-     1.7
-    ],
-    [
-     "der",
-     1.7,
-     1.82
-    ],
-    [
-     "letzten",
-     1.82,
-     2.08
-    ],
-    [
-     "halben",
-     2.08,
-     2.66
-    ],
-    [
-     "Stunde",
-     2.66,
-     3.0
-    ],
-    [
-     "nach",
-     3.0,
-     3.34
-    ],
-    [
-     "oben",
-     3.34,
-     3.68
-    ],
-    [
-     "–",
-     3.68,
-     4.14
-    ],
-    [
-     "$55",
-     4.14,
-     5.16
-    ],
-    [
-     "in",
-     5.16,
-     6.32
-    ],
-    [
-     "30",
-     6.32,
-     6.7
-    ],
-    [
-     "Minuten.",
-     6.7,
-     7.16
-    ]
-   ]
-  },
-  {
-   "szene": "s7",
    "datei": "10.wav",
    "dauer": 10.32,
    "text": "Und Bert? Null Trades. Beim Nasdaq um zwanzig Uhr zwanzig passt fast alles für einen Short. Nur der RSI steht bei fünfundzwanzig: schon zu weit gefallen.",
@@ -847,7 +622,7 @@
    ]
   },
   {
-   "szene": "s8",
+   "szene": "s7",
    "datei": "11.wav",
    "dauer": 8.58,
    "text": "Kurt hat heute keinen Tipp. Stand: Kurt plus fünf Prozent, Max minus null Komma sechs, Bert minus null Komma sieben.",
@@ -942,7 +717,7 @@
    ]
   },
   {
-   "szene": "s9",
+   "szene": "s8",
    "datei": "12.wav",
    "dauer": 6.311,
    "text": "Morgen früh muss Max vier Shorts loswerden. Und warum hat die Order zum Börsenschluss nicht geklappt?",

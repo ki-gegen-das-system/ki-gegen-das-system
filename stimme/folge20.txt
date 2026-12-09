@@ -1,13 +1,10 @@
 # folge20 – automatisch aus video/folgen/folge20.json erzeugt
 s1|Zwölf Trades gegen null. Max gibt Vollgas. Und schon wieder bleiben Aktien über Nacht liegen.
 s2|Erst die Auflösung: Die drei Microsoft-Aktien von gestern verkauft Max zum Börsenstart. Minus drei Dollar dreiunddreißig.
-s2|Die Reparatur wirkt: kein falscher Verkauf mehr, und die Schluss-Order geht pünktlich raus.
 s3|Dann Nvidia: Dreimal bricht der Kurs über die Rauschzone aus, dreimal kauft Max.
 s3|Und dreimal fällt er zurück in die Zone. Drei kleine Verluste. Das nennt man Fehlausbruch.
 s4|Neun Trades sind abgeschlossen, nur einer davon im Plus.
 s5|Um einundzwanzig Uhr vierzig schickt Max fünf Schluss-Orders. Nur Tesla wird geschlossen.
-s5|Vier Shorts bleiben über Nacht liegen. Warum, ist noch unklar.
-s6|Dazu dreht der Markt in der letzten halben Stunde nach oben. Minus fünfundfünfzig Dollar in dreißig Minuten.
-s7|Und Bert? Null Trades. Beim Nasdaq um zwanzig Uhr zwanzig passt fast alles für einen Short. Nur der RSI steht bei fünfundzwanzig: schon zu weit gefallen.
-s8|Kurt hat heute keinen Tipp. Stand: Kurt plus fünf Prozent, Max minus null Komma sechs, Bert minus null Komma sieben.
-s9|Morgen früh muss Max vier Shorts loswerden. Und warum hat die Order zum Börsenschluss nicht geklappt?
+s6|Und Bert? Null Trades. Beim Nasdaq um zwanzig Uhr zwanzig passt fast alles für einen Short. Nur der RSI steht bei fünfundzwanzig: schon zu weit gefallen.
+s7|Kurt hat heute keinen Tipp. Stand: Kurt plus fünf Prozent, Max minus null Komma sechs, Bert minus null Komma sieben.
+s8|Morgen früh muss Max vier Shorts loswerden. Und warum hat die Order zum Börsenschluss nicht geklappt?
