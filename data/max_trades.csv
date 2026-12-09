@@ -28,3 +28,9 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-09 18:00,NVDA,Verkauf,2,131.87,-2.71,-1.02
 2026-12-09 18:30,NVDA,Kauf,2,132.60,,
 2026-12-09 19:00,NVDA,Verkauf,2,131.91,-1.39,-0.52
+2026-12-09 20:30,AAPL,Short,5,348.41,,
+2026-12-09 20:30,TSLA,Short,1,352.11,,
+2026-12-09 20:30,AMZN,Short,4,254.91,,
+2026-12-09 20:30,AAPL,Short,1,348.44,,
+2026-12-09 21:00,AMZN,Eindecken,4,256.31,-5.62,-0.55
+2026-12-09 21:00,TSLA,Eindecken,1,353.20,-1.09,-0.31
