@@ -193,7 +193,7 @@
   },
   {
    "szene": "s3",
-   "datei": "04.wav",
+   "datei": "03.wav",
    "dauer": 6.128,
    "text": "Dann Nvidia: Dreimal bricht der Kurs über die Rauschzone aus, dreimal kauft Max.",
    "hash": "ab0a9295b05bfd97288720946befa6cce2c31977",
@@ -273,7 +273,7 @@
   },
   {
    "szene": "s3",
-   "datei": "05.wav",
+   "datei": "04.wav",
    "dauer": 6.11,
    "text": "Und dreimal fällt er zurück in die Zone. Drei kleine Verluste. Das nennt man Fehlausbruch.",
    "hash": "5e3d6730e824c18c07da2783455cbc8d9c1699fe",
@@ -358,7 +358,7 @@
   },
   {
    "szene": "s4",
-   "datei": "06.wav",
+   "datei": "05.wav",
    "dauer": 4.15,
    "text": "Neun Trades sind abgeschlossen, nur einer davon im Plus.",
    "hash": "6c4e56e440def0b60be2b9fb063c8c6c947bf7be",
@@ -413,7 +413,7 @@
   },
   {
    "szene": "s5",
-   "datei": "07.wav",
+   "datei": "06.wav",
    "dauer": 5.68,
    "text": "Um einundzwanzig Uhr vierzig schickt Max fünf Schluss-Orders. Nur Tesla wird geschlossen.",
    "hash": "86b5350b5af9475948742af4ddc24f19099453f2",
@@ -483,7 +483,7 @@
   },
   {
    "szene": "s6",
-   "datei": "10.wav",
+   "datei": "07.wav",
    "dauer": 10.32,
    "text": "Und Bert? Null Trades. Beim Nasdaq um zwanzig Uhr zwanzig passt fast alles für einen Short. Nur der RSI steht bei fünfundzwanzig: schon zu weit gefallen.",
    "hash": "329504c8e6d400942137d1fcf88849d136955527",
@@ -623,7 +623,7 @@
   },
   {
    "szene": "s7",
-   "datei": "11.wav",
+   "datei": "08.wav",
    "dauer": 8.58,
    "text": "Kurt hat heute keinen Tipp. Stand: Kurt plus fünf Prozent, Max minus null Komma sechs, Bert minus null Komma sieben.",
    "hash": "39737b973dffe3eab56bfd4d31e1cd6e805ae737",
@@ -718,7 +718,7 @@
   },
   {
    "szene": "s8",
-   "datei": "12.wav",
+   "datei": "09.wav",
    "dauer": 6.311,
    "text": "Morgen früh muss Max vier Shorts loswerden. Und warum hat die Order zum Börsenschluss nicht geklappt?",
    "hash": "d4cd1ba3aeac5a1fd6562b5947508e1668e690c2",
