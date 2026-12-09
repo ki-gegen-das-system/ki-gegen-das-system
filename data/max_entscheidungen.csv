@@ -21,3 +21,6 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-09 16:30,QQQ,VERKAUF,"zurück in der Rauschzone: Kurs 652,21 | Zone 643,32–653,10, Ø 652,18",652.21
 2026-12-09 16:30,MSFT,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 460,59, Grenze 461,77 · 3 Stück · Hebel 1.0x",460.59
 2026-12-09 16:30,NVDA,VERKAUF,"zurück in der Rauschzone: Kurs 131,91 | Zone 127,62–132,20, Ø 132,13",131.91
+2026-12-09 17:00,NVDA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 132,91, Grenze 132,66 · 2 Stück · Hebel 0.2x",132.91
+2026-12-09 17:00,META,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 653,00, Grenze 654,62 · 1 Stück · Hebel 0.6x",653.00
+2026-12-09 18:00,NVDA,VERKAUF,"zurück in der Rauschzone: Kurs 131,81 | Zone 127,15–132,67, Ø 132,42",131.81

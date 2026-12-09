@@ -22,3 +22,7 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-09 16:30,QQQ,Verkauf,1,651.48,-2.35,-0.36
 2026-12-09 16:30,MSFT,Short,3,460.29,,
 2026-12-09 16:30,NVDA,Verkauf,2,131.48,-1.62,-0.61
+2026-12-09 17:00,NVDA,Kauf,1,133.21,,
+2026-12-09 17:00,META,Short,1,653.17,,
+2026-12-09 17:00,NVDA,Kauf,1,133.24,,
+2026-12-09 18:00,NVDA,Verkauf,2,131.87,-2.71,-1.02
