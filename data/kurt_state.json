@@ -253,42 +253,19 @@
     "e0d66b08ece6e41c8f1ee2690db3947f",
     "01a9f8664d7b121d0754ff42b160d224",
     "c636bad74fdae8e9249d04dff17986f7",
-    "487f146cdc481d4c4c0c0673d4d419a1"
+    "487f146cdc481d4c4c0c0673d4d419a1",
+    "dd58d91fd38ea068041fc37be366c5eb|tore",
+    "dd58d91fd38ea068041fc37be366c5eb",
+    "47bfe91f9fbf172b58a05ba2416f2f32|tore",
+    "47bfe91f9fbf172b58a05ba2416f2f32",
+    "1b63a3566be0565c98f62582f98a34e3",
+    "04006bf5491b1c28063fcc8f2dfeda90|tore",
+    "04006bf5491b1c28063fcc8f2dfeda90",
+    "f003ec30f66312a2d01991135ed335a5",
+    "7bccd770369d349afca99a59c8d480fe",
+    "e9f3105b7b980e7b800be78818cfd37b"
   ],
   "kandidaten": {
-    "dce7c3c907eb304c1884dc9f87ecda2f": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Sevilla",
-      "gast": "Málaga",
-      "anstoss": "2026-12-07T20:00:00Z",
-      "tipp": "Sevilla",
-      "quote": 1.47,
-      "fair": 0.6843059727981046,
-      "value": 1.0059297800132136
-    },
-    "b179b898dfd55412a2e75dfe42752adc": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Venezia",
-      "gast": "Sassuolo",
-      "anstoss": "2026-12-07T17:30:00Z",
-      "tipp": "Venezia",
-      "quote": 2.28,
-      "fair": 0.4366970716961254,
-      "value": 0.9956693234671659
-    },
-    "e14f8c52d44db0f33abb0c108145fb09": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Fiorentina",
-      "gast": "Cagliari",
-      "anstoss": "2026-12-07T19:45:00Z",
-      "tipp": "Fiorentina",
-      "quote": 1.68,
-      "fair": 0.5923756364485624,
-      "value": 0.9951910692335848
-    },
     "85c1782488b30523109ebc391efbd6b0": {
       "liga": "Champions League",
       "liga_key": "soccer_uefa_champs_league",
@@ -882,6 +859,83 @@
       "quote": 2.75,
       "fair": 0.3528561893750436,
       "value": 0.9703545207813699
+    },
+    "dd58d91fd38ea068041fc37be366c5eb": {
+      "liga": "Bundesliga",
+      "liga_key": "soccer_germany_bundesliga",
+      "heim": "Hamburger SV",
+      "gast": "FC Schalke 04",
+      "anstoss": "2026-12-11T19:30:00Z",
+      "tipp": "FC Schalke 04",
+      "quote": 3.15,
+      "fair": 0.31523748244339483,
+      "value": 0.9929980696966937
+    },
+    "47bfe91f9fbf172b58a05ba2416f2f32": {
+      "liga": "La Liga",
+      "liga_key": "soccer_spain_la_liga",
+      "heim": "Elche CF",
+      "gast": "Sevilla",
+      "anstoss": "2026-12-11T20:00:00Z",
+      "tipp": "Sevilla",
+      "quote": 2.1,
+      "fair": 0.47791326067735806,
+      "value": 1.003617847422452
+    },
+    "1b63a3566be0565c98f62582f98a34e3": {
+      "liga": "Serie A",
+      "liga_key": "soccer_italy_serie_a",
+      "heim": "Udinese",
+      "gast": "Frosinone",
+      "anstoss": "2026-12-11T19:45:00Z",
+      "tipp": "Frosinone",
+      "quote": 2.18,
+      "fair": 0.45216275536605627,
+      "value": 0.9857148066980027
+    },
+    "04006bf5491b1c28063fcc8f2dfeda90": {
+      "liga": "Ligue 1",
+      "liga_key": "soccer_france_ligue_one",
+      "heim": "Auxerre",
+      "gast": "Toulouse",
+      "anstoss": "2026-12-11T19:45:00Z",
+      "tipp": "Toulouse",
+      "quote": 1.93,
+      "fair": 0.5221630874753119,
+      "value": 1.007774758827352
+    },
+    "f003ec30f66312a2d01991135ed335a5": {
+      "liga": "2. Bundesliga",
+      "liga_key": "soccer_germany_bundesliga2",
+      "heim": "Arminia Bielefeld",
+      "gast": "1. FC Kaiserslautern",
+      "anstoss": "2026-12-11T17:30:00Z",
+      "tipp": "Arminia Bielefeld",
+      "quote": 2.05,
+      "fair": 0.4844870491478499,
+      "value": 0.9931984507530922
+    },
+    "7bccd770369d349afca99a59c8d480fe": {
+      "liga": "2. Bundesliga",
+      "liga_key": "soccer_germany_bundesliga2",
+      "heim": "1. FC Magdeburg",
+      "gast": "1. FC Nürnberg",
+      "anstoss": "2026-12-11T17:30:00Z",
+      "tipp": "1. FC Magdeburg",
+      "quote": 2.0,
+      "fair": 0.49047160262343115,
+      "value": 0.9809432052468623
+    },
+    "e9f3105b7b980e7b800be78818cfd37b": {
+      "liga": "Primeira Liga",
+      "liga_key": "soccer_portugal_primeira_liga",
+      "heim": "Académico de Viseu",
+      "gast": "Arouca",
+      "anstoss": "2026-12-11T20:15:00Z",
+      "tipp": "Arouca",
+      "quote": 2.65,
+      "fair": 0.36563184978925456,
+      "value": 0.9689244019415245
     }
   },
   "notfall_wochenenden": [
