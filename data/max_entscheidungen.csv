@@ -24,3 +24,5 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-09 17:00,NVDA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 132,91, Grenze 132,66 · 2 Stück · Hebel 0.2x",132.91
 2026-12-09 17:00,META,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 653,00, Grenze 654,62 · 1 Stück · Hebel 0.6x",653.00
 2026-12-09 18:00,NVDA,VERKAUF,"zurück in der Rauschzone: Kurs 131,81 | Zone 127,15–132,67, Ø 132,42",131.81
+2026-12-09 18:30,NVDA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 132,66, Grenze 132,40 · 2 Stück · Hebel 0.2x",132.66
+2026-12-09 19:00,NVDA,VERKAUF,"zurück in der Rauschzone: Kurs 131,77 | Zone 127,21–132,62, Ø 132,43",131.77

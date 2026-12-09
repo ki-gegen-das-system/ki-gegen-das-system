@@ -26,3 +26,5 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-09 17:00,META,Short,1,653.17,,
 2026-12-09 17:00,NVDA,Kauf,1,133.24,,
 2026-12-09 18:00,NVDA,Verkauf,2,131.87,-2.71,-1.02
+2026-12-09 18:30,NVDA,Kauf,2,132.60,,
+2026-12-09 19:00,NVDA,Verkauf,2,131.91,-1.39,-0.52
