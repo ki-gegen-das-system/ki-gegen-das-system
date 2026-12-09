@@ -1,0 +1,138 @@
+{
+ "folge": 20,
+ "titel": "TAG 15 · 09.12.",
+ "datum": "2026-12-09",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "12 : 0",
+   "farbe": "gelb",
+   "symbol": null,
+   "zeilen": [
+    "Max: 12 Trades.",
+    "Und wieder Aktien über Nacht.",
+    "Bert: 0 Trades."
+   ],
+   "sprecher": [
+    {
+     "sag": "Zwölf Trades gegen null. Max gibt Vollgas. Und schon wieder bleiben Aktien über Nacht liegen.",
+     "zeig": "12 Trades gegen 0. Max gibt Vollgas. Und schon wieder bleiben Aktien über Nacht liegen."
+    }
+   ]
+  },
+  {
+   "typ": "update",
+   "nummer": 13,
+   "titel": "Max repariert",
+   "punkte": [
+    "15:32 Microsoft vom Vortag raus: −3,33 $",
+    "Kein Kauf mehr als „Vortag“ verkauft ✓",
+    "Order zum Börsenschluss um 21:40 ✓"
+   ],
+   "sprecher": [
+    {
+     "sag": "Erst die Auflösung: Die drei Microsoft-Aktien von gestern verkauft Max zum Börsenstart. Minus drei Dollar dreiunddreißig.",
+     "zeig": "Erst die Auflösung: Die 3 Microsoft-Aktien von gestern verkauft Max zum Börsenstart. −3,33 $."
+    },
+    "Die Reparatur wirkt: kein falscher Verkauf mehr, und die Schluss-Order geht pünktlich raus."
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "NVDA",
+   "bot": "max",
+   "sprecher": [
+    "Dann Nvidia: Dreimal bricht der Kurs über die Rauschzone aus, dreimal kauft Max.",
+    "Und dreimal fällt er zurück in die Zone. Drei kleine Verluste. Das nennt man Fehlausbruch."
+   ]
+  },
+  {
+   "typ": "bilanz",
+   "bot": "max",
+   "titel": "Max: 9 Trades abgeschlossen",
+   "sprecher": [
+    {
+     "sag": "Neun Trades sind abgeschlossen, nur einer davon im Plus.",
+     "zeig": "9 Trades sind abgeschlossen, nur einer davon im Plus."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "Schon wieder über Nacht",
+   "titel_farbe": "rot",
+   "zeilen": [
+    "21:40 Uhr: 5 Orders zum Börsenschluss",
+    {
+     "text": "Tesla: geschlossen ✓",
+     "farbe": "gruen"
+    },
+    {
+     "text": "Apple, Amazon, Meta, Microsoft: nicht",
+     "farbe": "rot"
+    },
+    {
+     "text": "4 Shorts liegen über Nacht",
+     "farbe": "rot"
+    },
+    {
+     "text": "Grund noch unklar",
+     "farbe": "grau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Um einundzwanzig Uhr vierzig schickt Max fünf Schluss-Orders. Nur Tesla wird geschlossen.",
+     "zeig": "Um 21:40 Uhr schickt Max 5 Schluss-Orders. Nur Tesla wird geschlossen."
+    },
+    {
+     "sag": "Vier Shorts bleiben über Nacht liegen. Warum, ist noch unklar.",
+     "zeig": "4 Shorts bleiben über Nacht liegen. Warum, ist noch unklar."
+    }
+   ]
+  },
+  {
+   "typ": "konto",
+   "bot": "max",
+   "sprecher": [
+    {
+     "sag": "Dazu dreht der Markt in der letzten halben Stunde nach oben. Minus fünfundfünfzig Dollar in dreißig Minuten.",
+     "zeig": "Dazu dreht der Markt in der letzten halben Stunde nach oben. −55 Dollar in 30 Minuten."
+    }
+   ]
+  },
+  {
+   "typ": "checkliste",
+   "symbol": "QQQ",
+   "zeit": "20:20",
+   "welche": "knapp",
+   "titel": "Bert: Nasdaq 100 um 20:20",
+   "sprecher": [
+    {
+     "sag": "Und Bert? Null Trades. Beim Nasdaq um zwanzig Uhr zwanzig passt fast alles für einen Short. Nur der RSI steht bei fünfundzwanzig: schon zu weit gefallen.",
+     "zeig": "Und Bert? 0 Trades. Beim Nasdaq um 20:20 Uhr passt fast alles für einen Short. Nur der RSI steht bei 25: schon zu weit gefallen."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Kurt hat heute keinen Tipp. Stand: Kurt plus fünf Prozent, Max minus null Komma sechs, Bert minus null Komma sieben.",
+     "zeig": "Kurt hat heute keinen Tipp. Stand: Kurt +5 %, Max −0,6 %, Bert −0,7 %."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Morgen früh muss Max",
+    "4 Shorts loswerden.",
+    "Warum klappte die Schluss-Order nicht?"
+   ],
+   "sprecher": [
+    "Morgen früh muss Max vier Shorts loswerden. Und warum hat die Order zum Börsenschluss nicht geklappt?"
+   ]
+  }
+ ]
+}
