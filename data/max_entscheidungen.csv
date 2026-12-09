@@ -13,3 +13,11 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-08 19:30,AMZN,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 260,33, Grenze 260,26 · 4 Stück · Hebel 0.8x",260.33
 2026-12-08 20:00,AMZN,VERKAUF,"zurück in der Rauschzone: Kurs 259,76 | Zone 251,83–260,59, Ø 258,82",259.76
 2026-12-08 21:50,MSFT,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,476.87
+2026-12-09 15:31,MSFT,VERKAUF,Position vom Vortag übrig – wird geschlossen,469.76
+2026-12-09 16:00,SPY,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 727,14, Grenze 726,54 · 2 Stück · Hebel 1.1x",727.14
+2026-12-09 16:00,QQQ,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 653,43, Grenze 652,41 · 1 Stück · Hebel 0.7x",653.43
+2026-12-09 16:00,NVDA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 132,01, Grenze 131,81 · 2 Stück · Hebel 0.2x",132.01
+2026-12-09 16:30,SPY,VERKAUF,"zurück in der Rauschzone: Kurs 724,70 | Zone 719,97–726,62, Ø 725,70",724.70
+2026-12-09 16:30,QQQ,VERKAUF,"zurück in der Rauschzone: Kurs 652,21 | Zone 643,32–653,10, Ø 652,18",652.21
+2026-12-09 16:30,MSFT,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 460,59, Grenze 461,77 · 3 Stück · Hebel 1.0x",460.59
+2026-12-09 16:30,NVDA,VERKAUF,"zurück in der Rauschzone: Kurs 131,91 | Zone 127,62–132,20, Ø 132,13",131.91
