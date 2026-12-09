@@ -31,3 +31,10 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-09 20:30,TSLA,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 351,73, Grenze 352,38 · 1 Stück · Hebel 0.4x",351.73
 2026-12-09 21:00,AMZN,EINDECKEN,"zurück in der Rauschzone: Kurs 256,82 | Zone 255,46–263,65, Ø 258,14",256.82
 2026-12-09 21:00,TSLA,EINDECKEN,"zurück in der Rauschzone: Kurs 353,40 | Zone 352,33–371,67, Ø 356,39",353.40
+2026-12-09 21:30,AMZN,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 254,61, Grenze 255,42 · 4 Stück · Hebel 0.8x",254.61
+2026-12-09 21:30,TSLA,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 348,95, Grenze 351,92 · 1 Stück · Hebel 0.4x",348.95
+2026-12-09 21:40,AAPL,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,349.66
+2026-12-09 21:40,AMZN,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,255.59
+2026-12-09 21:40,META,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,645.80
+2026-12-09 21:40,MSFT,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,455.39
+2026-12-09 21:40,TSLA,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,348.94
