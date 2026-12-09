@@ -72,7 +72,7 @@ Mai 2024 veröffentlicht – typisch: Bekannte Effekte werden danach schwächer 
 Insgesamt geprüfte Varianten: ca. 150 (+ 2 Endtests).
 
 ## Tägliche Suche (ab 08.12.2026, Regeln in forschung/SUCHE.md)
-Versuchs-Zähler: 167 (Stand 08.12.)
+Versuchs-Zähler: 176 (Stand 09.12.)
 STATUS 2026-12-07: Suche eingerichtet – noch nichts Gutes gefunden.
 
 ### 08.12. – Idee 1: Pairs Trading auf Tagesbasis (Regel VOR dem Rechnen festgelegt)
@@ -108,3 +108,25 @@ STATUS 2026-12-07: Suche eingerichtet – noch nichts Gutes gefunden.
   2016–22 – aber genau das darf man nicht nachträglich „einstellen“. Ohne 200-Tage-Filter: 2018 und 2020 je −8 %.
   Code: forschung/umkehr.py. Versuche: Hauptregel + Kosten x2 + 6 Nachbarn = 8 → Zähler 167.
 STATUS 2026-12-08: nichts Gutes gefunden (heute: Pairs Trading Tagesbasis + kurzfristige Umkehr RSI 2 auf ETFs)
+
+### 09.12. – Idee 3: Monatswechsel- und Feiertags-Effekt (Regel VOR dem Rechnen festgelegt)
+- Werte (fest): SPY, QQQ, IWM, DIA, je 1/4 des Kapitals. Nur lang, freies Geld ohne Zins.
+- Hauptregel Monatswechsel (Lakonishok/Smidt 1988, McConnell/Xu 2008: Tag −1 bis +3): Kauf zum Eröffnungskurs des
+  letzten Handelstags im Monat, Verkauf zum Eröffnungskurs des 4. Handelstags im neuen Monat (4 Nächte im Markt).
+  Der Börsenkalender ist vorher bekannt → keine Zukunftsinfo.
+- Variante Feiertag: zusätzlich Kauf zum Eröffnungskurs des Tags vor einem Börsenfeiertag (Werktag ohne Handel),
+  Verkauf zum Eröffnungskurs des nächsten Handelstags.
+- Kosten 1 bp je Seite (ETFs), Test mit 2 bp. Kurse unbereinigt (Dividenden fehlen auch beim SPY-Vergleich).
+- Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Nachbarn: Fenster −2…+3, −1…+2, −3…+5;
+  nur SPY. Vergleich: SPY kaufen und halten (Sharpe). Wochentag-Effekte kommen zu Idee 5 (Montag/Freitag).
+- **Ergebnis Idee 3:** ✗ kein Kandidat. Hauptregel: Entwicklung Sharpe +0,45 (+25,8 % in 7 Jahren, 5 von 7 Jahren im
+  Plus, 340 Trades) – aber fast alles aus 2020 (+22,7 %, Corona-Erholung); ohne 2020 bleiben ~+3 %. Prüfung 2023–24
+  Sharpe +0,06 (+1,0 %, 2024 Minus), Rest 2025–26 +0,75. Kosten x2 kaum anders (0,42 / 0,03 / 0,72).
+  + Feiertag: 0,52 / 0,05 / 0,97 – Feiertag allein: 0,03 / −0,43 / 0,57 (kein eigener Effekt).
+  Nachbarn: −2…+3: 0,47 / 0,30 / 0,30; −1…+2: 0,41 / −0,64 / 0,87; −3…+5: 0,77 / 0,96 / 0,22 (38 % der Tage im Markt –
+  das ist schon fast „Markt halten“ und wird NICHT nachträglich zur Hauptregel gemacht); nur SPY: 0,52 / 0,33 / 0,67.
+  SPY halten ist in allen Zeiträumen gleich gut oder besser (0,61 / 1,71 / 0,70). SPY je Tag im Fenster vs. sonst:
+  +8,9 / +3,2 bp (2016–22), +5,3 / +9,7 bp (2023–24), +10,0 / +3,6 bp (2025–26) → Effekt wackelig, nicht verlässlich.
+  Code: forschung/kalender.py. Versuche: Hauptregel + Kosten x2 + Feiertag (+x2) + nur Feiertag + 3 Nachbarn
+  + nur SPY = 9 → Zähler 176.
+STATUS 2026-12-09: nichts Gutes gefunden (heute: Monatswechsel- und Feiertags-Effekt auf SPY/QQQ/IWM/DIA)
