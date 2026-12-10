@@ -38,3 +38,13 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-09 21:40,META,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,645.80
 2026-12-09 21:40,MSFT,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,455.39
 2026-12-09 21:40,TSLA,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,348.94
+2026-12-10 15:31,AAPL,EINDECKEN,Position vom Vortag übrig – wird geschlossen,349.01
+2026-12-10 15:31,AMZN,EINDECKEN,Position vom Vortag übrig – wird geschlossen,255.08
+2026-12-10 15:31,META,EINDECKEN,Position vom Vortag übrig – wird geschlossen,659.78
+2026-12-10 15:31,MSFT,EINDECKEN,Position vom Vortag übrig – wird geschlossen,456.54
+2026-12-10 16:00,META,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 668,23, Grenze 662,82 · 1 Stück · Hebel 0.6x",668.23
+2026-12-10 16:00,TSLA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 359,90, Grenze 353,86 · 1 Stück · Hebel 0.4x",359.90
+2026-12-10 16:30,SPY,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 714,58, Grenze 715,64 · 2 Stück · Hebel 1.1x",714.58
+2026-12-10 16:30,NVDA,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 128,39, Grenze 128,66 · 2 Stück · Hebel 0.2x",128.39
+2026-12-10 16:30,META,VERKAUF,"zurück in der Rauschzone: Kurs 659,04 | Zone 645,57–662,26, Ø 665,28",659.04
+2026-12-10 16:30,TSLA,VERKAUF,"zurück in der Rauschzone: Kurs 354,69 | Zone 343,38–355,00, Ø 356,44",354.69
