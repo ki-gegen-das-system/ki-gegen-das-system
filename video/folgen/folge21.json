@@ -1,0 +1,116 @@
+{
+ "folge": 21,
+ "titel": "TAG 16 · 10.12.",
+ "datum": "2026-12-10",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+23,33 $",
+   "farbe": "gruen",
+   "symbol": null,
+   "zeilen": [
+    "Bert: 1 Short, 17 Minuten.",
+    "S&P 500: −2,9 % zum Vortag.",
+    "Max: wieder 6 Shorts über Nacht."
+   ],
+   "sprecher": [
+    {
+     "sag": "Der Markt fällt fast drei Prozent. Bert verdient in siebzehn Minuten dreiundzwanzig Dollar. Und Max? Hat schon wieder Aktien über Nacht.",
+     "zeig": "Der Markt fällt fast 3 %. Bert verdient in 17 Minuten 23 $. Und Max? Hat schon wieder Aktien über Nacht."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "QQQ",
+   "linien": [
+    {
+     "preis": 648.81,
+     "text": "Stop 648,81"
+    },
+    {
+     "preis": 640.57,
+     "text": "Ziel 640,57",
+     "links": true
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Der Nasdaq bricht um sechzehn Uhr fünfundvierzig unter das Tief der ersten halben Stunde. Bert setzt auf fallende Kurse: Short, vier Stück.",
+     "zeig": "Der Nasdaq bricht um 16:45 Uhr unter das Tief der ersten halben Stunde. Bert setzt auf fallende Kurse: Short, 4 Stück."
+    },
+    {
+     "sag": "Siebzehn Minuten später ist das Gewinnziel erreicht. Plus dreiundzwanzig Dollar dreiunddreißig.",
+     "zeig": "17 Minuten später ist das Gewinnziel erreicht. +23,33 $."
+    }
+   ]
+  },
+  {
+   "typ": "checkliste",
+   "symbol": "QQQ",
+   "zeit": "16:45",
+   "titel": "Bert: Nasdaq 100 um 16:45",
+   "sprecher": [
+    {
+     "sag": "Die Checkliste: fünf von fünf. Bei den anderen Aktien war der Kurs meist schon zu weit gefallen. Bert rennt nicht hinterher.",
+     "zeig": "Die Checkliste: 5 von 5. Bei den anderen Aktien war der Kurs meist schon zu weit gefallen. Bert rennt nicht hinterher."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "SPY",
+   "bot": "max",
+   "sprecher": [
+    {
+     "sag": "Max ist schneller: Um sechzehn Uhr dreißig fällt der S&P 500 unten aus der Rauschzone. Max shortet. Am Abend hat er sechs Shorts offen.",
+     "zeig": "Max ist schneller: Um 16:30 Uhr fällt der S&P 500 unten aus der Rauschzone. Max shortet. Am Abend hat er 6 Shorts offen."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "Schon wieder über Nacht",
+   "titel_farbe": "rot",
+   "zeilen": [
+    "Morgens Meta + Tesla gekauft, raus: −18,27 $",
+    "15:31: 4 Shorts von gestern raus: −12,61 $",
+    "21:40 Uhr: 6 Orders zum Börsenschluss",
+    {
+     "text": "ausgeführt: keine",
+     "farbe": "rot"
+    },
+    {
+     "text": "6 Shorts liegen über Nacht",
+     "farbe": "rot"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Die Shorts von gestern kosten heute früh zwölf Dollar. Und heute Abend? Keine einzige Schluss-Order wird ausgeführt.",
+     "zeig": "Die Shorts von gestern kosten heute früh 12 $. Und heute Abend? Keine einzige Schluss-Order wird ausgeführt."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Kurt prüft einunddreißig Samstagsspiele, kein Tipp. Er führt mit plus fünf Prozent. Max und Bert liegen knapp im Minus.",
+     "zeig": "Kurt prüft 31 Samstagsspiele, kein Tipp. Er führt mit +5 %. Max und Bert liegen knapp im Minus."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Max' 6 Shorts liegen im Plus –",
+    "auf dem Papier.",
+    "Hält das bis morgen früh?"
+   ],
+   "sprecher": [
+    "Max' sechs Shorts liegen im Plus, aber nur auf dem Papier. Hält das bis morgen früh?"
+   ]
+  }
+ ]
+}

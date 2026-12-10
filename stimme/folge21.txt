@@ -1,0 +1,9 @@
+# folge21 – automatisch aus video/folgen/folge21.json erzeugt
+s1|Der Markt fällt fast drei Prozent. Bert verdient in siebzehn Minuten dreiundzwanzig Dollar. Und Max? Hat schon wieder Aktien über Nacht.
+s2|Der Nasdaq bricht um sechzehn Uhr fünfundvierzig unter das Tief der ersten halben Stunde. Bert setzt auf fallende Kurse: Short, vier Stück.
+s2|Siebzehn Minuten später ist das Gewinnziel erreicht. Plus dreiundzwanzig Dollar dreiunddreißig.
+s3|Die Checkliste: fünf von fünf. Bei den anderen Aktien war der Kurs meist schon zu weit gefallen. Bert rennt nicht hinterher.
+s4|Max ist schneller: Um sechzehn Uhr dreißig fällt der S&P 500 unten aus der Rauschzone. Max shortet. Am Abend hat er sechs Shorts offen.
+s5|Die Shorts von gestern kosten heute früh zwölf Dollar. Und heute Abend? Keine einzige Schluss-Order wird ausgeführt.
+s6|Kurt prüft einunddreißig Samstagsspiele, kein Tipp. Er führt mit plus fünf Prozent. Max und Bert liegen knapp im Minus.
+s7|Max' sechs Shorts liegen im Plus, aber nur auf dem Papier. Hält das bis morgen früh?
