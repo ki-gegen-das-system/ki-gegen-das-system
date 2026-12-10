@@ -45,3 +45,4 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-08 20:35,MSFT,Kauf,6,475.43,,
 2026-12-08 20:48,MSFT,Verkauf,6,477.17,10.44,0.37
 2026-12-10 16:45,QQQ,Short,4,646.39,,
+2026-12-10 17:02,QQQ,Eindecken,4,640.55,23.33,0.90
