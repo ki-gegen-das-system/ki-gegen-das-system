@@ -53,3 +53,8 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-10 16:30,SPY,Short,1,713.59,,
 2026-12-10 16:30,TSLA,Verkauf,1,353.47,-5.64,-1.57
 2026-12-10 16:30,NVDA,Short,1,128.03,,
+2026-12-10 17:00,QQQ,Short,1,641.26,,
+2026-12-10 17:30,QQQ,Eindecken,1,642.03,-0.77,-0.12
+2026-12-10 17:30,AMZN,Short,4,252.41,,
+2026-12-10 18:00,QQQ,Short,1,640.88,,
+2026-12-10 18:00,AAPL,Short,6,344.43,,
