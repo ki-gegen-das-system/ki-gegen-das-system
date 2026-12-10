@@ -54,3 +54,9 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-10 18:00,QQQ,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 640,11, Grenze 641,72 · 1 Stück · Hebel 0.7x",640.11
 2026-12-10 18:00,AAPL,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 344,29, Grenze 345,62 · 6 Stück · Hebel 1.8x",344.29
 2026-12-10 19:00,MSFT,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 444,21, Grenze 446,72 · 3 Stück · Hebel 0.9x",444.21
+2026-12-10 21:40,AAPL,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,342.35
+2026-12-10 21:40,AMZN,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,250.16
+2026-12-10 21:40,MSFT,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,442.26
+2026-12-10 21:40,NVDA,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,126.69
+2026-12-10 21:40,QQQ,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,635.82
+2026-12-10 21:40,SPY,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,706.03
