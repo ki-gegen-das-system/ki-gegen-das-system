@@ -130,3 +130,35 @@ STATUS 2026-12-08: nichts Gutes gefunden (heute: Pairs Trading Tagesbasis + kurz
   Code: forschung/kalender.py. Versuche: Hauptregel + Kosten x2 + Feiertag (+x2) + nur Feiertag + 3 Nachbarn
   + nur SPY = 9 → Zähler 176.
 STATUS 2026-12-09: nichts Gutes gefunden (heute: Monatswechsel- und Feiertags-Effekt auf SPY/QQQ/IWM/DIA)
+
+### 10.12. – Idee 4: Trendfolge auf Tagesbasis (Zeitreihen-Momentum) + Rotation (Regel VOR dem Rechnen festgelegt)
+- Teil A, Hauptregel (Moskowitz/Ooi/Pedersen 2012, Faber 2007): 21 breite ETFs über alle Anlageklassen, fest:
+  SPY, QQQ, IWM, EFA, EEM, EWJ, EWG, EWU, EWZ, FXI, INDA, TLT, IEF, LQD, HYG, TIP, GLD, SLV, DBC, USO, VNQ.
+  Am Schlusskurs des letzten Handelstags im Monat: 12-Monats-Rendite (252 Tage) > 0 → halten, sonst Bargeld (ohne Zins).
+  Ausführung am nächsten Eröffnungskurs. Jeder ETF hat ein festes Fach von 1/21 des Kapitals. Nur lang.
+- Teil B, Rotation Sektoren: 10 Sektor-ETFs (XLK, XLF, XLE, XLV, XLY, XLI, XLP, XLU, XLB, XLRE; XLC fehlt bis 2018 →
+  nicht dabei). Monatlich die 3 mit der besten 12-Monats-Rendite ohne den letzten Monat (12-1), je 1/3 – aber nur,
+  wenn deren 12-Monats-Rendite > 0, sonst dieses Drittel Bargeld.
+- Teil C, Rotation Länder: SPY, EFA, EEM, EWJ, EWG, EWU, EWZ, FXI, INDA – gleiche Regel, die besten 2 (je 1/2).
+- Kosten 1 bp je Seite (ETFs) auf den Umschlag, Test mit 2 bp. Kurse unbereinigt: Dividenden fehlen (bei Anleihen-
+  ETFs 3–5 %/Jahr – benachteiligt Teil A etwas, der SPY-Vergleich hat auch keine Dividende); Splits werden
+  herausgerechnet (inkl. USO 1:8 im Jahr 2020). Wegen 12 Monaten Anlauf beginnt die Entwicklung erst 2017.
+- Zeiträume: Entwicklung bis 2022, Prüfung 2023–2024, Rest 2025–2026. Nachbarn Teil A: Rückblick 3, 6, 9 Monate,
+  10-Monats-Linie statt Rendite (Faber), lang/leer statt lang/Bargeld (Leihe 0,5 %/Jahr), Fächer nach Schwankung
+  gewichtet (Ziel gleich viel Risiko je ETF). Nachbarn B/C: Top 2 bzw. Top 4 / Top 1 bzw. Top 3, Rückblick 6-1.
+  Vergleich: SPY kaufen und halten (Sharpe 0,61 / 1,71 / 0,70 laut Idee 1).
+- **Ergebnis Idee 4:** ✗ kein Kandidat (alle drei Teile verfehlen Sharpe ≥ 0,8 in der Entwicklung und schlagen SPY nicht).
+  Daten-Fehler unterwegs gefunden und behoben: EWJ hatte im Nov. 2016 eine Zusammenlegung 1:4 (+302 % „Sprung“),
+  die die Split-Erkennung nicht kannte (jetzt 1/4 und 1/8 ergänzt; betrifft nur trend.py, frühere Ideen nutzten EWJ nicht).
+  SPY halten zum Vergleich (2017–22 / 2023–24 / 2025–26): Sharpe 0,57 / 1,71 / 0,70, größter Einbruch −32 / −10 / −20 %.
+  - A Trendfolge 21 ETFs: Sharpe +0,32 / +0,39 / +1,06 (Summe +12,8 / +5,2 / +20,0 %, 318 Trades, 4 von 6 Entw-Jahren
+    im Plus). Kosten x2 gleich (Kosten egal, wenige Trades). Nachbarn: Rückblick 3/6/9 Monate 0,52…0,61 / ~0,40 /
+    0,93…1,30; 10-Monats-Linie 0,49 / 0,38 / 1,18; lang/leer 0,03 / −0,45 / 0,90; nach Schwankung 0,31 / 0,49 / 0,87.
+    Stärke ist nur das Risiko: größter Einbruch −17 / −6 / −9 % statt SPY −32 / −10 / −20 %. Rendite aber viel kleiner.
+  - B Sektor-Rotation Top 3: 0,51 / 0,80 / 0,92 (+56,9 / +21,9 / +29,5 %, 149 Trades); Kosten x2 gleich.
+    Nachbarn Top 2: 0,63 / 0,79 / 0,40; Top 4: 0,49 / 0,82 / 0,76; Rückblick 6-1: 0,36 / 0,60 / −0,42.
+    Ist fast immer zu 97 % in Aktien → im Grunde „Markt mit anderen Gewichten“, nicht besser als SPY halten.
+  - C Länder-Rotation Top 2: −0,20 / +0,31 / +0,56 (2018 und 2022 je −23 %). Nachbarn alle ≤ −0,19 in der Entwicklung.
+  Versuche: A 8 (Haupt + x2 + 6 Nachbarn), B 5, C 5 = 18 → Zähler 194. Code: forschung/trend.py.
+  Merkposten für Idee „Kombinationen“: A hat kleine Einbrüche – als Baustein für ein Portfolio evtl. nützlich, allein nicht.
+STATUS 2026-12-10: nichts Gutes gefunden (heute: Trendfolge 21 ETFs + Rotation Sektoren/Länder)
