@@ -60,3 +60,13 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-10 21:40,NVDA,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,126.69
 2026-12-10 21:40,QQQ,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,635.82
 2026-12-10 21:40,SPY,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,706.03
+2026-12-11 15:31,AAPL,EINDECKEN,Position vom Vortag übrig – wird geschlossen,341.61
+2026-12-11 15:31,AMZN,EINDECKEN,Position vom Vortag übrig – wird geschlossen,252.29
+2026-12-11 15:31,MSFT,EINDECKEN,Position vom Vortag übrig – wird geschlossen,438.60
+2026-12-11 15:31,NVDA,EINDECKEN,Position vom Vortag übrig – wird geschlossen,125.73
+2026-12-11 15:31,QQQ,EINDECKEN,Position vom Vortag übrig – wird geschlossen,634.92
+2026-12-11 15:31,SPY,EINDECKEN,Position vom Vortag übrig – wird geschlossen,704.29
+2026-12-11 16:30,QQQ,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 636,99, Grenze 636,85 · 1 Stück · Hebel 0.7x",636.99
+2026-12-11 16:30,AAPL,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 338,99, Grenze 339,28 · 5 Stück · Hebel 1.5x",338.99
+2026-12-11 16:30,AMZN,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 253,59, Grenze 252,97 · 4 Stück · Hebel 0.9x",253.59
+2026-12-11 16:30,META,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 675,13, Grenze 673,38 · 1 Stück · Hebel 0.7x",675.13
