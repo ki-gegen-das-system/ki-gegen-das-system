@@ -79,3 +79,6 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-11 20:00,NVDA,VERKAUF,"zurück in der Rauschzone: Kurs 127,88 | Zone 122,97–127,95, Ø 126,06",127.88
 2026-12-11 20:30,SPY,VERKAUF,"zurück in der Rauschzone: Kurs 708,08 | Zone 697,27–709,11, Ø 707,29",708.08
 2026-12-11 20:30,NVDA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 128,52, Grenze 128,05 · 2 Stück · Hebel 0.2x",128.52
+2026-12-11 21:30,QQQ,VERKAUF,"zurück in der Rauschzone: Kurs 639,04 | Zone 625,04–641,23, Ø 639,39",639.04
+2026-12-11 21:30,NVDA,VERKAUF,"zurück in der Rauschzone: Kurs 127,69 | Zone 122,65–128,27, Ø 126,46",127.69
+2026-12-11 21:40,META,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,682.87

@@ -87,3 +87,6 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-11 20:00,NVDA,Verkauf,2,127.87,-1.05,-0.41
 2026-12-11 20:30,SPY,Verkauf,2,708.18,-0.01,-0.00
 2026-12-11 20:30,NVDA,Kauf,2,128.64,,
+2026-12-11 21:30,QQQ,Verkauf,1,639.27,0.57,0.09
+2026-12-11 21:30,NVDA,Verkauf,2,127.70,-1.88,-0.73
+2026-12-11 21:59,META,Verkauf,1,687.05,10.20,1.51
