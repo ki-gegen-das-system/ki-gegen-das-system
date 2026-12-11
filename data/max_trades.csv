@@ -76,3 +76,7 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-11 16:30,AAPL,Short,1,339.43,,
 2026-12-11 16:30,AMZN,Kauf,1,254.36,,
 2026-12-11 16:30,AAPL,Short,1,339.40,,
+2026-12-11 17:00,SPY,Kauf,1,708.24,,
+2026-12-11 17:00,AAPL,Eindecken,2,339.62,-0.44,-0.06
+2026-12-11 17:00,SPY,Kauf,1,708.14,,
+2026-12-11 17:00,AAPL,Eindecken,3,339.60,-0.61,-0.06
