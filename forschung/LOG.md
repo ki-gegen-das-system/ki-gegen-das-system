@@ -72,7 +72,7 @@ Mai 2024 veröffentlicht – typisch: Bekannte Effekte werden danach schwächer 
 Insgesamt geprüfte Varianten: ca. 150 (+ 2 Endtests).
 
 ## Tägliche Suche (ab 08.12.2026, Regeln in forschung/SUCHE.md)
-Versuchs-Zähler: 176 (Stand 09.12.)
+Versuchs-Zähler: 206 (Stand 11.12.)
 STATUS 2026-12-07: Suche eingerichtet – noch nichts Gutes gefunden.
 
 ### 08.12. – Idee 1: Pairs Trading auf Tagesbasis (Regel VOR dem Rechnen festgelegt)
@@ -162,3 +162,36 @@ STATUS 2026-12-09: nichts Gutes gefunden (heute: Monatswechsel- und Feiertags-Ef
   Versuche: A 8 (Haupt + x2 + 6 Nachbarn), B 5, C 5 = 18 → Zähler 194. Code: forschung/trend.py.
   Merkposten für Idee „Kombinationen“: A hat kleine Einbrüche – als Baustein für ein Portfolio evtl. nützlich, allein nicht.
 STATUS 2026-12-10: nichts Gutes gefunden (heute: Trendfolge 21 ETFs + Rotation Sektoren/Länder)
+
+### 11.12. – Idee 5: Über Nacht vs. tagsüber + Wochenend-Effekt (Regel VOR dem Rechnen festgelegt)
+- Werte (fest): SPY, QQQ, IWM, DIA, je 1/4 des Kapitals. Nur lang, freies Geld ohne Zins.
+- Teil A, Hauptregel „Über Nacht“ (Cliff/Cohen/Polk 2018, Lou/Polk/Skouras 2019: Aktienrenditen entstehen fast nur
+  über Nacht): jeden Handelstag Kauf zum Schlusskurs (Market-on-Close), Verkauf zum nächsten Eröffnungskurs
+  (Market-on-Open). Jeden Tag ein Trade je ETF. Kosten 1 bp je Seite (= 2 bp pro Nacht), Test mit 2 bp je Seite.
+- Teil B „Tagsüber“: Kauf Eröffnung, Verkauf Schluss desselben Tags (das Gegenstück; Kosten gleich).
+- Teil C „Ohne Wochenende“ (Wochenend-/Montags-Effekt, French 1980): Markt halten (Schluss→Schluss), aber Verkauf am
+  Freitag-Schluss (bzw. letzter Handelstag der Woche) und Wiederkauf am Montag-Schluss (erster Handelstag der Woche).
+  Ein Hin und Zurück pro Woche. Kosten 1 bp je Seite, Test mit 2 bp.
+- Wochentag vorher bekannt → keine Zukunftsinfo. Kurse unbereinigt: Dividenden fehlen. Achtung: Der Dividenden-
+  Abschlag passiert über Nacht → Teil A wird um die Dividende (~1,5 %/Jahr) benachteiligt; der SPY-Vergleich hat
+  ebenfalls keine Dividende. Wird beim Ergebnis erwähnt, nicht herausgerechnet.
+- Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Nachbarn A: nur SPY, nur QQQ, nur Nächte
+  Mo–Do (ohne Wochenende), nur wenn Schluss > 200-Tage-Linie. Nachbarn C: nur SPY, auch Montag-Schluss→Dienstag
+  nicht halten (2 Tage raus). Vergleich: SPY kaufen und halten (Sharpe).
+- **Ergebnis Idee 5:** ✗ kein Kandidat. SPY halten (Schluss→Schluss, ohne Dividende): Sharpe 0,58 / 1,74 / 0,71.
+  Vor Kosten stimmt der Effekt: Nacht im Schnitt +2,5 … +7,6 bp, tagsüber −1,9 … +6,0 bp (bei IWM ist tagsüber
+  sogar negativ). Aber jeden Tag rein und raus kostet 2 bp pro Nacht (≈ 5 % im Jahr) – das frisst fast alles.
+  - A Über Nacht, 4 ETFs: Sharpe +0,34 / +1,01 / +0,41 (+30,5 / +18,1 / +9,6 %, 7.048 Trades = jede Nacht je ETF,
+    2022 −19 %). Kosten x2: −0,05 / +0,45 / 0,00 → durchgefallen. Nachbarn: nur SPY 0,12 / 0,93 / 0,44; nur QQQ
+    0,29 / 1,31 / 0,56; nur Nächte Mo–Do 0,53 / 1,21 / −0,17; nur über 200-Tage-Linie 0,93 / 0,90 / 0,58 (Einbruch
+    nur −9 %) – ABER mit Kosten x2 nur 0,43 / 0,35 / 0,06 und in der Prüfung schlechter als SPY (1,74). Nachbar wird
+    NICHT nachträglich zur Hauptregel. Dazu: Dividenden-Abschlag fällt über Nacht → A ist um ~1,5 %/Jahr benachteiligt,
+    das ändert am Urteil nichts (Kosten x2 wiegen mehr).
+  - B Tagsüber: −0,18 / +0,16 / −0,17 → nichts.
+  - C Ohne Wochenende: 0,56 / 1,10 / −0,11 (Kosten x2 0,50 / 1,02 / −0,17) – genauso gut wie SPY halten, nicht
+    besser; 2025–26 im Minus. Einen Montags-Effekt gibt es in diesen Daten nicht mehr. Nachbarn: nur SPY 0,57 / 1,29 /
+    −0,14; 2 Tage raus 0,14 / 1,21 / −0,26.
+  Lehre: Der Über-Nacht-Effekt ist echt, aber zu klein für tägliche Trades. Ohne Kosten-Vorteil (z. B. ohne Gebühr
+  UND ohne Spread) nicht nutzbar. Merkposten für „Kombinationen“: nichts Brauchbares.
+  Versuche: A 6 + 1 Diagnose (200-Tage, x2), B 1, C 4 = 12 → Zähler 206. Code: forschung/nacht.py.
+STATUS 2026-12-11: nichts Gutes gefunden (heute: Über Nacht vs. tagsüber + Wochenend-Effekt auf SPY/QQQ/IWM/DIA)

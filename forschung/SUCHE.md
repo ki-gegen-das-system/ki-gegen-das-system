@@ -46,7 +46,7 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 - [x] (09.12. ✗, Sharpe Entw +0,45 / Prüf +0,06 – lebt von 2020) Monatswechsel-Effekt (letzte/erste Handelstage), Tage vor Feiertagen
       (Wochentag-Effekte → bei Idee „Über Nacht / Montag/Freitag“ mit testen)
 - [x] (10.12. ✗, Trend 21 ETFs Sharpe 0,32/0,39, Sektoren 0,51/0,80, Länder −0,20/0,31 – SPY besser) Trendfolge auf Tagesbasis über viele ETFs (Zeitreihen-Momentum 1–12 Monate), Rotation Sektoren/Länder
-- [ ] Über Nacht halten vs. tagsüber (Kombination mit Signalen), Montags-/Freitags-Effekt
+- [x] (11.12. ✗, Über Nacht Sharpe 0,34/1,01, Kosten x2 −0,05; ohne Wochenende 0,56/1,10 = wie SPY) Über Nacht halten vs. tagsüber (Kombination mit Signalen), Montags-/Freitags-Effekt
 - [ ] Volatilitäts-Regime (VIXY/Schwankung) als Filter für bekannte Effekte
 - [ ] Krypto auf Tagesbasis (Trendfolge mit wenigen Trades – die Gebühr zählt dann weniger)
 - [ ] Gehebelte ETFs mit Trendfilter (TQQQ/UPRO nur über 200-Tage-Linie) – Risiko ehrlich zeigen
@@ -65,4 +65,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 10.12.2026: **194**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 11.12.2026: **206**. Weiter zählen im Abschnitt „Tägliche Suche“.
