@@ -80,3 +80,7 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-11 17:00,AAPL,Eindecken,2,339.62,-0.44,-0.06
 2026-12-11 17:00,SPY,Kauf,1,708.14,,
 2026-12-11 17:00,AAPL,Eindecken,3,339.60,-0.61,-0.06
+2026-12-11 18:30,AMZN,Verkauf,4,253.47,-3.52,-0.35
+2026-12-11 18:31,AMZN,Kauf,4,253.46,,
+2026-12-11 19:00,AMZN,Verkauf,4,253.11,-1.40,-0.14
+2026-12-11 19:30,NVDA,Kauf,2,128.39,,

@@ -72,3 +72,7 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-11 16:30,META,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 675,13, Grenze 673,38 · 1 Stück · Hebel 0.7x",675.13
 2026-12-11 17:00,SPY,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 707,96, Grenze 706,19 · 2 Stück · Hebel 1.0x",707.96
 2026-12-11 17:00,AAPL,EINDECKEN,"zurück in der Rauschzone: Kurs 339,61 | Zone 339,05–343,80, Ø 340,21",339.61
+2026-12-11 18:30,AMZN,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 253,44 | Zone 247,83–253,26, Ø 253,50",253.44
+2026-12-11 18:30,AMZN,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 253,44, Grenze 253,26 · 4 Stück · Hebel 0.9x",253.44
+2026-12-11 19:00,AMZN,VERKAUF,"zurück in der Rauschzone: Kurs 253,22 | Zone 247,48–253,61, Ø 253,49",253.22
+2026-12-11 19:30,NVDA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 128,12, Grenze 127,90 · 2 Stück · Hebel 0.2x",128.12
