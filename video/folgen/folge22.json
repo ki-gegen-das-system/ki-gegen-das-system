@@ -1,0 +1,124 @@
+{
+ "folge": 22,
+ "titel": "TAG 17 · 11.12.",
+ "datum": "2026-12-11",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "8 : 0",
+   "farbe": "orange",
+   "symbol": null,
+   "zeilen": [
+    "Max: 8 Einstiege. Bert: 0.",
+    "Max' bester: Meta +10,20 $.",
+    "Und: nichts über Nacht."
+   ],
+   "sprecher": [
+    {
+     "sag": "Acht zu null. Max steigt achtmal ein, Bert kein einziges Mal. Und heute liegt bei Max endlich nichts über Nacht.",
+     "zeig": "8 zu 0. Max steigt 8-mal ein, Bert kein einziges Mal. Und heute liegt bei Max endlich nichts über Nacht."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "Max: die 6 Shorts von gestern",
+   "titel_farbe": "orange",
+   "zeilen": [
+    "gestern 22:00 Uhr: im Plus",
+    "heute 15:31–15:34 Uhr eingedeckt",
+    "genau da steigen die Kurse",
+    {
+     "text": "gegenüber Einstieg: +51,63 $",
+     "farbe": "gruen"
+    },
+    {
+     "text": "Konto seit gestern Abend: −16,04 $",
+     "farbe": "rot"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Zuerst die sechs Shorts von gestern. Max deckt sie heute in den ersten vier Minuten ein. Genau da steigen die Kurse.",
+     "zeig": "Zuerst die 6 Shorts von gestern. Max deckt sie heute in den ersten 4 Minuten ein. Genau da steigen die Kurse."
+    },
+    {
+     "sag": "Unterm Strich noch im Plus. Aber seit gestern Abend sind sechzehn Dollar weg.",
+     "zeig": "Unterm Strich noch im Plus. Aber seit gestern Abend sind 16 $ weg."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "META",
+   "bot": "max",
+   "sprecher": [
+    {
+     "sag": "Um sechzehn Uhr dreißig bricht Meta oben aus der Rauschzone. Max kauft und bleibt bis zum Schluss drin. Plus zehn Dollar zwanzig.",
+     "zeig": "Um 16:30 Uhr bricht Meta oben aus der Rauschzone. Max kauft und bleibt bis zum Schluss drin. +10,20 $."
+    },
+    {
+     "sag": "Diesmal klappt die Order zum Börsenschluss. Die anderen sieben Trades: fast alle kleine Verluste.",
+     "zeig": "Diesmal klappt die Order zum Börsenschluss. Die anderen 7 Trades: fast alle kleine Verluste."
+    }
+   ]
+  },
+  {
+   "typ": "checkliste",
+   "symbol": "META",
+   "zeit": "16:35",
+   "welche": "knapp",
+   "titel": "Bert: Meta um 16:35",
+   "sprecher": [
+    {
+     "sag": "Und Bert? Bei Meta fehlt ihm ein Punkt: Der RSI steht bei sechsundsiebzig. Zu heiß. Bert rennt nicht hinterher.",
+     "zeig": "Und Bert? Bei Meta fehlt ihm ein Punkt: Der RSI steht bei 76. Zu heiß. Bert rennt nicht hinterher."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "Kurt: erster Notfall-Tipp",
+   "titel_farbe": "gruen",
+   "zeilen": [
+    "ganzes Wochenende geprüft",
+    "kein Spiel mit Value ab 2 %",
+    "→ Notfall-Regel: bestes Spiel, halber Einsatz",
+    {
+     "text": "Paris SG – Paris FC · Sa 17:15",
+     "farbe": "gelb"
+    },
+    "Tipp Paris SG · Quote 1,48 · Value +1,9 %",
+    {
+     "text": "nur 50 € statt 100 €",
+     "farbe": "gelb"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Kurt findet am ganzen Wochenende keinen Value ab zwei Prozent. Also greift seine Notfall-Regel: Paris Saint-Germain gegen Paris FC, Quote eins achtundvierzig, nur fünfzig Euro.",
+     "zeig": "Kurt findet am ganzen Wochenende keinen Value ab 2 %. Also greift seine Notfall-Regel: Paris SG gegen Paris FC, Quote 1,48, nur 50 €."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Kurt führt mit plus fünf Prozent. Max und Bert liegen knapp im Minus.",
+     "zeig": "Kurt führt mit +5 %. Max und Bert liegen knapp im Minus."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Trifft Kurts Notfall-Tipp?",
+    "Und wer gewinnt die Woche?"
+   ],
+   "sprecher": [
+    "Trifft Kurts Notfall-Tipp am Samstag? Und wer gewinnt die Woche? Morgen kommt der Rückblick."
+   ]
+  }
+ ]
+}

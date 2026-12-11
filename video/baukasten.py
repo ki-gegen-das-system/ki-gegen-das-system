@@ -562,7 +562,8 @@ class Chart(Scene):
             xi = self.idx_of(hhmm)
             if reveal < xi + 0.5:
                 continue
-            a = ease_out(clamp((reveal - xi - 0.5) / 1.2))
+            # Trades in der letzten Kerze: kürzer einblenden, sonst bleiben sie halb durchsichtig
+            a = ease_out(clamp((reveal - xi - 0.5) / max(0.05, min(1.2, n - xi - 0.5))))
             x = self.box[0] + (self.box[2] - self.box[0]) * (xi + 0.5) / n
             y = self.y(float(tr["preis_usd"]))
             buy = tr["aktion"] in BUYS
@@ -584,6 +585,10 @@ class Chart(Scene):
             size = 30
             wlab = font(BLACK, size).getlength(label) + 28
             lx = clamp(x - wlab / 2, self.box[0], self.box[2] - wlab)
+            if not buy and ly - 24 < self.box[1] - 8:
+                # Schild würde in die Kopfzeile ragen -> links neben den Pfeil
+                ly = y - 8 - s * 0.75
+                lx = clamp(x - s - 16 - wlab, self.box[0], self.box[2] - wlab)
             panel(img, (lx, ly - 24, lx + wlab, ly + 24), outline=col, fill=(8, 11, 20), alpha=a, r=12)
             T(img, label, size, col, lx + wlab / 2, ly, BLACK, a)
 
