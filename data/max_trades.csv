@@ -84,3 +84,6 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-11 18:31,AMZN,Kauf,4,253.46,,
 2026-12-11 19:00,AMZN,Verkauf,4,253.11,-1.40,-0.14
 2026-12-11 19:30,NVDA,Kauf,2,128.39,,
+2026-12-11 20:00,NVDA,Verkauf,2,127.87,-1.05,-0.41
+2026-12-11 20:30,SPY,Verkauf,2,708.18,-0.01,-0.00
+2026-12-11 20:30,NVDA,Kauf,2,128.64,,
