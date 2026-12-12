@@ -72,7 +72,7 @@ Mai 2024 veröffentlicht – typisch: Bekannte Effekte werden danach schwächer 
 Insgesamt geprüfte Varianten: ca. 150 (+ 2 Endtests).
 
 ## Tägliche Suche (ab 08.12.2026, Regeln in forschung/SUCHE.md)
-Versuchs-Zähler: 206 (Stand 11.12.)
+Versuchs-Zähler: 222 (Stand 12.12.)
 STATUS 2026-12-07: Suche eingerichtet – noch nichts Gutes gefunden.
 
 ### 08.12. – Idee 1: Pairs Trading auf Tagesbasis (Regel VOR dem Rechnen festgelegt)
@@ -195,3 +195,38 @@ STATUS 2026-12-10: nichts Gutes gefunden (heute: Trendfolge 21 ETFs + Rotation S
   UND ohne Spread) nicht nutzbar. Merkposten für „Kombinationen“: nichts Brauchbares.
   Versuche: A 6 + 1 Diagnose (200-Tage, x2), B 1, C 4 = 12 → Zähler 206. Code: forschung/nacht.py.
 STATUS 2026-12-11: nichts Gutes gefunden (heute: Über Nacht vs. tagsüber + Wochenend-Effekt auf SPY/QQQ/IWM/DIA)
+
+### 12.12. – Idee 6: Volatilitäts-Regime als Filter (Regel VOR dem Rechnen festgelegt)
+- Teil A, Hauptregel „Schwankungs-gesteuert“ (Moreira/Muir 2017, Volatility-Managed Portfolios): nur SPY.
+  Am Schlusskurs des letzten Handelstags im Monat: σ = Standardabweichung der täglichen Schluss→Schluss-Renditen der
+  letzten 21 Handelstage × √252. Anteil SPY w = min(1; 0,15 / σ), Rest Bargeld ohne Zins, kein Hebel.
+  Umschichtung am nächsten Eröffnungskurs, Kosten 1 bp × |Änderung von w|, Test mit 2 bp.
+  Nachbarn: Ziel 12 % / 18 %, Fenster 10 / 63 Tage, wöchentlich statt monatlich, 4 ETFs (SPY/QQQ/IWM/DIA je 1/4).
+- Teil B „VIXY-Ampel“: SPY halten, solange der VIXY-Schluss UNTER seiner 50-Tage-Linie liegt (Angst fällt), sonst
+  Bargeld. Täglich am Schluss prüfen, Ausführung nächster Eröffnungskurs, Kosten 1 bp je Seite, Test 2 bp.
+  VIXY hat mehrere Zusammenlegungen (Reverse Splits) → werden herausgerechnet. Nachbarn: 20- / 100-Tage-Linie.
+- Teil C „Umkehr nur bei hoher Schwankung“ (Nagel 2012: kurzfristige Umkehr ist in unruhigen Zeiten stärker):
+  exakt die Regel von Idee 2 (14 ETFs, RSI(2) < 10, über 200-Tage-Linie, raus über 5-Tage-Linie / 10 Tage), aber
+  Kauf nur, wenn die 21-Tage-Schwankung des SPY über ihrem Median der letzten 252 Tage liegt. Kosten x2.
+  Nachbarn: 63-Tage-Schwankung statt 21; Gegenprobe „nur bei ruhiger Börse“ (zeigt, ob der Filter überhaupt trennt).
+- Kurse unbereinigt (Dividenden fehlen auch beim SPY-Vergleich), Splits herausgerechnet. Zeiträume: Entwicklung
+  2016–2022, Prüfung 2023–2024, Rest 2025–2026. Vergleich: SPY halten (Sharpe 0,58 / 1,74 / 0,71). Hürde wie immer.
+- **Ergebnis Idee 6:** ✗ kein Kandidat. SPY halten (Eröffnung→Eröffnung, ohne Dividende): Sharpe 0,61 / 1,71 / 0,70,
+  größter Einbruch −37 / −10 / −22 %. VIXY-Zusammenlegungen 1:4 (2017, 2021, 2024) und 1:5 (2016, 2023) herausgerechnet.
+  - A Schwankungs-gesteuert SPY: Sharpe 0,64 / 1,70 / 0,61 (+60 / +43 / +18 %, 58 Umschichtungen, im Schnitt 89 %
+    investiert). Kosten x2 gleich. Nachbarn: Ziel 12 % 0,65 / 1,67 / 0,57; Ziel 18 % 0,59 / 1,71 / 0,65; Fenster 10
+    0,65 / 1,74 / 0,60; Fenster 63 0,50 / 1,73 / 0,55; wöchentlich 0,66 / 1,64 / 0,56; 4 ETFs 0,63 / 1,43 / 0,61.
+    Ergebnis: Der Einbruch wird kleiner (−28 statt −37 %), aber der Sharpe bleibt praktisch der von SPY – ohne Hebel
+    bringt die Steuerung nur „weniger SPY“. Hürde 0,8 in der Entwicklung klar verfehlt.
+  - B VIXY-Ampel (50 Tage): 0,48 / 1,29 / 0,71 (2022 −31 %: Ampel war im falschen Moment grün). Kosten x2 0,46 / 1,27.
+    Nachbarn: 20 Tage **0,92 / 1,66 / 0,55** (92 Trades, Einbruch −24 / −7 / −8 %); 100 Tage 0,40 / 1,58 / 0,47.
+    Die 20-Tage-Variante sieht in der Entwicklung gut aus, ist aber nur ein Nachbar (wird NICHT nachträglich zur
+    Hauptregel), die Nachbarn daneben fallen weit ab (0,48 / 0,40 = wackelig), und in Prüfung UND Rest ist sie
+    schlechter als SPY halten. → kein Kandidat.
+  - C Umkehr nur bei hoher Schwankung: 0,01 / 0,98 / 0,98 (256 / 76 / 111 Trades, nur ~5 % investiert). Kosten x2
+    0,00 / 0,95. Nachbar 63 Tage −0,13 / 1,20 / 1,20. Gegenprobe „nur ruhige Börse“: 0,72 / −0,03 / 1,13 – also genau
+    umgekehrt zur Literatur in der Entwicklung, aber nicht stabil. Der Filter trennt nicht verlässlich.
+  Lehre: Schwankung hilft beim Risiko (kleinere Einbrüche), nicht bei der Rendite pro Risiko. Merkposten für
+  „Kombinationen“: A und B-20 als Risikobremse für einen Baustein, allein schlagen sie SPY nicht.
+  Versuche: A 8 (Haupt + x2 + 6 Nachbarn), B 4, C 4 = 16 → Zähler 222. Code: forschung/schwankung.py.
+STATUS 2026-12-12: nichts Gutes gefunden (heute: Volatilitäts-Regime – Schwankungs-Steuerung, VIXY-Ampel, Umkehr-Filter)

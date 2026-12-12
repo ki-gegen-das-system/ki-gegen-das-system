@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis).
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -47,7 +47,7 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       (Wochentag-Effekte → bei Idee „Über Nacht / Montag/Freitag“ mit testen)
 - [x] (10.12. ✗, Trend 21 ETFs Sharpe 0,32/0,39, Sektoren 0,51/0,80, Länder −0,20/0,31 – SPY besser) Trendfolge auf Tagesbasis über viele ETFs (Zeitreihen-Momentum 1–12 Monate), Rotation Sektoren/Länder
 - [x] (11.12. ✗, Über Nacht Sharpe 0,34/1,01, Kosten x2 −0,05; ohne Wochenende 0,56/1,10 = wie SPY) Über Nacht halten vs. tagsüber (Kombination mit Signalen), Montags-/Freitags-Effekt
-- [ ] Volatilitäts-Regime (VIXY/Schwankung) als Filter für bekannte Effekte
+- [x] (12.12. ✗, Schwankungs-Steuerung 0,64/1,70 = wie SPY; VIXY-Ampel 0,48/1,29; Umkehr-Filter 0,01/0,98) Volatilitäts-Regime (VIXY/Schwankung) als Filter für bekannte Effekte
 - [ ] Krypto auf Tagesbasis (Trendfolge mit wenigen Trades – die Gebühr zählt dann weniger)
 - [ ] Gehebelte ETFs mit Trendfilter (TQQQ/UPRO nur über 200-Tage-Linie) – Risiko ehrlich zeigen
 - [ ] Kombinationen von Kandidaten (Portfolio aus unkorrelierten schwachen Effekten)
@@ -65,4 +65,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 11.12.2026: **206**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 12.12.2026: **222**. Weiter zählen im Abschnitt „Tägliche Suche“.
