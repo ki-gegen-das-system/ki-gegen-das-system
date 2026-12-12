@@ -1,0 +1,10 @@
+tag,symbol,kauf_zeit,kauf_preis_usd,stueck,verkauf_zeit,verkauf_preis_usd,gewinn_usd,gewinn_prozent,verkaufsgrund
+2026-12-07,AAPL,20:00,347.74,7,21:30,348.27,3.71,0.15,Börsenschluss naht
+2026-12-08,SPY,18:30,721.93,3,21:30,724.86,8.79,0.41,Börsenschluss naht
+2026-12-08,NVDA,19:45,131.29,19,21:30,129.86,-27.17,-1.09,Börsenschluss naht
+2026-12-09,AMZN,17:15,259.45,9,17:30,258.54,-8.19,-0.35,blau unter gelb
+2026-12-10,TSLA,16:00,359.90,6,17:00,351.32,-51.48,-2.38,Stop-Loss
+2026-12-11,AMZN,16:30,253.59,9,20:45,252.33,-11.34,-0.50,blau unter gelb
+2026-12-11,QQQ,17:30,643.57,3,21:30,639.04,-13.59,-0.70,Börsenschluss naht
+2026-12-11,SPY,17:30,710.03,3,21:15,705.57,-13.38,-0.63,blau unter gelb
+2026-12-11,NVDA,18:30,126.42,19,21:30,127.69,24.13,1.00,Börsenschluss naht
