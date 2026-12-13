@@ -112,6 +112,23 @@
   SCHLUSS 21:50, Position über Nacht), neuer Code 0× „Vortag“, SCHLUSS 21:40, nichts über Nacht; dazu „Order abgelehnt“ → sofort
   raus ✓, „Order verschwunden“ → Not-Aus 21:55 ✓, Folgetag 15:31 Rest + alte Order weg ✓. Erster echter Einsatz: Mi 9.12.
   (am 9.12. 15:31 wird zuerst der MSFT-Rest vom 8.12. als „Position vom Vortag“ verkauft – das ist gewollt).
+- **Update #14** (13.12., Momentum-Max, Mikas OK zur Wochenanalyse 12.12.: „Ja, die Regeländerung finde ich gut mit Momentum
+  Max“): Grund = Schlusskurs-Orders für Shorts wurden nicht ausgeführt (9.12. 4 von 5, 10.12. 6 von 6) → Shorts über Nacht,
+  der Not-Aus aus Update #13 zählte die noch „offenen“ Orders als gültig. **Jetzt schließt der Not-Aus (ca. 21:55 Uhr, 5 Min. vor
+  Schluss) JEDE noch offene Position**: erst die wartende Schlusskurs-Order streichen, warten bis Alpaca das bestätigt (bis 10 Sek.),
+  dann Position schließen; klappt das nicht → „FEHLER“ im Logbuch. Im Not-Aus schickt Max keine neue Schlusskurs-Order mehr.
+  Schlusskurs-Order um 21:40 bleibt (für Käufe klappt sie: 11.12. META). Handelsregeln unverändert. Für Zuschauer: „Max räumt
+  5 Minuten vor Schluss selbst auf.“ Kosten: Ausstieg 5 Min. vor Schluss statt zum Schlusskurs (Spanne, ein paar Cent).
+  Getestet mit nachgestelltem Alpaca (keine Orders, `max.py`): 10.12. nachgespielt – 21:40 6 SCHLUSS-Orders bleiben offen,
+  21:50 nichts, 21:55 alle 6 eingedeckt, Orders gestrichen, kein FEHLER ✓; Streichen dauert 3 Sek. → trotzdem zu ✓; Alpaca
+  streicht nie → FEHLER statt Absturz ✓; Position ohne Order → zu ✓; nichts offen → nichts ✓. Erster echter Einsatz: Mo 14.12.
+  Ehrlich: Ursache, warum Alpaca die Short-Schlussorders nicht ausführt, weiter unbekannt – Update #14 ist das Sicherheitsnetz.
+- **Wochenanalyse 12.12.** (Daten 7.–11.12., Mikas Antwort So 13.12.): Bert und Kurt **nichts geändert**, Max Update #14.
+  Bert: 2 Trades, 2 im Plus, +33,77 $ (2. Plus-Woche); Probelauf an 4 von 4 vergleichbaren Tagen gleiche Trades, lückenlos,
+  0 fehlgeschlagene Läufe (146 Läufe 5.–12.12.). Nachrechnung Bert-1.0-Regeln 7.–11.12.: 9 Trades, 3 im Plus, −88,52 $.
+  Kurt: 123 Spiele + 30× Tore-Markt, 0 Value-Tipps (bester Benfica +1,96 %) → Notfall-Tipp PSG (gewonnen, +24 €). Grenze
+  bewusst NICHT gesenkt (Absprache: neue Rechnung erst nach ~20 Tipps bewerten). Odds-API: 419 Credits übrig am 11.12.,
+  ca. 13 pro Tag seit Update #12 → reicht.
 - **Wochenanalyse 5.12.** (Daten 30.11.–4.12., Mikas Antwort So 6.12.: „Du brauchst nichts ändern. Ein bisschen mehr
   Content kommt ja mit dem neuen Trading Bot.“): bei beiden Bots **nichts geändert**. Bert 2.0: 3 Trades, 2 im Plus,
   +27,42 $; 108 von 161× „4 von 5“ fehlte das Volumen – Volumen-Hürde senken bewusst NICHT vorgeschlagen (Regeln im Test

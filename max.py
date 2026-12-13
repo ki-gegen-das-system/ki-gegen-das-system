@@ -200,6 +200,26 @@ def schliessen(sym):
     return False
 
 
+def offene_orders(sym):
+    return [o for o in bert.call("GET", bert.API, "/v2/orders", {"status": "open", "limit": 500}) or []
+            if o["symbol"] == sym]
+
+
+def notaus_schliessen(sym):
+    """Update #14: erst die wartende Schlusskurs-Order streichen und warten, bis Alpaca das bestätigt (sonst
+    hält Alpaca die Stücke für die Order fest und lehnt das Schließen ab), dann die Position schließen."""
+    bert.cancel_open_orders(sym)
+    for _ in range(10):
+        if not offene_orders(sym):
+            break
+        time.sleep(1)
+    try:
+        return schliessen(sym)
+    except Exception as e:
+        print(f"Not-Aus {sym}: {e}")
+        return False
+
+
 def entscheidung(state, now, ny, tag, k):
     zeit = f"{ny:%H:%M}"
     x = daten(tag, now)
@@ -283,7 +303,7 @@ def main():
         if rest <= MOC_MIN:
             moc = state.setdefault("moc", {})
             for s, p in pos.items():
-                if moc.get(s) == tag:
+                if moc.get(s) == tag or rest <= NOTAUS_MIN:   # Update #14: im Not-Aus keine neue Order mehr
                     continue
                 n = abs(int(float(p["qty"])))
                 raus = "EINDECKEN" if float(p["qty"]) < 0 else "VERKAUF"
@@ -303,16 +323,18 @@ def main():
                     schliessen(s)
                     bert.log(now, s, raus, "Börsenschluss naht – alles raus", float(p["current_price"]))
             if rest <= NOTAUS_MIN:
-                # Not-Aus: jede Position ohne gültige (offene) Schlusskurs-Order sofort schließen –
-                # auch wenn Max schon eine Order geschickt hatte (Update #13, Fehler vom 8.12.)
-                offen_orders = {o["symbol"] for o in bert.call("GET", bert.API, "/v2/orders",
-                                                                 {"status": "open", "limit": 500}) or []}
+                # Not-Aus 5 Min. vor Schluss. Update #14 (12.12., Mikas OK): JEDE noch offene Position wird jetzt
+                # sofort geschlossen – auch wenn ihre Schlusskurs-Order bei Alpaca noch „offen“ wartet. Grund: am
+                # 9.12. (4 von 5) und 10.12. (6 von 6) wurden Schlusskurs-Orders für Shorts nicht ausgeführt, der
+                # alte Not-Aus (Update #13) hat offene Orders als „gültig“ gezählt -> Shorts lagen über Nacht.
                 for s, p in positionen().items():
-                    if moc.get(s) != tag or s not in offen_orders:
-                        bert.log(now, s, "EINDECKEN" if float(p["qty"]) < 0 else "VERKAUF",
-                                 "Not-Aus: keine gültige Schlusskurs-Order – sofort raus", float(p["current_price"]))
-                        bert.cancel_open_orders(s)
-                        schliessen(s)
+                    hatte_moc = moc.get(s) == tag
+                    bert.log(now, s, "EINDECKEN" if float(p["qty"]) < 0 else "VERKAUF",
+                             "Not-Aus: 5 Min. vor Schluss noch offen – sofort raus"
+                             + (" (Schlusskurs-Order gestrichen)" if hatte_moc else ""), float(p["current_price"]))
+                    if not notaus_schliessen(s):
+                        bert.log(now, s, "FEHLER", "Not-Aus: Position ließ sich nicht schließen",
+                                 float(p["current_price"]))
             return True
         # Entscheidung zur vollen und halben Stunde (10:00 … 15:30 New York = 16:00 … 21:30 Uhr)
         m = ny.hour * 60 + ny.minute
