@@ -230,3 +230,17 @@ STATUS 2026-12-11: nichts Gutes gefunden (heute: Über Nacht vs. tagsüber + Woc
   „Kombinationen“: A und B-20 als Risikobremse für einen Baustein, allein schlagen sie SPY nicht.
   Versuche: A 8 (Haupt + x2 + 6 Nachbarn), B 4, C 4 = 16 → Zähler 222. Code: forschung/schwankung.py.
 STATUS 2026-12-12: nichts Gutes gefunden (heute: Volatilitäts-Regime – Schwankungs-Steuerung, VIXY-Ampel, Umkehr-Filter)
+
+### 13.12. – Idee 7: Krypto-Trendfolge auf Tagesbasis (Regel VOR dem Rechnen festgelegt)
+- Werte (fest): BTC und ETH (Alpaca-Tageskerzen, UTC-Tage, 7 Tage/Woche), je 1/2 des Kapitals. Nur lang, freies Geld
+  ohne Zins. Daten gibt es erst ab 2021-01-01 → Entwicklung nur 2021–2022 (ein Boom- und ein Crash-Jahr, nach
+  50 Tagen Anlauf) – das macht jedes Ergebnis weniger belastbar und wird beim Urteil erwähnt.
+- Hauptregel (Zeitreihen-Momentum, Liu/Tsyvinski 2021; gleitende Linien, Detzel u. a. 2021): **einmal pro Woche**
+  am Sonntag-Schluss (UTC) prüfen: Schluss > 50-Tage-Linie → die nächste Woche halten, sonst Bargeld. Ausführung zum
+  nächsten Eröffnungskurs (Montag 00:00 UTC). Wöchentlich statt täglich, damit es wenige Trades gibt.
+- Kosten: 0,25 % Alpaca-Gebühr + 2 bp Spread = 0,27 % je Seite; Test mit doppelten Kosten (0,54 %).
+- Nachbarn: täglich statt wöchentlich prüfen; 20-Tage-Linie; 100-Tage-Linie; 200-Tage-Linie (Anlauf länger,
+  Entwicklung startet dann erst Mitte 2021); Signal „28-Tage-Rendite > 0“ statt Linie; nur BTC.
+- Zeiträume: Entwicklung bis 2022-12-31, Prüfung 2023–2024, Rest 2025–2026. Sharpe für Krypto mit √365 (jeder Tag
+  ist Handelstag), für SPY mit √252. Vergleich: BTC+ETH kaufen und halten (je 1/2) UND SPY halten.
+  Hürde wie immer (SUCHE.md Punkt 6), inkl. ≥ 100 Trades und besser als SPY halten (Sharpe).
