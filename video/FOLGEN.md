@@ -24,6 +24,7 @@
 | 20 | 09.12. | Hook „12 : 0“ (Max 12 Einstiege, Bert 0) + „wieder Aktien über Nacht“. `update` #13 geprüft: 15:32 MSFT-Rest vom 8.12. verkauft à 469,13 (gekauft 470,24) = −3,33 $ ✓, kein „Vortag“-Fehlverkauf mehr ✓, SCHLUSS-Orders pünktlich 21:40 ✓. Max-NVDA-Chart: 3× Ausbruch über die Rauschzone (16:00, 17:00, 18:30), 3× „zurück in der Rauschzone“ = 3 kleine Verluste (−1,62/−2,71/−1,39), „Fehlausbruch“. `bilanz` Max: 9 abgeschlossen (inkl. MSFT-Rest), 1× Plus (TSLA Short 21:30–21:59 +0,53), −23,27 $. **Neuer Fehler ehrlich gezeigt** (`text`): 5 Schluss-Orders 21:40, nur TSLA geschlossen (21:59), AAPL 6 / AMZN 4 / META 1 / MSFT 3 Short über Nacht (Alpaca 22:43 noch 4 Positionen), „Grund noch unklar“. Max-Konto: 21:30 9.980,39 → 22:00 9.924,93 (−55 $ in 30 Min., Markt drehte hoch: SPY 716 → 724,61) – Konto-Szene wegen Länge gestrichen. Markt: SPY ±0 % (724,57 → 724,61, Tief 714,57), MSFT −4,0 %, TSLA −4,3 %, NVDA +2,4 %. Bert: **0 Trades**, `checkliste` QQQ 20:20 Short 4/5 (nur RSI 25 = zu weit gefallen; QQQ danach bis 653,61). 247 Checklisten: 0× 5/5, 41× 4/5 (23× Ausbruch/zu weit, 17× Volumen, 1× RSI). Kurt: 7 Freitagsspiele (BL, 2. BL, La Liga, Serie A, Ligue 1, Primeira Liga, inkl. Tore-Markt), kein Tipp – nur im `stand`. Technik: 0 fehlgeschlagene Läufe, Bert + Max lückenlos. Erste Vertonung ~87 Sek. → 3 Sätze + Konto-Szene aus clips.json entfernt. Prüfwerte ≥ 0,89. 68,2 Sek. | Bert 9.928,81 $ (−0,71 %) · Max 9.939,53 $ (−0,60 %, nachbörslich, 4 Shorts offen) · Kurt 10.500 € (+5,00 %, 0 offen) → Kurt vorne | Morgen früh muss Max 4 Shorts loswerden – und warum klappte die Schluss-Order nicht? |
 | 21 | 10.12. | Hook +23,33 $ = Bert QQQ-Short in 17 Min. (zweitbester Trade nach MSFT +23,96 am 4.12.); Markt SPY 724,61 → 703,47 $ (−2,9 % ggü. Vortag; Chart-Kopf −2,03 % ggü. Eröffnung), QQQ Schluss 632,21. Bert-QQQ-Chart (Linien Stop 648,81 / Ziel 640,57 links): 16:45 Ausbruch unter das 30-Min-Tief 646,60, `checkliste` 5/5 (Volumen 1,5×, RSI 44), Short 4 à 646,39 (Signal 646,06), 17:02 Gewinnziel 640,55 = +23,33 $ (+0,90 %). 402 Checklisten: 2× 5/5 (Trade + QQQ 16:50 „heute schon gehandelt“), 108× 4/5 (99× Ausbruch fehlt, davon 89× „zu weit gelaufen“; 7× Volumen, 2× Trend) → „Bert rennt nicht hinterher“. Max-SPY-Chart (`"bot": "max"`): 16:30 unten aus der Rauschzone (714,58 < 715,64), Short. `text` Max: morgens META + TSLA gekauft (16:00) → 16:30 zurück in der Zone = −18,27 $; 15:31–15:33 4 Shorts vom Vortag eingedeckt (AAPL in 3 Teilen, MSFT in 2) = −12,61 $ (Cliffhanger Folge 20 beantwortet); 21:40 6 SCHLUSS-Orders (AAPL, AMZN, MSFT, NVDA, QQQ, SPY – alle Shorts), **keine ausgeführt** → 6 Shorts über Nacht (im Plus, „nur auf dem Papier“). Max weitere Einstiege: NVDA 2 + SPY 2 Short 16:30, QQQ Short 17:00 → 17:30 −0,77, AMZN 17:30, QQQ + AAPL 18:00, MSFT 19:00. Kurt nur im `stand`: 31 Samstagsspiele (8 Wettbewerbe, inkl. Tore), kein Tipp, knappster PSG +1,9 %. Stand-Satz ohne Max-Prozentzahl (Max-Konto kann sich nachbörslich noch ändern). Alle 8 Sätze Prüfwert ≥ 0,97. 71,3 Sek. | Bert 9.952,14 $ (−0,48 %) · Max 9.993,74 $ (−0,06 %, 22:00, 6 Shorts offen) · Kurt 10.500 € (+5,00 %, 0 offen) → Kurt vorne | Max' 6 Shorts liegen im Plus – hält das bis morgen früh? |
 | 22 | 11.12. | Hook „8 : 0“ (Max 8 Einstiege, Bert 0) + „Max' bester: Meta +10,20 $“ + „nichts über Nacht“. `text` Cliffhanger Folge 21 beantwortet: 6 Vortags-Shorts 15:31–15:34 eingedeckt (9 Teil-Orders), gegenüber Einstieg +51,63 $, aber genau in den ersten Minuten stiegen die Kurse (SPY eingedeckt 706,10/705,47 vs. Vortag-Schluss 703,47) → Max-Konto 10.12. 22:00 9.993,74 → 11.12. 15:35 9.977,70 = −16,04 $. Max-META-Chart (`"bot": "max"`): 16:30 Ausbruch über die Rauschzone (675,13 > 673,38), Kauf 1 à 676,85, SCHLUSS-Order 21:40 **ausgeführt** 21:59 à 687,05 = +10,20 $ (+1,51 %); Max 22:00 0 Positionen ✓. Weitere 7 Trades: 6 im Minus, QQQ +0,57 → neue Trades heute zusammen +1,86 $ (ohne Vortags-Shorts). Max-Konto heute −14,18 $ (ggü. 22:00 gestern). `checkliste` Bert META 16:35 (`knapp`, 4/5: Ausbruch 677,92 > 677,27, Volumen 1,4×, nur RSI 76 zu heiß) – Duell „Vorsicht gegen Vollgas“ an derselben Aktie. Bert: **0 Trades**, 257 Checklisten, 0× 5/5, 59× 4/5 (46× Ausbruch fehlt, meist „zu weit gelaufen“; 5× Volumen, 4× Trend, 3× Ampel, 1× RSI). Markt: SPY 703,47 → 705,35 $ (+0,3 %), Tief 701,87 / Hoch 711,37; META +3,0 % ggü. Eröffnung. `text` Kurt: **erster Notfall-Tipp** – 46 Sonntagsspiele geprüft (8 Ligen), ganzes Wochenende kein Value ab 2 % → Paris SG – Paris FC (Ligue 1, Sa 17:15), Tipp Paris SG, Quote 1,48, faire Chance 69 %, Value +1,9 %, 50 €. Baukasten: Trade-Schild in der letzten Kerze jetzt voll sichtbar (war halb durchsichtig), Verkauf-Schild am oberen Rand links neben den Pfeil (überdeckte „Quelle“). Alle 9 Sätze Prüfwert ≥ 0,91 (erste Vertonung passte). 71,1 Sek. | Bert 9.952,07 $ (−0,48 %) · Max 9.979,56 $ (−0,20 %, 0 offen) · Kurt 10.500 € (+5,00 %, 50 € offen: Notfall-Tipp) → Kurt vorne | Trifft Kurts Notfall-Tipp (Sa 17:15)? Wer gewinnt die Woche? (Rückblick Sa) |
+| 23 | 12.12. (Wochenrückblick Woche 4, Daten Bert/Max 7.–11.12., Kurt bis Lauf So 13.12.; gebaut So 13.12. abends nach Mikas OK) | Hook +33,77 $ = Berts Woche (2 Trades, beide im Plus) vs. „Max: 36 Einstiege, −20,44 $“ – „Vorsicht gegen Vollgas, die erste Woche“. `woche` SPY 7.–11.12. (Chart-Kopf −2,68 % Mo-Eröffnung 724,75 → Fr-Schluss 705,35 $; Fr zu Fr 728,16 → 705,35 = −3,1 %), „fällt fast 3 %“. `text` Berts Woche: Di +10,44 $ Microsoft (Kauf), Do +23,33 $ Nasdaq 100 (Short), sonst kein Trade; 1.398 Checklisten, 3× 5/5; Checkliste für Neue kurz erklärt. `nachrechnung` 7.–11.12. (Bert-1.0-Regeln, `"max": 4` Zeilen): 9 Trades, 3 im Plus, −88,52 $, „grob, keine echten Trades“. `text` Max' erste Woche: Di 7 · Mi 12 · Do 9 · Fr 8 Einstiege, Konto −20,44 $ (−0,20 %), Mi + Do Shorts über Nacht. **`update` #14** („Max räumt selbst auf“: Not-Aus 21:55 schließt alles, erster Einsatz Mo 14.12.). `tipps` Kurt: 123 Spiele ohne Value → Notfall-Tipp Paris SG – Paris FC 2:0 gewonnen, +24 €. Keine `value`-Szene (nächstes Mal 19.12.). Baukasten: `woche` stürzte seit Max-Rauschzone ab (`self.band` fehlte) → behoben; `nachrechnung` kann `"max"` (bei 5 Zeilen überdeckte die Summe den Hinweis). Alle 9 Sätze Prüfwert ≥ 0,92 (erste Vertonung passte). 77,4 Sek. (2,4 Sek. über Ziel, nicht gekürzt). | Bert 9.952,07 $ (−0,48 %) · Max 9.979,56 $ (−0,20 %, 0 offen) · Kurt 10.524 € (+5,24 %, 0 offen) → Kurt vorne | Klappt die Reparatur bei Max? Schafft Bert die dritte Plus-Woche in Folge? |
 
 ## Updates (Übersicht)
 - **Update #1** (18.11.): Bert stellt nach jedem Kauf eine Verkaufsorder zum Börsenschluss.
@@ -147,23 +148,22 @@
   passt jetzt (kaum noch Außenseiter). Nicht wegen 4 Tipps zurückdrehen oder die Grenze senken. Ehrlich weiter zählen;
   frühestens nach ca. 20 abgerechneten Tipps neue Rechnung bewerten (nur mit Mikas OK). Ergebnisse der „alte Rechnung: Tipp“-
   Spiele werden nicht gespeichert → Vergleich alt/neu geht nur per Hand.
-- **Kurt diese Woche:** CL/EL/ECL, Freitagsspiele (Lauf 9.12.: 7), Samstagsspiele (Lauf 10.12.: 31), Sonntagsspiele (Lauf 11.12.: 46)
-  geprüft, kein Value-Tipp → **erster Notfall-Tipp** (Lauf 11.12.): Paris SG – Paris FC, Sa 12.12. 17:15, Quote 1,48, Value +1,9 %, 50 €.
-  Ergebnis in Kurts Lauf So 13.12. (Folge Mo/Wochenrückblick). Kasse 10.500 €, 50 € offen.
-  Seit Lauf 8.12. Update #12 (11 Wettbewerbe + „Über/Unter 2,5 Tore“) – erste Tor-Tipps im Video einfach erklären.
+- **Kurt Woche 7.–13.12.:** 123 Spiele (11 Wettbewerbe) + 30× Tore-Markt, 0 Value-Tipps (bester Benfica +1,96 %) → erster
+  Notfall-Tipp Paris SG – Paris FC 2:0 **gewonnen** (+24 €, in Folge 23). Kasse 10.524 €, 0 offen. Lauf 12.12.: 9 Montagsspiele, kein Tipp.
+  Seit Update #9 fast keine Value-Tipps mehr (seit 3.12. keiner) – ehrlich so zeigen („die Quoten sind fast immer fair“). Grenze
+  NICHT senken ohne Mikas OK (Absprache: neue Rechnung nach ~20 Tipps bewerten). Erste Tor-Tipps im Video einfach erklären.
 - **Kurts +1.000 € am Wochenende 28./29.11. ehrlich einordnen:** 3 von 6 Außenseitern getroffen, nach Kurts eigener (alter,
   wohl zu optimistischer) Rechnung wären ~1,3 Treffer normal gewesen. 7 Tipps sagen nichts über Können. In Folge 12 so gesagt.
   Nicht als Beweis für die alte Rechnung verkaufen. Mi 2.12. spielen Leeds und Brentford (erste Tipps neue Rechnung).
 - **Gegenprobe 7.12. – Achtung, andere Regeln:** Der Probelauf (22:28 UTC) lief schon mit Update #12 (Volumen 1,2×) und
   findet SPY Short 17:00 4 à 721,36 → 21:45 à 720,38 = +3,89 $ (2× 5/5). Echt (alte Regel 1,5×): 0 Trades, 21× 4/5 (19× Volumen).
   Kein Fehler, sondern Regeländerung – in Folge 18 so gezeigt („mit der neuen Regel hätte …, Probelauf“). Ab 8.12. wieder 1:1 vergleichbar.
-- **Gegenprobe 30.11. (erledigt):** Probelauf 0 Trades (0× 5/5, 23× 4/5) = echt 0 Trades ✓.
-- **Gegenprobe 1.12. (erledigt):** Probelauf ebenfalls nur Meta 17:20 → 21:45 (648,46 → 649,28 $, +3,28 $; echt +8,60 $,
-  Unterschied = Ausführungspreise). In den Lücken wurde **kein** Trade verpasst. Nicht im Video (Platz).
-- **Gegenprobe 2.12. (erledigt):** Probelauf 0 Trades (0× 5/5, 8× 4/5) = echt 0 Trades, 8× 4/5 ✓.
-- **Gegenprobe 3.12. (erledigt):** Probelauf 0 Trades (0× 5/5, 13× 4/5) = echt ✓.
-- **Gegenprobe 4.12. (erledigt, in Folge 17):** Probelauf MSFT Short 16:55 → Ziel 19:05 (+22,60 $), QQQ Short 19:35 → Stop 20:10
-  (−5,77 $) = echt (MSFT 19:07 +23,96 $, QQQ 20:14 −5,14 $). Woche 30.11.–4.12.: Probelauf an allen 5 Tagen gleiche Trades.
+- **Gegenproben 30.11.–11.12. (erledigt):** an allen vergleichbaren Tagen gleiche Trades wie im Probelauf (Unterschiede nur
+  Ausführungspreise/Ausstiegsminute); 7.12. Probelauf schon mit Update-#12-Regel (SPY Short +3,89 $, echt 0 Trades). Woche 7.–11.12.:
+  4 von 4 vergleichbaren Tagen gleich.
+- **Nachrechnung Woche 4 (in Folge 23):** Bert-1.0-Regeln 7.–11.12. = 9 Trades, 3 im Plus, −88,52 $
+  (`data/nachrechnung/bert_2026-12-07_bis_2026-12-11.csv`); echt Bert 2.0: 2 Trades, +33,77 $. Bert 2.0 seit 27.11.: 6 Trades, 4 im Plus,
+  +46,79 $ – zu wenig, um etwas zu beweisen (Test über Jahre im Minus).
 - **Nachrechnung Woche 3 (nicht im Video):** Bert-1.0-Regeln 30.11.–4.12. = 10 Trades, 5 im Plus, +2,55 $
   (`data/nachrechnung/bert_2026-11-30_bis_2026-12-04.csv`); echt Bert 2.0: 3 Trades, +27,42 $. 1 Woche = Zufall.
 - **Probelauf an kurzen Börsentagen:** `trockenlauf.py` (Simulator wie Backtest) kennt keine kurzen Tage. Am 27.11. hätte er
@@ -189,18 +189,20 @@
   zeigen. Lösung (z. B. Not-Aus schließt um 21:55 alles, egal ob Order offen) nur mit Mikas OK.
   **10.12.: 4 Vortags-Shorts 15:31–15:33 eingedeckt (−12,61 $) ✓ – aber wieder 0 von 6 Schluss-Orders ausgeführt** (alle Shorts,
   Lauf 22:00:58 noch „offene Positionen: 6“, Not-Aus griff wieder nicht). 2. Tag in Folge → Mika gefragt, ob repariert werden soll
-  (Vorschlag: Not-Aus 21:55 schließt alles, egal ob Schluss-Order offen). **Stand 11.12.: noch keine Antwort/kein OK, Code unverändert.**
+  (Vorschlag: Not-Aus 21:55 schließt alles, egal ob Schluss-Order offen). **→ 13.12. Mikas OK → Update #14 (siehe Updates).**
   **11.12.: 6 Vortags-Shorts 15:31–15:34 eingedeckt (+51,63 $ ggü. Einstieg, Konto −16,04 $ ggü. Vorabend) ✓; einzige SCHLUSS-Order
   (META, **Kauf**) 21:40 → ausgeführt 21:59 ✓, nichts über Nacht.** Bisher: Kauf-Schlussorders klappen; Short-Schlussorders 9.12. 1 von 5
-  (TSLA), 10.12. 0 von 6 → Verdacht Shorts, aber nicht bewiesen. Bleibt offen, bis Mika entscheidet.
+  (TSLA), 10.12. 0 von 6 → Verdacht Shorts, aber nicht bewiesen. Ursache weiter offen; Sicherheitsnetz = Update #14.
   Auffällig (Regel, kein Fehler): „unter Tagesdurchschnitt raus“ + „über Rauschzone rein“ im selben Moment = Verkauf und Neukauf
   gleichzeitig (kostet nur die Spanne). So steht es in der Studie/im Labor – nur mit Mikas OK ändern.
 - Content-Idee „150 Strategien getestet“ ist in Folge 9 in Kurzform gelaufen; eine eigene längere Folge wäre noch möglich.
 - Ab Folge 4: kein „FOLGEN →"-Button und kein „Folgen!" im Sprechertext mehr.
-- Value (Münzwurf-Szene) lief zuletzt in Folge 17 (5.12.) – im übernächsten Wochenrückblick wieder; Linien/Checkliste für
-  Neue im Wochenrückblick Sa 12.12. kurz erklären.
-- Nächster Wochenrückblick Sa 12.12.: Wochenbilanz Bert 2.0 (Woche 3 war +27,42 $), Probelauf-Gegenprobe für jeden Tag.
-  `nachrechnung.py` rechnet die alten Linien-Regeln – höchstens als Vergleich „alte gegen neue Regeln“, sonst Probelauf.
+- Value (Münzwurf-Szene) lief zuletzt in Folge 17 (5.12.) – im nächsten Wochenrückblick Sa 19.12. wieder (Checkliste lief in Folge 23).
+- Nächster Wochenrückblick Sa 19.12.: Woche 5 Bert (Woche 3 +27,42 $, Woche 4 +33,77 $), Max Woche 2 (Woche 1 −20,44 $), Update #14
+  bewerten (Shorts über Nacht?), Probelauf-Gegenprobe. `nachrechnung.py` = alte Linien-Regeln, nur als Vergleich „alt gegen neu“.
+- **Update #14 ab Mo 14.12. prüfen:** in `max_entscheidungen.csv` um 21:55 „Not-Aus: 5 Min. vor Schluss noch offen“ bei jeder Position,
+  deren Schluss-Order nicht ausgeführt wurde; 22:00 Kontostand „offene_positionen“ = 0; kein „FEHLER“. Nächster Morgen: kein
+  „Position vom Vortag übrig“. Zeigen in der Folge Mo/Di.
 
 ## Strategie-Forschung Bert 3.0 (25.11.)
 Ergebnis in `forschung/ERGEBNIS.md`: ~150 Varianten, 2018–2023 entwickelt, 2024–2026 einmal getestet. Keine
