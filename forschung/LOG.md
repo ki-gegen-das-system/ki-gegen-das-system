@@ -72,7 +72,7 @@ Mai 2024 veröffentlicht – typisch: Bekannte Effekte werden danach schwächer 
 Insgesamt geprüfte Varianten: ca. 150 (+ 2 Endtests).
 
 ## Tägliche Suche (ab 08.12.2026, Regeln in forschung/SUCHE.md)
-Versuchs-Zähler: 222 (Stand 12.12.)
+Versuchs-Zähler: 232 (Stand 13.12.)
 STATUS 2026-12-07: Suche eingerichtet – noch nichts Gutes gefunden.
 
 ### 08.12. – Idee 1: Pairs Trading auf Tagesbasis (Regel VOR dem Rechnen festgelegt)
@@ -244,3 +244,19 @@ STATUS 2026-12-12: nichts Gutes gefunden (heute: Volatilitäts-Regime – Schwan
 - Zeiträume: Entwicklung bis 2022-12-31, Prüfung 2023–2024, Rest 2025–2026. Sharpe für Krypto mit √365 (jeder Tag
   ist Handelstag), für SPY mit √252. Vergleich: BTC+ETH kaufen und halten (je 1/2) UND SPY halten.
   Hürde wie immer (SUCHE.md Punkt 6), inkl. ≥ 100 Trades und besser als SPY halten (Sharpe).
+- **Ergebnis Idee 7:** ✗ kein Kandidat. Alle Zahlen ab 20.02.2021 (nach Anlauf), Kosten 0,27 % je Seite drin.
+  Vergleich: BTC+ETH halten Sharpe −0,14 / +1,64 / −0,42 (Einbruch −76 / −36 / −68 %); SPY halten 0,08 / 1,71 / 0,70.
+  - Hauptregel wöchentlich, 50-Tage-Linie: Sharpe −0,06 / +1,06 / +0,54 (−24,7 / +93,5 / +26,9 %, Trades 16 / 21 / 20,
+    Jahre 2021 +23 %, 2022 −39 %, 2023 +57 %, 2024 +23 %, 2025 +24 %, 2026 +3 %; Einbruch −51 / −37 / −35 %).
+    Kosten x2: −0,11 / 0,98 / 0,46. → Entwicklung im Minus, nur 57 Trades, in der Prüfung schlechter als SPY.
+  - Nachbarn: täglich −0,33 / 1,48 / 0,96; 20 Tage 0,17 / 0,78 / −0,12; 100 Tage −0,42 / 0,88 / 0,42; 200 Tage
+    0,27 / 1,00 / −0,16; nur BTC −0,07 / 1,35 / −0,26; **28-Tage-Rendite > 0 (wöchentlich) 1,00 / 1,59 / 0,74**
+    (5 von 6 Jahren im Plus, 2022 −18 %, Kosten x2 0,94 / 1,51 / 0,63; täglich geprüft nur 0,53 / 1,37 / 0,26).
+  - Urteil: Die Hauptregel fällt durch. Die 28-Tage-Variante sieht gut aus, ist aber nur ein Nachbar (wird NICHT
+    nachträglich zur Hauptregel), hat nur 68 Trades (< 100), ist in der Prüfung schwächer als SPY halten (1,59 vs.
+    1,71), Einbrüche bis −39 %, und die Linien-Nachbarn daneben schwanken von −0,42 bis +0,27 → wackelig.
+    Ehrliche Stärke: In allen Varianten war der Absturz 2025–26 deutlich kleiner als beim Halten (−52 % → meist im Plus).
+  Merkposten für „Kombinationen“: Krypto-Trendfilter als Risikobremse für Krypto, aber unbrauchbar als eigene Taktik
+  (zu wenige Trades, Daten erst ab 2021, alles schon angeschaut → nur ein reiner Vorwärtstest wäre noch ehrlich).
+  Versuche: Haupt + x2 + 6 Nachbarn + 2 Diagnosen (28 Tage x2, täglich) = 10 → Zähler 232. Code: forschung/krypto_trend.py.
+STATUS 2026-12-13: nichts Gutes gefunden (heute: Krypto-Trendfolge BTC/ETH auf Tagesbasis)
