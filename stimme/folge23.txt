@@ -1,0 +1,10 @@
+# folge23 – automatisch aus video/folgen/folge23.json erzeugt
+s1|Vorsicht gegen Vollgas, die erste Woche. Bert: zwei Trades, plus dreiunddreißig Dollar siebenundsiebzig. Max: sechsunddreißig Einstiege, minus zwanzig Dollar vierundvierzig.
+s2|Und das in einer schwachen Woche: Der S&P 500 fällt fast drei Prozent.
+s3|Kurz für alle Neuen: Bert handelt nur, wenn alle fünf Punkte seiner Checkliste passen. Bei fast vierzehnhundert Prüfungen kam das nur dreimal vor.
+s4|Und mit seinen alten Regeln? Grob nachgerechnet, keine echten Trades: neun Trades, minus achtundachtzig Dollar.
+s5|Max handelt ständig, aber viele kleine Verluste. Und zweimal lagen Shorts über Nacht, obwohl er das nicht darf.
+s6|Darum Update vierzehn: Ab Montag schließt Max fünf Minuten vor Schluss selbst alles, was noch offen ist.
+s7|Kurt prüft hundertdreiundzwanzig Spiele und findet keine einzige Quote, die besser ist als fair. Also Notfall-Tipp: Paris gewinnt zwei zu null, plus vierundzwanzig Euro.
+s8|Zwischenstand nach Woche vier: Kurt gut fünf Prozent im Plus, Max und Bert knapp unter null.
+s9|Klappt die Reparatur bei Max? Und schafft Bert die dritte Plus-Woche in Folge?

@@ -38,7 +38,8 @@ Szenen-Typen (Feld "typ"):
    Linie, Beschriftung rechts (oder links). "pfeile": false = keine Trade-Pfeile, "trockenlauf" = Pfeile aus
    dem Probelauf (data/trockenlauf/, Hinweis PROBELAUF). Pfeile: KAUF/EINDECKEN grün unten, VERKAUF/SHORT rot oben)
   (trades: optional auch "symbol", "aktionen": ["KAUF", "VERKAUF"], "ergebnis": "summe")
-  nachrechnung – „Was wäre, wenn …?":   "von", "bis", optional "titel"
+  nachrechnung – „Was wäre, wenn …?":   "von", "bis", optional "titel", "max" (Zeilen, Standard 5; bei 5 Zeilen
+            überdeckt die Summe den Hinweis „keine echten Trades“ -> 4 nehmen)
             (liest data/nachrechnung/bert_<von>_bis_<bis>.csv aus nachrechnung.py – KEINE echten Trades)
 Jede Szene hat "sprecher": [Satz, ...]. Ein Satz ist entweder Text (Zahlen als Wörter!) oder
 {"sag": "gesprochen, Zahlen als Wörter", "zeig": "Untertitel, Zahlen als Ziffern"}.
@@ -1054,6 +1055,7 @@ class Woche(Chart):
             self.e9 += d["ema9"]
             self.e21 += d["ema21"]
         self.trades = []
+        self.band, self.vwap = [], None   # Wochen-Chart: keine Rauschzone, kein Tagesdurchschnitt (seit Max nötig)
         lo = min([x[3] for x in self.k] + self.e9 + self.e21)
         hi = max([x[2] for x in self.k] + self.e9 + self.e21)
         pad = (hi - lo) * 0.08
@@ -1108,7 +1110,7 @@ class Nachrechnung(Scene):
         appear(img, titel, fit(titel, BLACK, 64, 940), WHITE, 440, f, 0.0)
         sub = f"Nachrechnung mit echten Kursen · {de_date(self.von)[:6]}–{de_date(self.bis)}"
         appear(img, sub, fit(sub, SEMI, 30, 940), GREY, 500, f, 0.03, SEMI)
-        y, shown = 600, self.rows[:5]
+        y, shown = 600, self.rows[:int(self.s.get("max", 5))]   # "max": weniger Zeilen, Summe zählt trotzdem alle
         for i, r in enumerate(shown):
             a = ease_out(prog(f, 0.10 + i * 0.10, 0.08))
             g = float(r["gewinn_usd"])
