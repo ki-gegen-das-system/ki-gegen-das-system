@@ -276,3 +276,23 @@ STATUS 2026-12-13: nichts Gutes gefunden (heute: Krypto-Trendfolge BTC/ETH auf T
   ist die einfache Summe irreführend. Vergleich: SPY halten (Sharpe). Hürde wie immer (SUCHE.md Punkt 6).
 - Risiko ehrlich: 3x-ETFs können an einem Tag −30 % und mehr verlieren (Filter greift erst am nächsten Morgen),
   dazu Verlust durch täglichen Neuausgleich in Seitwärtsphasen.
+- **Ergebnis Idee 8:** ✗ kein Kandidat. Werte ab 30.12.2016 (nach Anlauf), Kosten drin, Konto mit Zinseszins.
+  Plausibel: TQQQ/UPRO bewegen sich mit Faktor 2,95 / 2,96 zum Basiswert; Splits (TQQQ 5×, UPRO 2×) herausgerechnet.
+  Vergleich SPY halten: Sharpe 0,58 / 1,71 / 0,70 (Einbruch −32 / −10 / −20 %).
+  Gegenproben: TQQQ+UPRO stur halten 0,60 / 1,61 / 0,50 (Einbruch −77 / −36 / −55 %, 2022 −73 %);
+  derselbe Filter ungehebelt auf QQQ+SPY 0,80 / 1,53 / 0,60 (Einbruch −21 / −13 / −11 %).
+  - Hauptregel (Basiswert > 200-Tage-Linie, täglich): Sharpe **0,79 / 1,28 / 0,39**, Endwert +360 / +155 / +15 %,
+    Trades 31 / 10 / 7 (= 48), Jahre 2017 +93, 2018 −9, 2019 +46, 2020 +62, 2021 +86, 2022 −40, 2023 +55, 2024 +65,
+    2025 +26, 2026 −8 %; größter Einbruch −55 / −36 / −33 %. Kosten x2 praktisch gleich (0,79 / 1,28 / 0,39).
+  - Nachbarn: 150 Tage 0,80 / 1,30 / 0,55; 250 Tage 0,64 / 1,29 / 0,15; nur freitags 0,79 / 1,22 / 0,40;
+    Signal am 3x-ETF selbst 0,90 / 1,12 / 0,42; Puffer ±2 % 0,77 / 1,29 / 0,21; nur TQQQ 0,88 / 1,39 / 0,41
+    (Einbruch −58 %); nur UPRO 0,59 / 1,06 / 0,38.
+  - Urteil: Entwicklung knapp unter 0,8, nur 48 Trades (< 100), nur 4 von 6 vollen Jahren im Plus, und in Prüfung
+    (1,28 vs. 1,71) und Rest (0,39 vs. 0,70) klar SCHLECHTER als SPY halten. Der Hebel macht die Endwerte groß, aber
+    nicht den Sharpe: Rendite und Risiko wachsen gleich mit, dazu Hebel-Verlust in Seitwärtsphasen. Der Filter senkt
+    den Einbruch (−77 → −55 %), schützt aber nicht vor schnellen Stürzen (2022 −40 %, Aug. 2024 / 2025 je ≈ −35 %).
+    Für den Kanal: „3x-ETF mit 200-Tage-Linie“ ist ein beliebter Internet-Tipp – in diesen Daten nicht besser als
+    einfach SPY halten, nur wilder.
+  Merkposten für „Kombinationen“: nichts Brauchbares (der Filter ist nur eine Risikobremse, wie bei Idee 4/6).
+  Versuche: Haupt + x2 + 7 Nachbarn + 2 Gegenproben = 11 → Zähler 243. Code: forschung/hebel.py.
+STATUS 2026-12-14: nichts Gutes gefunden (heute: gehebelte ETFs TQQQ/UPRO mit 200-Tage-Linie)

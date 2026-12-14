@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis.
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie.
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -49,8 +49,14 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 - [x] (11.12. ✗, Über Nacht Sharpe 0,34/1,01, Kosten x2 −0,05; ohne Wochenende 0,56/1,10 = wie SPY) Über Nacht halten vs. tagsüber (Kombination mit Signalen), Montags-/Freitags-Effekt
 - [x] (12.12. ✗, Schwankungs-Steuerung 0,64/1,70 = wie SPY; VIXY-Ampel 0,48/1,29; Umkehr-Filter 0,01/0,98) Volatilitäts-Regime (VIXY/Schwankung) als Filter für bekannte Effekte
 - [x] (13.12. ✗, wöchentl. 50-Tage-Linie Sharpe −0,06/1,06; Nachbar 28-Tage 1,00/1,59 aber < 100 Trades, < SPY) Krypto auf Tagesbasis (Trendfolge mit wenigen Trades – die Gebühr zählt dann weniger)
-- [ ] Gehebelte ETFs mit Trendfilter (TQQQ/UPRO nur über 200-Tage-Linie) – Risiko ehrlich zeigen
+- [x] (14.12. ✗, Sharpe 0,79/1,28/0,39 – nur 48 Trades, schlechter als SPY) Gehebelte ETFs mit Trendfilter (TQQQ/UPRO nur über 200-Tage-Linie) – Risiko ehrlich zeigen
 - [ ] Kombinationen von Kandidaten (Portfolio aus unkorrelierten schwachen Effekten)
+- [ ] (neu 14.12.) Doppel-Momentum nach Antonacci (SPY vs. EFA vs. IEF, monatlich, 12 Monate) – Unterschied zu Idee 4:
+      Wechsel in Anleihen statt Bargeld, nur 1 Wert gleichzeitig
+- [ ] (neu 14.12.) Wochen-Umkehr im Querschnitt der ~90 großen Aktien (Verlierer der Woche kaufen, 1 Woche halten) –
+      Achtung: Aktienliste ist von 2026 → Überlebens-Verzerrung, Ergebnis wird zu gut; ehrlich erwähnen
+- [ ] (neu 14.12.) Volatilitäts-Prämie: VIXY leer verkaufen nur, wenn VIXY unter seiner 50-Tage-Linie (Contango);
+      Leihgebühr vorsichtig mit 5 %/Jahr ansetzen, Absturz-Risiko (Feb. 2018, März 2020) ehrlich zeigen
 
 ## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
 1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
@@ -65,4 +71,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 13.12.2026: **232**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 14.12.2026: **243**. Weiter zählen im Abschnitt „Tägliche Suche“.
