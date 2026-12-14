@@ -1,0 +1,7 @@
+zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
+2026-12-14 16:40,MSFT,Short,6,436.94,,
+2026-12-14 16:50,AAPL,Short,8,337.40,,
+2026-12-14 17:25,AAPL,Eindecken,8,335.94,11.69,0.43
+2026-12-14 17:40,SPY,Short,4,706.47,,
+2026-12-14 17:45,MSFT,Eindecken,6,434.50,14.65,0.56
+2026-12-14 17:45,SPY,Eindecken,4,703.78,10.74,0.38

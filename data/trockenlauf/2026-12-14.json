@@ -1,0 +1,53 @@
+{
+ "datum": "2026-12-14",
+ "vollstaendig": true,
+ "stand_kerze_ny": "15:55",
+ "hinweis": "PROBELAUF – keine echten Trades. So hätte Bert 2.0 nach seinen Regeln (strategie.py) mit den echten Kursen gehandelt. Simulator wie im Backtest (backtest.py), 0,02 % Kursabweichung je Kauf/Verkauf.",
+ "trades": [
+  {
+   "tag": "2026-12-14",
+   "symbol": "AAPL",
+   "seite": "short",
+   "ein": "10:50",
+   "aus": "11:25",
+   "einstieg": 337.4,
+   "ausstieg": 335.94,
+   "stueck": 8,
+   "gewinn": 11.69,
+   "grund": "Gewinnziel",
+   "ein_berlin": "2026-12-14 16:50",
+   "aus_berlin": "2026-12-14 17:25"
+  },
+  {
+   "tag": "2026-12-14",
+   "symbol": "MSFT",
+   "seite": "short",
+   "ein": "10:40",
+   "aus": "11:45",
+   "einstieg": 436.94,
+   "ausstieg": 434.5,
+   "stueck": 6,
+   "gewinn": 14.65,
+   "grund": "Gewinnziel",
+   "ein_berlin": "2026-12-14 16:40",
+   "aus_berlin": "2026-12-14 17:45"
+  },
+  {
+   "tag": "2026-12-14",
+   "symbol": "SPY",
+   "seite": "short",
+   "ein": "11:40",
+   "aus": "11:45",
+   "einstieg": 706.47,
+   "ausstieg": 703.78,
+   "stueck": 4,
+   "gewinn": 10.74,
+   "grund": "Gewinnziel",
+   "ein_berlin": "2026-12-14 17:40",
+   "aus_berlin": "2026-12-14 17:45"
+  }
+ ],
+ "summe_usd": 37.08,
+ "checklisten_erfuellt": 11,
+ "checklisten_knapp": 91
+}
