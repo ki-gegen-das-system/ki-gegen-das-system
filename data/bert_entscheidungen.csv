@@ -95,3 +95,8 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-14 16:40,MSFT,SCHUTZ,"Stop 438,35 · Ziel 434,56 · Risiko 8 $",437.09
 2026-12-14 16:50,AAPL,SHORT,Checkliste 5/5 · 8 Stück · Ausbruch nach unten,337.49
 2026-12-14 16:50,AAPL,SCHUTZ,"Stop 338,25 · Ziel 335,96 · Risiko 6 $",337.49
+2026-12-14 17:29,AAPL,EINDECKEN,"Gewinnziel bei 335,83 (+11,44 $)",335.83
+2026-12-14 17:40,SPY,SHORT,Checkliste 5/5 · 4 Stück · Ausbruch nach unten,706.73
+2026-12-14 17:40,SPY,SCHUTZ,"Stop 708,14 · Ziel 703,90 · Risiko 6 $",706.73
+2026-12-14 17:46,MSFT,EINDECKEN,"Gewinnziel bei 434,48 (+15,53 $)",434.48
+2026-12-14 17:47,SPY,EINDECKEN,"Gewinnziel bei 703,84 (+11,28 $)",703.84

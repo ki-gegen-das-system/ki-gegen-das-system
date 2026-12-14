@@ -47,3 +47,8 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-10 16:45,QQQ,Short,4,646.39,,
 2026-12-10 17:02,QQQ,Eindecken,4,640.55,23.33,0.90
 2026-12-14 16:40,MSFT,Short,6,437.07,,
+2026-12-14 16:50,AAPL,Short,8,337.26,,
+2026-12-14 17:29,AAPL,Eindecken,8,335.83,11.44,0.42
+2026-12-14 17:40,SPY,Short,4,706.66,,
+2026-12-14 17:46,MSFT,Eindecken,6,434.48,15.53,0.59
+2026-12-14 17:47,SPY,Eindecken,4,703.84,11.28,0.40
