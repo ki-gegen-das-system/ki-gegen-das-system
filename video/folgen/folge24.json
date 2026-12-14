@@ -1,0 +1,123 @@
+{
+ "folge": 24,
+ "titel": "TAG 18 · 14.12.",
+ "datum": "2026-12-14",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+38,25 $",
+   "farbe": "gruen",
+   "zeilen": [
+    "Bert: 3 Shorts, 3× Gewinnziel.",
+    "Sein bester Tag seit dem Start.",
+    "Max: +19,42 $."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus achtunddreißig Dollar fünfundzwanzig. Drei Trades, dreimal Gewinnziel. Berts bester Tag seit dem Start.",
+     "zeig": "+38,25 $. 3 Trades, 3-mal Gewinnziel. Berts bester Tag seit dem Start."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "MSFT",
+   "linien": [
+    {
+     "preis": 438.35,
+     "text": "Stop 438,35"
+    },
+    {
+     "preis": 434.56,
+     "text": "Ziel 434,56",
+     "links": true
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Der Markt fällt heute. Um sechzehn Uhr vierzig bricht Microsoft unter das Tief der ersten halben Stunde.",
+     "zeig": "Der Markt fällt heute. Um 16:40 Uhr bricht Microsoft unter das Tief der ersten halben Stunde."
+    },
+    {
+     "sag": "Bert setzt auf fallende Kurse. Eine Stunde später: Gewinnziel. Plus fünfzehn Dollar dreiundfünfzig.",
+     "zeig": "Bert setzt auf fallende Kurse. Eine Stunde später: Gewinnziel. +15,53 $."
+    }
+   ]
+  },
+  {
+   "typ": "bilanz",
+   "sprecher": [
+    {
+     "sag": "Dazu Apple und der S&P fünfhundert. Auch beide am Gewinnziel.",
+     "zeig": "Dazu Apple und der S&P 500. Auch beide am Gewinnziel."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "META",
+   "bot": "max",
+   "sprecher": [
+    {
+     "sag": "Und Max? Um sechzehn Uhr dreißig fällt Meta unten aus der Rauschzone. Max shortet und bleibt bis kurz vor Schluss drin.",
+     "zeig": "Und Max? Um 16:30 Uhr fällt Meta unten aus der Rauschzone. Max shortet und bleibt bis kurz vor Schluss drin."
+    },
+    {
+     "sag": "Plus zwanzig Dollar einundneunzig. Sein größter Gewinn mit einem Trade.",
+     "zeig": "+20,91 $. Sein größter Gewinn mit einem Trade."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "Max: Update #14 im Test",
+   "titel_farbe": "orange",
+   "zeilen": [
+    "21:55 Uhr: Not-Aus, 4 Positionen offen",
+    "alle 4 sofort geschlossen",
+    {
+     "text": "22:00 Uhr: nichts über Nacht ✓",
+     "farbe": "gruen"
+    },
+    {
+     "text": "Apple: Alpaca zu langsam → FEHLER im Logbuch",
+     "farbe": "gelb"
+    },
+    "kurz danach trotzdem zu",
+    {
+     "text": "Max heute: 18 Trades, 7 im Plus, +19,42 $",
+     "farbe": "gruen"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Fünf Minuten vor Schluss räumt Max jetzt selbst auf. Das ist Update vierzehn. Ergebnis: nichts liegt über Nacht.",
+     "zeig": "5 Minuten vor Schluss räumt Max jetzt selbst auf. Das ist Update #14. Ergebnis: nichts liegt über Nacht."
+    },
+    {
+     "sag": "Ehrlich: Bei Apple war Alpaca zu langsam, im Logbuch steht ein Fehler. Kurz danach war Apple trotzdem zu.",
+     "zeig": "Ehrlich: Bei Apple war Alpaca zu langsam, im Logbuch steht ein FEHLER. Kurz danach war Apple trotzdem zu."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "sprecher": [
+    {
+     "sag": "Kurt führt weiter mit plus fünf Prozent. Max fehlt nur noch ein Dollar bis zur Null, Bert knapp zehn.",
+     "zeig": "Kurt führt weiter mit +5 %. Max fehlt nur noch 1 $ bis zur Null, Bert knapp 10."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Max: −1,18 $ · Bert: −9,68 $",
+    "Wer ist zuerst über 10.000?"
+   ],
+   "sprecher": [
+    "Wer von den beiden schafft es zuerst über zehntausend Dollar?"
+   ]
+  }
+ ]
+}

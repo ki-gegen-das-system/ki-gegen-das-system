@@ -1,0 +1,11 @@
+# folge24 – automatisch aus video/folgen/folge24.json erzeugt
+s1|Plus achtunddreißig Dollar fünfundzwanzig. Drei Trades, dreimal Gewinnziel. Berts bester Tag seit dem Start.
+s2|Der Markt fällt heute. Um sechzehn Uhr vierzig bricht Microsoft unter das Tief der ersten halben Stunde.
+s2|Bert setzt auf fallende Kurse. Eine Stunde später: Gewinnziel. Plus fünfzehn Dollar dreiundfünfzig.
+s3|Dazu Apple und der S&P fünfhundert. Auch beide am Gewinnziel.
+s4|Und Max? Um sechzehn Uhr dreißig fällt Meta unten aus der Rauschzone. Max shortet und bleibt bis kurz vor Schluss drin.
+s4|Plus zwanzig Dollar einundneunzig. Sein größter Gewinn mit einem Trade.
+s5|Fünf Minuten vor Schluss räumt Max jetzt selbst auf. Das ist Update vierzehn. Ergebnis: nichts liegt über Nacht.
+s5|Ehrlich: Bei Apple war Alpaca zu langsam, im Logbuch steht ein Fehler. Kurz danach war Apple trotzdem zu.
+s6|Kurt führt weiter mit plus fünf Prozent. Max fehlt nur noch ein Dollar bis zur Null, Bert knapp zehn.
+s7|Wer von den beiden schafft es zuerst über zehntausend Dollar?
