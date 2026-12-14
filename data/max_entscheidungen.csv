@@ -99,3 +99,15 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-14 17:30,TSLA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 363,85, Grenze 362,38 · 1 Stück · Hebel 0.4x",363.85
 2026-12-14 18:00,TSLA,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 362,75 | Zone 344,05–362,46, Ø 365,15",362.75
 2026-12-14 18:00,TSLA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 362,75, Grenze 362,46 · 1 Stück · Hebel 0.4x",362.75
+2026-12-14 18:30,SPY,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 699,98, Grenze 702,10 · 2 Stück · Hebel 1.2x",699.98
+2026-12-14 18:30,QQQ,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 635,26, Grenze 636,54 · 2 Stück · Hebel 0.8x",635.26
+2026-12-14 18:30,MSFT,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 432,12, Grenze 434,60 · 3 Stück · Hebel 0.9x",432.12
+2026-12-14 18:30,NVDA,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 125,02, Grenze 125,43 · 2 Stück · Hebel 0.2x",125.02
+2026-12-14 18:30,TSLA,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 362,16 | Zone 344,73–361,76, Ø 364,92",362.16
+2026-12-14 18:30,TSLA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 362,16, Grenze 361,76 · 1 Stück · Hebel 0.4x",362.16
+2026-12-14 19:00,QQQ,EINDECKEN,"zurück in der Rauschzone: Kurs 636,02 | Zone 635,04–647,12, Ø 643,60",636.02
+2026-12-14 19:00,TSLA,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 362,17 | Zone 345,16–361,32, Ø 364,73",362.17
+2026-12-14 19:00,TSLA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 362,17, Grenze 361,32 · 1 Stück · Hebel 0.4x",362.17
+2026-12-14 19:30,SPY,EINDECKEN,"zurück in der Rauschzone: Kurs 701,89 | Zone 701,04–711,82, Ø 706,01",701.89
+2026-12-14 19:30,TSLA,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 363,35 | Zone 344,67–361,83, Ø 364,62",363.35
+2026-12-14 19:30,TSLA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 363,35, Grenze 361,83 · 1 Stück · Hebel 0.4x",363.35
