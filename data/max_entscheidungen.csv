@@ -112,3 +112,14 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-14 19:30,TSLA,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 363,35 | Zone 344,67–361,83, Ø 364,62",363.35
 2026-12-14 19:30,TSLA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 363,35, Grenze 361,83 · 1 Stück · Hebel 0.4x",363.35
 2026-12-14 20:00,NVDA,EINDECKEN,"zurück in der Rauschzone: Kurs 126,01 | Zone 125,20–129,64, Ø 127,18",126.01
+2026-12-14 21:30,TSLA,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 363,90 | Zone 343,69–362,83, Ø 364,90",363.90
+2026-12-14 21:30,TSLA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 363,90, Grenze 362,83 · 1 Stück · Hebel 0.4x",363.90
+2026-12-14 21:40,AAPL,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,331.61
+2026-12-14 21:40,META,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,660.75
+2026-12-14 21:40,MSFT,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,428.57
+2026-12-14 21:40,TSLA,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,364.66
+2026-12-14 21:55,AAPL,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),333.44
+2026-12-14 21:55,AAPL,FEHLER,Not-Aus: Position ließ sich nicht schließen,333.44
+2026-12-14 21:55,META,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),660.30
+2026-12-14 21:55,MSFT,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),428.94
+2026-12-14 21:55,TSLA,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),362.98

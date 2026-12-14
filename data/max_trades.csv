@@ -125,3 +125,9 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-14 19:30,TSLA,Verkauf,1,363.73,1.20,0.33
 2026-12-14 19:30,TSLA,Kauf,1,363.84,,
 2026-12-14 20:00,NVDA,Eindecken,2,126.07,-2.60,-1.04
+2026-12-14 21:30,TSLA,Verkauf,1,363.96,0.12,0.03
+2026-12-14 21:30,TSLA,Kauf,1,363.84,,
+2026-12-14 21:56,AAPL,Eindecken,6,333.24,13.68,0.68
+2026-12-14 21:56,META,Eindecken,1,660.59,20.91,3.07
+2026-12-14 21:56,MSFT,Eindecken,3,428.98,7.98,0.62
+2026-12-14 21:56,TSLA,Verkauf,1,362.84,-1.00,-0.27
