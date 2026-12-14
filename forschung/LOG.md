@@ -260,3 +260,19 @@ STATUS 2026-12-12: nichts Gutes gefunden (heute: Volatilitäts-Regime – Schwan
   (zu wenige Trades, Daten erst ab 2021, alles schon angeschaut → nur ein reiner Vorwärtstest wäre noch ehrlich).
   Versuche: Haupt + x2 + 6 Nachbarn + 2 Diagnosen (28 Tage x2, täglich) = 10 → Zähler 232. Code: forschung/krypto_trend.py.
 STATUS 2026-12-13: nichts Gutes gefunden (heute: Krypto-Trendfolge BTC/ETH auf Tagesbasis)
+
+### 14.12. – Idee 8: Gehebelte ETFs mit Trendfilter (Regel VOR dem Rechnen festgelegt)
+- Werte (fest): TQQQ (3x Nasdaq-100) und UPRO (3x S&P 500), je 1/2 des Kapitals. Nur lang, freies Geld ohne Zins.
+- Hauptregel (Trendfilter auf den Basiswert, Faber 2007 / „Leverage for the Long Run“, Gayed/Bilello 2016):
+  jeden Handelstag am Schlusskurs prüfen: **Basiswert** (QQQ für TQQQ, SPY für UPRO) schließt über seiner
+  200-Tage-Linie → den 3x-ETF halten, sonst Bargeld. Ausführung zum nächsten Eröffnungskurs.
+- Kosten: 1 bp je Seite (liquide ETFs), Test mit 2 bp. Die Verwaltungsgebühr (~0,9 %/Jahr) steckt schon im Kurs.
+- Nachbarn: 150- und 250-Tage-Linie; nur freitags prüfen; Signal am 3x-ETF selbst statt am Basiswert; Puffer ±2 %
+  (rein über 1,02 × Linie, raus unter 0,98 × Linie); nur TQQQ; nur UPRO.
+- Gegenproben (zählen nicht als Kandidat): gleiche Regel ungehebelt auf QQQ/SPY (zeigt, was der Filter allein
+  bringt); TQQQ/UPRO stur halten (zeigt das Risiko ohne Filter).
+- Zeiträume: Entwicklung 2016–2022 (nach 200 Tagen Anlauf), Prüfung 2023–2024, Rest 2025–2026. Kennzahlen: Sharpe
+  (√252) auf Tagesrenditen; dazu Endwert MIT Zinseszins und größter Einbruch auf dem echten Kontostand – bei 3x-Hebel
+  ist die einfache Summe irreführend. Vergleich: SPY halten (Sharpe). Hürde wie immer (SUCHE.md Punkt 6).
+- Risiko ehrlich: 3x-ETFs können an einem Tag −30 % und mehr verlieren (Filter greift erst am nächsten Morgen),
+  dazu Verlust durch täglichen Neuausgleich in Seitwärtsphasen.
