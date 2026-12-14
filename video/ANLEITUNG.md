@@ -4,6 +4,51 @@ Kanal **„KI gegen das System"** – TikTok / Insta Reels / YouTube Shorts. Bes
 programmieren, nutzt nur iPhone/iPad, zeigt sich nicht im Video). Sprache: Deutsch, duzen, locker, kurz.
 Mika will ehrliches, kritisches Feedback.
 
+## ⚠️ TESTWOCHE Di 15.12. – So 20.12.2026 (Update #15, Mikas Entscheidung 14.12.) – geht allem anderen vor
+**Warum:** Die Videos laufen schlecht (Aufrufe von ca. 300 auf ca. 150 gefallen, nichts viral). Mika testet eine letzte Woche
+mit größeren Zahlen und zwei kürzeren Videos pro Tag. Danach entscheidet ER, ob es Bot-Videos weiter gibt (die Bots laufen so
+oder so weiter). Nach dem 20.12. nichts von selbst zurückstellen – erst Mika fragen.
+
+**1. Zehnfacher Einsatz für alle drei Bots (ab 15.12.)**
+- Bert: max. 500 $ Risiko pro Trade, max. 30.000 $ pro Aktie, Tageslimit −1.500 $ (`EINSATZ_FAKTOR` in `bert.py`).
+- Max: zehnfache Stückzahl, höchstens 40.000 $ pro Aktie (`EINSATZ_FAKTOR`, `MAX_PRO_AKTIE` in `max.py`).
+- Kurt: 1.000 € pro Value-Tipp, 500 € beim Notfall-Tipp, 1.000 € pro Darts-Tipp.
+- Startgeld bleibt 10.000 $ / 10.000 €, die Prozent-Rechnung auch → Prozente schwanken jetzt zehnmal so stark.
+  Alte Trades/Tipps bleiben, wie sie waren – **nichts hochrechnen**. Ab 15.12. sind die Beträge echt zehnmal so groß.
+- **Ehrlich sagen:** in den ersten Videos (15./16.12.) deutlich („Ab heute: zehnfacher Einsatz“), danach reicht eine kurze
+  Zeile im Hook oder Untertitel („10× Einsatz seit 15.12.“).
+
+**2. Zwei Videos pro Tag (Mo–Fr) statt einem – je 30–45 Sekunden, eine Geschichte pro Video**
+- **Video A „Trading“** (zuerst, Folge N): nur Bert + Max. `hook` → `chart` (spannendster Trade, `"bot": "max"` für Max)
+  → `bilanz` und/oder `konto` → `stand` mit `"bots": ["bert", "max"]` → `frage`. Kein Kurt.
+- **Video B „Tipps“** (danach, Folge N+1): nur Kurt (Fußball + Darts). `hook` → `tipps` (Ergebnisse, `"sport": "darts"` oder
+  `"fussball"` zum Trennen) → neue Tipps (`kurt` für Fußball-Rechnung, `tipps` mit offenen Darts-Tipps) → `stand` mit
+  `"bots": ["kurt"]` → `frage`. Kein Bert/Max. `value` nur, wenn ein Fußball-Value-Tipp dabei ist.
+- **Hook = Betrag in $ bzw. €, nicht in Prozent** (z. B. `"gross": "+380 $"` oder `"−1.000 €"`) in den ersten 2 Sekunden.
+  **Prozente nur am Ende** in der `stand`-Szene als Zusammenfassung.
+- **Hook ohne Vorwissen verständlich:** wer Bert nicht kennt, muss sofort kapieren, worum es geht. Also nicht „Bert shortet QQQ“,
+  sondern z. B. „Eine KI handelt Aktien mit Spielgeld. Heute: plus dreihundertachtzig Dollar.“ Keine Bezüge auf frühere
+  Folgen im Hook.
+- Titel z. B. „TRADING · 15.12.“ und „TIPPS · 15.12.“. Beide Folgen bekommen fortlaufende Nummern (Stimme: `stimme/folgeN.txt`
+  und `stimme/folgeN+1.txt` können zusammen gepusht werden).
+- Ist in einem Bereich gar nichts passiert (z. B. Börse zu, keine Tipps entschieden und keine neuen): trotzdem ein kurzes,
+  ehrliches Video – oder Mika sagen, dass es heute nur eins gibt, und warum.
+- Samstag (Wochenrückblick) bleibt ein Video, aber auch dort: Hook in $/€, Prozente am Ende.
+
+**3. Darts-WM-Tipps (nur Spielgeld) – trägt Claude bei der täglichen Folge selbst ein**
+- Kurts Quoten-API (the-odds-api.com) hat kein Darts → dafür gibt es `darts.py` (gleiche Kasse wie Kurt, `data/kurt_*`).
+- **Zuerst auswerten:** `python3 darts.py liste`. Für jedes beendete Spiel das echte Ergebnis per Websuche prüfen (zwei
+  Quellen) → `python3 darts.py ergebnis --id darts-JJJJMMTT-N --sieger "Name" --ergebnis "3:1"`.
+- **Dann neue Tipps** für den nächsten Spieltag (freitags auch für Samstag und Sonntag – es gibt am Wochenende keine tägliche
+  Folge): Spielplan der PDC-WM und echte Quoten per Websuche (Weihnachtspause beachten). Höchstens 2 Tipps pro Spieltag, nur
+  „wer gewinnt das Spiel“, Quote 1,50–3,00, nur Spiele, die noch nicht angefangen haben:
+  `python3 darts.py tipp --spieler "A" --gegner "B" --tipp "A" --quote 1.72 --anstoss "JJJJ-MM-TT HH:MM" --grund "…" --quelle "…"`
+  (Anstoß in deutscher Zeit). Grund = ein Satz mit echten Daten (z. B. Average, Ranking, Ergebnis der letzten Runde).
+  **Nur Quoten, die du wirklich gesehen hast – nie schätzen.** Keine verlässliche Quote gefunden → kein Tipp, ehrlich sagen.
+- Danach `data/kurt_*` committen und pushen (vorher `git pull --rebase`).
+- **Im Video:** „Darts-Tipp von Claude – ohne Kurts Value-Rechnung, tausend Euro Spielgeld.“ Keine Anbieter, keine Quellen-Namen
+  von Wettseiten, Wort „Tipp“ statt „Wette“, Hashtags nie `#wetten`/`#sportwetten` (gilt weiter alles aus den Regeln unten).
+
 ## Die Serie
 - **Börsen-Bert** (blau, `bert.py`): Daytrading mit US-Aktien auf Alpaca-Demokonto, 10.000 $ Spielgeld
   (das Demokonto hat 100.000 $, Bert nutzt nur 10.000 $ – im Video immer 10.000 sagen).
@@ -22,7 +67,8 @@ Mika will ehrliches, kritisches Feedback.
   5. **RSI** (Überhitzung) unter 70 (Short: über 30) – nicht hinterherrennen, wenn es schon zu weit gelaufen ist.
   Dann sofort mit **Stop-Loss** (unter dem 30-Min-Tief, max. 1 ATR entfernt) und **Gewinnziel** (2× so weit wie
   der Stop) – beide liegen als echte Orders bei Alpaca. Max. 50 $ Risiko pro Trade, max. 3.000 $ pro Aktie,
-  1 Trade pro Aktie und Tag, max. 3 gleichzeitig, **Tageslimit −150 $** (dann Schluss für den Tag),
+  1 Trade pro Aktie und Tag, max. 3 gleichzeitig, **Tageslimit −150 $** (dann Schluss für den Tag)
+  – **seit Update #15 (15.12.) alles ×10: 500 $ Risiko, 30.000 $ pro Aktie, Tageslimit −1.500 $**,
   neue Trades 16:05–20:30 Uhr, **21:45 Uhr alles schließen** (an kurzen Tagen 15 Min. vor Schluss).
   **Für Zuschauer einfach erklären:**
   - *Short:* Bert leiht sich die Aktie, verkauft sie sofort und kauft sie später zurück („Eindecken“).
@@ -58,8 +104,8 @@ Mika will ehrliches, kritisches Feedback.
   Primeira Liga** = 11 Wettbewerbe. **Neu (Update #12): „Über/Unter 2,5 Tore“** in den 5 Top-Ligen (Bundesliga,
   Premier League, La Liga, Serie A, Ligue 1) – gleiche Rechnung (faire Chance, Value), Tipp heißt dann
   „Über 2,5 Tore“ bzw. „Unter 2,5 Tore“ (Spalte `markt` = „Tore“, sonst „1X2“). Für Zuschauer: „Fallen in dem Spiel
-  mindestens 3 Tore – ja oder nein?“ 100 € pro Tipp ab **+2 % Value**, Quoten über 6,00 sind ihm zu riskant.
-  **Notfall-Tipp**: Hat er bis Freitag fürs ganze Wochenende keinen Tipp, tippt er sein bestes Spiel mit 50 €.
+  mindestens 3 Tore – ja oder nein?“ 100 € (seit Update #15 am 15.12.: 1.000 €) pro Tipp ab **+2 % Value**, Quoten über 6,00 sind ihm zu riskant.
+  **Notfall-Tipp**: Hat er bis Freitag fürs ganze Wochenende keinen Tipp, tippt er sein bestes Spiel mit 50 € (seit 15.12.: 500 €).
   **Value einfach erklärt** (für Zuschauer immer so): Münzwurf – Chance 50 %, faire Quote 2,00.
   Bietet jemand 2,04, bekommt man im Schnitt 102 € pro 100 € → +2 % Value. Nur im Durchschnitt, einzelne
   Tipps können verloren gehen.
@@ -104,6 +150,7 @@ Kandidat <Name> – läuft jetzt im Vorwärtstest.“ Mehr nicht. Nicht ins Vide
 5. Keine Werbung für Glücksspiel: keine Wettanbieter, keine Links, kein „wett mit", Wort „Tipp" statt „Wette".
 6. „Mit KI gebaut" sagen, nicht „KI-Bots" (es sind Regel-Bots).
 7. 45–75 Sek., Hook mit der stärksten echten Zahl in den ersten 2 Sek., Cliffhanger-Frage am Ende.
+   **In der Testwoche 15.–20.12.: 30–45 Sek. pro Video, Hook in $/€, Prozente nur am Ende (siehe ganz oben).**
 8. **Kein „Folgen"-Aufruf** – weder im Bild noch im Sprechertext (Mikas Wunsch).
 9. Kein Konto-Screenshot von Alpaca (zeigt 100.000 $ und verwirrt) – Mikas Entscheidung.
 10. **Backtests: echt oder gar nicht.** Mika hat entschieden, den Backtest vom 25.11. NICHT zu zeigen (er war für

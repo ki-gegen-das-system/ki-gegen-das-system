@@ -16,9 +16,11 @@ Eredivisie, Primeira Liga und „Über/Unter 2,5 Tore“ in den 5 Top-Ligen):
   Jetzt zieht er ihn ungleich ab ("Power-Methode", siehe faire_chancen()).
 - "Value" = wie viel besser eine Quote ist als fair.
   Beispiel Münzwurf: Chance 50 %, faire Quote 2,00. Quote 2,04 -> im Schnitt 102 € pro 100 € -> +2 % Value.
-- Ab +2 % Value tippt Kurt mit 100 €. Quoten über 6,00 sind ihm zu riskant.
+- Ab +2 % Value tippt Kurt mit 1.000 € (bis 14.12.: 100 €). Quoten über 6,00 sind ihm zu riskant.
+- Update #15: Darts-WM-Tipps kommen dazu – von Claude per darts.py eingetragen (die Quoten-API hat
+  kein Darts), gleiche Kasse, 1.000 € pro Tipp. kurt.py wertet sie NICHT aus (macht darts.py).
 - Notfall-Tipp: Hat Kurt bis Freitag für das ganze Wochenende keinen einzigen Tipp,
-  tippt er sein bestes Spiel mit nur 50 € – und sagt das offen.
+  tippt er sein bestes Spiel mit nur 500 € (bis 14.12.: 50 €) – und sagt das offen.
 - Startgeld: 10.000 €.
 
 Läuft automatisch über GitHub Actions (.github/workflows/kurt.yml), 1x pro Tag.
@@ -41,8 +43,9 @@ except Exception:  # pragma: no cover
 
 # ---------------------------------------------------------------- Einstellungen
 START_BANKROLL = 10_000.0        # Startgeld in Euro
-STAKE = 100.0                    # Einsatz pro Value-Tipp
-STAKE_NOTFALL = 50.0             # Einsatz für den Notfall-Tipp
+# Update #15 (Mikas Entscheidung vom 14.12.2026, Testwoche bis 20.12.): 10-facher Einsatz (vorher 100 € / 50 €)
+STAKE = 1000.0                   # Einsatz pro Value-Tipp
+STAKE_NOTFALL = 500.0            # Einsatz für den Notfall-Tipp
 MIN_VALUE = 1.02                 # Quote muss mind. 2 % besser als fair sein
 MAX_ODDS = 6.0                   # keine wilden Außenseiter-Tipps
 MIN_BOOKMAKERS = 5               # mind. 5 Anbieter für eine faire Einschätzung
@@ -174,8 +177,8 @@ def tip_label(name):
 
 # ---------------------------------------------------------------- Tipps auswerten
 def settle(state, bets, now):
-    due = [b for b in bets if b["status"] == "offen"
-           and parse_ts(b["anstoss"]) + timedelta(hours=2) < now]
+    due = [b for b in bets if b["status"] == "offen" and not b["liga_key"].startswith("darts")
+           and parse_ts(b["anstoss"]) + timedelta(hours=2) < now]   # Darts wertet darts.py aus
     if not due:
         print("Keine Tipps zum Auswerten.")
         return
@@ -428,7 +431,7 @@ def notfall_tipp(state, bets, now):
     def in_win(iso):
         k = parse_ts(iso).astimezone(BERLIN)
         return start <= k < end
-    if any(in_win(b["anstoss"]) for b in bets):
+    if any(in_win(b["anstoss"]) for b in bets if not b["liga_key"].startswith("darts")):   # Darts zählt nicht
         state["notfall_wochenenden"].append(wk)  # es gibt schon Tipps -> kein Notfall nötig
         return
     cands = [(cid, c) for cid, c in state["kandidaten"].items()
@@ -444,7 +447,7 @@ def notfall_tipp(state, bets, now):
     add_bet(state, bets, ev_like, c["liga_key"], c["liga"], tup, STAKE_NOTFALL, "Notfall", now)
     match = f"{c['heim']} – {c['gast']}"
     why = (f"Notfall-Tipp: am ganzen Wochenende kein Value ab 2 %. Bestes Spiel: Quote {c['quote']:.2f}, "
-           f"faire Chance {c['fair'] * 100:.0f} %, Value {(c['value'] - 1) * 100:+.1f} %, nur 50 € Einsatz")
+           f"faire Chance {c['fair'] * 100:.0f} %, Value {(c['value'] - 1) * 100:+.1f} %, nur {STAKE_NOTFALL:.0f} € Einsatz")
     append_csv(LOG_FILE, LOG_HEADER, [local(now), c["liga"], match, local(parse_ts(c["anstoss"])),
                                       f"NOTFALL-TIPP: {tip_label(c['tipp'])}", why])
     print(f"{match}: NOTFALL-TIPP {tip_label(c['tipp'])} – {why}")

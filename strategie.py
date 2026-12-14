@@ -167,8 +167,9 @@ def signal(b, spy, shorts=True):
     return None, [("seite", False, "long")] + p_l
 
 
-def plan(side, entry, b):
-    """Stop, Ziel, Risiko pro Aktie und Stückzahl für einen Einstieg zum Preis entry."""
+def plan(side, entry, b, faktor=1):
+    """Stop, Ziel, Risiko pro Aktie und Stückzahl für einen Einstieg zum Preis entry.
+    faktor: Einsatz-Faktor (Update #15: live 10, Backtest bleibt 1)."""
     atr = b["atr"]
     if side == "long":
         stop = max(b["or_lo"], entry - V2["atr_stop"] * atr)
@@ -178,5 +179,5 @@ def plan(side, entry, b):
         stop = min(b["or_hi"], entry + V2["atr_stop"] * atr)
         risk = max(stop - entry, 0.002 * entry)
         stop, target = entry + risk, entry - V2["reward"] * risk
-    qty = math.floor(min(V2["risk_usd"] / risk, V2["max_pos_usd"] / entry))
+    qty = math.floor(min(V2["risk_usd"] * faktor / risk, V2["max_pos_usd"] * faktor / entry))
     return stop, target, risk, qty

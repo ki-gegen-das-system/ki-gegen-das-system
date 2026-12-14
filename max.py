@@ -171,9 +171,17 @@ def entscheiden(pos, L, darf_einsteigen=True):
     return raus, neu, grund
 
 
+# Update #15 (Mikas Entscheidung vom 14.12.2026, Testwoche bis 20.12.): 10-facher Einsatz.
+# Startgeld (10.000 $) und Prozent-Rechnung bleiben. Deckel 40.000 $ pro Aktie (8 × 40.000 = 320.000 $),
+# damit das Demokonto (100.000 $, 4-fache Kaufkraft am Tag) die Orders noch annimmt.
+EINSATZ_FAKTOR = 10
+MAX_PRO_AKTIE = 40_000.0
+
+
 def stueck(L):
     """Ganze Aktien (Shorts gehen nur ganz), gerundet: so nah wie möglich an der Größe aus dem Backtest."""
-    return int(round(BUDGET * L["hebel"] / len(SYMBOLS) / L["kurs"]))
+    dollar = min(BUDGET * EINSATZ_FAKTOR * L["hebel"] / len(SYMBOLS), MAX_PRO_AKTIE)
+    return int(round(dollar / L["kurs"]))
 
 
 # ---------------------------------------------------------------- Live

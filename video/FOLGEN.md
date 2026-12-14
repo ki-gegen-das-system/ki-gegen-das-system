@@ -125,6 +125,17 @@
   21:50 nichts, 21:55 alle 6 eingedeckt, Orders gestrichen, kein FEHLER ✓; Streichen dauert 3 Sek. → trotzdem zu ✓; Alpaca
   streicht nie → FEHLER statt Absturz ✓; Position ohne Order → zu ✓; nichts offen → nichts ✓. Erster echter Einsatz: Mo 14.12.
   Ehrlich: Ursache, warum Alpaca die Short-Schlussorders nicht ausführt, weiter unbekannt – Update #14 ist das Sicherheitsnetz.
+- **Update #15** (14.12. abends, alle Bots + Videos, Mikas Entscheidung „Mal 10 für alle“, Testwoche Di 15.12. – So 20.12.):
+  Grund = Videos laufen schlecht (Aufrufe ~300 → ~150, nichts viral). **Zehnfacher Einsatz:** Bert 500 $ Risiko / 30.000 $ pro
+  Aktie / Tageslimit −1.500 $, Max zehnfache Stückzahl (Deckel 40.000 $ pro Aktie), Kurt 1.000 € pro Tipp (Notfall 500 €).
+  Startgeld 10.000 und Prozent-Rechnung bleiben → Prozente schwanken 10× so stark; alte Zahlen bleiben unverändert.
+  **Darts-WM-Tipps** (Spielgeld, gleiche Kasse wie Kurt): die Quoten-API hat kein Darts → Claude trägt sie bei der täglichen
+  Folge mit `darts.py` ein (max. 2 pro Spieltag, Quote 1,50–3,00, Grund + Quelle) und wertet sie aus; im Video „Tipp von Claude,
+  ohne Value-Rechnung“. **Zwei Videos pro Tag** (Trading: Bert+Max / Tipps: Kurt), je 30–45 Sek., Hook in $/€, Prozente nur am
+  Ende. Technik: `strategie.plan(..., faktor)`, `bert.EINSATZ_FAKTOR`, `max.EINSATZ_FAKTOR`/`MAX_PRO_AKTIE`, `kurt.STAKE`,
+  `darts.py`, `stand` mit `"bots"`, `tipps` mit `"sport"`. Backtest bleibt bei Faktor 1. Getestet mit Kopie von `data/`
+  (Tipp/Ergebnis/Kasse) und `kurt.settle` (Darts löst keine API-Abfrage aus). Nach dem 20.12. entscheidet Mika, ob Videos
+  weiterlaufen und ob der Einsatz so bleibt – nichts von selbst zurückstellen.
 - **Wochenanalyse 12.12.** (Daten 7.–11.12., Mikas Antwort So 13.12.): Bert und Kurt **nichts geändert**, Max Update #14.
   Bert: 2 Trades, 2 im Plus, +33,77 $ (2. Plus-Woche); Probelauf an 4 von 4 vergleichbaren Tagen gleiche Trades, lückenlos,
   0 fehlgeschlagene Läufe (146 Läufe 5.–12.12.). Nachrechnung Bert-1.0-Regeln 7.–11.12.: 9 Trades, 3 im Plus, −88,52 $.
@@ -141,6 +152,11 @@
 - **Wochenanalyse 21.11.** (mit Mika): bei beiden Bots **nichts geändert**. Bert: erst 1 echter Trade, Update #4 läuft erst ab 23.11. – erst eine Woche ohne Pannen abwarten. Kurt: Update #3 erst seit 20.11. – nach einer Woche Daten bewerten.
 
 ## Für die nächsten Folgen merken
+- **TESTWOCHE 15.–20.12. (Update #15) – siehe ganz oben in ANLEITUNG.md:** zwei Videos pro Tag, Hook in $/€, Prozente am Ende,
+  zehnfacher Einsatz in den ersten Videos klar sagen, Darts-Tipps per `darts.py` (erst auswerten, dann neu tippen, Fr auch Sa/So).
+  Erster Tag mit 10×: Di 15.12. (Bert/Max ab 15:30, Kurts Lauf 10:00). Max kann jetzt an schlechten Tagen 2.000–3.000 $ verlieren –
+  ehrlich zeigen. Nach So 20.12. Mika fragen, wie es weitergeht (Aufrufe der Testwoche vergleichen).
+  Achtung Gegenprobe: Probelauf (`trockenlauf.py`/Backtest) rechnet weiter mit Faktor 1 → Stückzahlen/Beträge dort ×10 nehmen.
 - **Staffellauf (Update #10) läuft stabil** (2.–4.12. lückenlos, in der Wochenanalyse 5.12. bewertet). Weiter täglich kurz
   prüfen (Lücken in `bert_kontostand.csv`, fehlgeschlagene Läufe); nur erwähnen, wenn etwas schiefgeht.
 - **Update #9 (Kurt) – Stand nach Woche 1 neue Rechnung:** 4 Tipps, **4 verloren** (−400 €): Leeds, Brentford, Crystal Palace,

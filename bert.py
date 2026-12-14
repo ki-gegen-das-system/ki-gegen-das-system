@@ -44,6 +44,11 @@ CLOSE_ALL_MIN = 30               # 30 Min vor Schluss alles verkaufen
 MOC_CUTOFF_MIN = 12              # Schlusskurs-Orders gehen nur bis 15:50 Uhr New York
 CHECK_EVERY_MIN = 5              # im Dauerlauf alle 5 Minuten prüfen
 
+# ---- Update #15 (Mikas Entscheidung vom 14.12.2026, Testwoche bis 20.12.): 10-facher Einsatz.
+# Risiko pro Trade 500 $ statt 50 $, max. 30.000 $ pro Position, Tageslimit −1.500 $.
+# Startgeld (10.000 $) und Prozent-Rechnung bleiben – dadurch schwanken die Prozente jetzt 10× so stark.
+EINSATZ_FAKTOR = 10
+
 # ---- Bert 2.0 (Update #7, Mikas Entscheidung vom 25.11.): Checkliste statt Linien-Kreuzung, auch Short.
 # Regeln in strategie.py (dieselben wie im Backtest). Gilt ab diesem US-Handelstag:
 STRATEGIE_AB = "2026-11-26"
@@ -398,10 +403,11 @@ def log_check(now, sym, side, pts, decision):
 def place_v2(sym, side, b, pts, now, state, today):
     import strategie
     entry = b["c"]
-    stop, target, risk, qty = strategie.plan(side, entry, b)
+    stop, target, risk, qty = strategie.plan(side, entry, b, EINSATZ_FAKTOR)
     long = side == "long"
     if qty < 1:
-        log(now, sym, "AUSGELASSEN", "Checkliste erfüllt, aber Stop zu weit weg für 50 $ Risiko", entry)
+        log(now, sym, "AUSGELASSEN", f"Checkliste erfüllt, aber Stop zu weit weg für "
+                                     f"{strategie.V2['risk_usd'] * EINSATZ_FAKTOR:.0f} $ Risiko", entry)
         return False
     body = {"symbol": sym, "qty": str(qty), "side": "buy" if long else "sell", "type": "market",
             "time_in_force": "gtc", "order_class": "bracket",
@@ -492,7 +498,7 @@ def main_v2(state, account, positions, equity, now, minutes_left):
     if hm < "10:00" or hm > "14:45" or minutes_left <= 75:   # 75 Min.: auch an kurzen Börsentagen
         print("Außerhalb der Einstiegszeit – Bert beobachtet nur.")
         return True
-    if day_pnl <= V2["day_loss_limit"]:
+    if day_pnl <= V2["day_loss_limit"] * EINSATZ_FAKTOR:
         if not state.get("tageslimit_gemeldet"):
             log(now, "-", "TAGESLIMIT", f"Heute {day_pnl:.2f} $ – keine neuen Trades mehr".replace(".", ","))
             state["tageslimit_gemeldet"] = True

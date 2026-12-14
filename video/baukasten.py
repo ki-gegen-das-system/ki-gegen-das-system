@@ -18,10 +18,11 @@ Szenen-Typen (Feld "typ"):
   konto   – Berts Kontoverlauf am Tag:  optional "datum"
   kurt    – Kurts Rechnung (Tabelle):   optional "datum", "max" (Standard 5)
   tipps   – Kurts Tipps mit Ergebnis:   optional "von", "bis" (Anstoß-Datum JJJJ-MM-TT), "titel",
+            "sport": "darts" | "fussball" (Update #15, Standard: beides),
             "max" (Standard 5, höchstens 6 – dann etwas enger)
   value   – Erklärung „Was heißt Value?" (Münzwurf)
   update  – Update-Hinweis:             "nummer", "titel", "punkte": [..]
-  stand   – Zwischenstand Bert vs. Kurt in Prozent
+  stand   – Zwischenstand Bert vs. Kurt in Prozent; optional "bots": ["bert", "max"] oder ["kurt"] (Update #15)
   frage   – Cliffhanger-Frage:          "zeilen": [..]
   text    – freie Textfolie:            "titel", "zeilen": [..], optional "titel_farbe";
             eine Zeile darf auch {"text": "..", "farbe": "rot|gruen|blau|gelb|orange|grau"} sein
@@ -759,6 +760,11 @@ class Tipps(Scene):
                 ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%d")
         if von:
             rows = [r for r in rows if von <= kick(r) <= bis]
+        sport = self.s.get("sport")   # Update #15: "darts" oder "fussball" (Standard: beides)
+        if sport == "darts":
+            rows = [r for r in rows if r["liga_key"].startswith("darts")]
+        elif sport == "fussball":
+            rows = [r for r in rows if not r["liga_key"].startswith("darts")]
         self.rows = rows[-int(self.s.get("max", 5)):]
         self.kick = {id(r): kick(r) for r in self.rows}
         # bis 5 Zeilen normal, bei 6 etwas enger (z. B. alle Wochenend-Tipps)
@@ -780,7 +786,7 @@ class Tipps(Scene):
                 match = f"{team(r['heim'])} – {team(r['gast'])}"
                 T(img, match, fit(match, BLACK, 38, 600), WHITE, 90, y - 18, BLACK, a, anchor="l")
                 tip = r["tipp"] if r["tipp"] == "Unentschieden" else team(r["tipp"])
-                art = " · Notfall" if r.get("art") == "Notfall" else ""
+                art = " · Notfall" if r.get("art") == "Notfall" else " · Darts" if r.get("art") == "Darts" else ""
                 info = f"Tipp {tip} · Quote {num(float(r['quote']))} · {num(float(r['einsatz_eur']), 0)} €{art}"
                 T(img, info, fit(info, MONO_REG, 26, 640), GREY, 90, y + 26, MONO_REG, a, anchor="l")
                 if st == "offen":
@@ -859,6 +865,8 @@ class Stand(Scene):
         self.bert = (float(b["kontostand_usd"]), float(b["gewinn_prozent"])) if b else (10000.0, 0.0)
         self.kurt = (float(k["kontostand_eur"]), float(k["gewinn_prozent"])) if k else (10000.0, 0.0)
         self.max = (float(m["kontostand_usd"]), float(m["gewinn_prozent"])) if m else None
+        # Update #15 (Testwoche ab 15.12., zwei Videos pro Tag): "bots": ["bert", "max"] bzw. ["kurt"]
+        self.auswahl = self.s.get("bots", ["bert", "max", "kurt"])
 
     def draw(self, img, f, t):
         appear(img, "ZWISCHENSTAND", 92, YELLOW, 450, f, 0.0)
@@ -866,18 +874,24 @@ class Stand(Scene):
                 ("KURT", make_robot(GREEN, "kurt", 160), self.kurt, "€", GREEN)]
         if self.max:
             bots.insert(1, ("MAX", make_max(160), self.max, "$", ORANGE))
+        bots = [b for b in bots if b[0].lower() in self.auswahl]
         n = len(bots)
-        breite = 450 if n == 2 else 300
+        breite = 450 if n == 2 else 560 if n == 1 else 300
         for i, (name, icon, (amt, p), cur, col) in enumerate(bots):
-            cx = (290 + i * 500) if n == 2 else (200 + i * 340)
+            cx = 540 if n == 1 else (290 + i * 500) if n == 2 else (200 + i * 340)
             a = ease_out(prog(f, 0.08 + i * 0.1, 0.1))
             if a <= 0:
                 continue
             panel(img, (cx - breite / 2, 540, cx + breite / 2, 1060), outline=col, alpha=a, r=36, width=4)
-            put(img, icon if n == 2 else icon.resize((130, 130), Image.LANCZOS), cx, 640, a)
-            T(img, name, 60 if n == 2 else 52, col, cx, 770, BLACK, a)
-            T(img, pct(p), 80 if n == 2 else 58, GREEN if p > 0 else RED if p < 0 else GREY, cx, 880, BLACK, a)
-            T(img, f"{num(amt)} {cur}", 40 if n == 2 else 32, WHITE, cx, 980, BOLD, a)
+            put(img, icon if n <= 2 else icon.resize((130, 130), Image.LANCZOS), cx, 640, a)
+            T(img, name, 60 if n <= 2 else 52, col, cx, 770, BLACK, a)
+            T(img, pct(p), 80 if n <= 2 else 58, GREEN if p > 0 else RED if p < 0 else GREY, cx, 880, BLACK, a)
+            T(img, f"{num(amt)} {cur}", 40 if n <= 2 else 32, WHITE, cx, 980, BOLD, a)
+        if n == 1:
+            p = bots[0][2][1]
+            lead = "seit dem Start im Plus" if p > 0 else "seit dem Start im Minus" if p < 0 else "genau beim Start"
+            appear(img, lead, 64, WHITE, 1150, f, 0.4)
+            return
         best = max(bots, key=lambda x: x[2][1])
         gleich = sum(1 for x in bots if x[2][1] == best[2][1]) > 1
         lead = "Gleichstand" if gleich else f"{best[0].capitalize()} führt"

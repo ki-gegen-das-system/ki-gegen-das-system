@@ -5,9 +5,10 @@ Zwei Bots, je 10.000 Spielgeld – wer macht mehr draus? Alles nur Demo, kein ec
 | Bot | Was er macht | Wann |
 |---|---|---|
 | **Börsen-Bert** | Daytrading mit US-Aktien auf einem Alpaca-Demokonto (10.000 $) | Mo–Fr, alle 15 Min. während die US-Börse offen ist (15:30–22:00 Uhr) |
-| **Kicker-Kurt** | Tippt Fußballspiele mit Spielgeld (10.000 €), 100 € pro Tipp | Jeden Tag um 10:00 Uhr |
+| **Momentum-Max** | Zweiter Trading-Bot (Rauschzonen-Momentum), eigenes Alpaca-Demokonto (virtuell 10.000 $) | Mo–Fr, alle 30 Min. während die US-Börse offen ist |
+| **Kicker-Kurt** | Tippt Fußballspiele mit Spielgeld (10.000 €), seit 15.12. 1.000 € pro Tipp; dazu Darts-WM-Tipps von Claude (`darts.py`) | Jeden Tag um 10:00 Uhr |
 
-Verglichen wird in Prozent.
+Verglichen wird in Prozent. Seit 15.12.2026 (Update #15, Testwoche) zehnfacher Einsatz bei allen Bots – Startgeld bleibt 10.000.
 
 ## Wo stehen die Ergebnisse?
 Im Ordner `data/`:
