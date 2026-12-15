@@ -1,5 +1,5 @@
 {
-  "kasse": 9524.0,
+  "kasse": 10254.0,
   "gecheckt": [
     "cae480fb1195f0032554a268cb80eb44",
     "c24cf629b4eaf0ebc4ca2c5beb73747c",
@@ -382,61 +382,6 @@
     "5d6ee5c808bd63367280e97a4d7c4c5a"
   ],
   "kandidaten": {
-    "3687b7421ae896a7d4f204ac3a424207": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Hull City",
-      "gast": "Tottenham Hotspur",
-      "anstoss": "2026-12-14T20:00:00Z",
-      "tipp": "Tottenham Hotspur",
-      "quote": 1.83,
-      "fair": 0.5450212317839082,
-      "value": 0.9973888541645519
-    },
-    "1d1a2c119065ac2e071edcbb245bed65": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Espanyol",
-      "gast": "Celta Vigo",
-      "anstoss": "2026-12-14T20:00:00Z",
-      "tipp": "Espanyol",
-      "quote": 2.7,
-      "fair": 0.37188552498183325,
-      "value": 1.0040909174509498
-    },
-    "782e788027c3b83404872cc28710d661": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Atalanta BC",
-      "gast": "Genoa",
-      "anstoss": "2026-12-14T17:30:00Z",
-      "tipp": "Atalanta BC",
-      "quote": 1.88,
-      "fair": 0.529580238475288,
-      "value": 0.9956108483335414
-    },
-    "69e8360e54f526b39c6a48eb5082592d": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Juventus",
-      "gast": "Monza",
-      "anstoss": "2026-12-14T19:45:00Z",
-      "tipp": "Juventus",
-      "quote": 1.44,
-      "fair": 0.6999972700383593,
-      "value": 1.0079960688552374
-    },
-    "7f1ccd681d614d7a917e569c494ef297": {
-      "liga": "Primeira Liga",
-      "liga_key": "soccer_portugal_primeira_liga",
-      "heim": "Benfica",
-      "gast": "Braga",
-      "anstoss": "2026-12-14T20:15:00Z",
-      "tipp": "Benfica",
-      "quote": 1.45,
-      "fair": 0.6843499191848803,
-      "value": 0.9923073828180764
-    },
     "1bd7aa1e3f60563a1a32de29f80587e9": {
       "liga": "Conference League",
       "liga_key": "soccer_uefa_europa_conference_league",
