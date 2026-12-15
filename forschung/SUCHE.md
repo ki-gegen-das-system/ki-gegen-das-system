@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie.
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -51,7 +51,8 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 - [x] (13.12. ✗, wöchentl. 50-Tage-Linie Sharpe −0,06/1,06; Nachbar 28-Tage 1,00/1,59 aber < 100 Trades, < SPY) Krypto auf Tagesbasis (Trendfolge mit wenigen Trades – die Gebühr zählt dann weniger)
 - [x] (14.12. ✗, Sharpe 0,79/1,28/0,39 – nur 48 Trades, schlechter als SPY) Gehebelte ETFs mit Trendfilter (TQQQ/UPRO nur über 200-Tage-Linie) – Risiko ehrlich zeigen
 - [ ] Kombinationen von Kandidaten (Portfolio aus unkorrelierten schwachen Effekten)
-- [ ] (neu 14.12.) Doppel-Momentum nach Antonacci (SPY vs. EFA vs. IEF, monatlich, 12 Monate) – Unterschied zu Idee 4:
+      (15.12. zurückgestellt: noch kein Kandidat, nur Risikobremsen – erst angehen, wenn ≥ 2 Bausteine mit eigenem Vorsprung da sind)
+- [x] (15.12. ✗, Sharpe 0,32/1,33/0,63 – jede Variante schlechter als SPY, nur 22 Wechsel) Doppel-Momentum nach Antonacci (SPY vs. EFA vs. IEF, monatlich, 12 Monate) – Unterschied zu Idee 4:
       Wechsel in Anleihen statt Bargeld, nur 1 Wert gleichzeitig
 - [ ] (neu 14.12.) Wochen-Umkehr im Querschnitt der ~90 großen Aktien (Verlierer der Woche kaufen, 1 Woche halten) –
       Achtung: Aktienliste ist von 2026 → Überlebens-Verzerrung, Ergebnis wird zu gut; ehrlich erwähnen
@@ -71,4 +72,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 14.12.2026: **243**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 15.12.2026: **252**. Weiter zählen im Abschnitt „Tägliche Suche“.

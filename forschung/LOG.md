@@ -72,7 +72,7 @@ Mai 2024 veröffentlicht – typisch: Bekannte Effekte werden danach schwächer 
 Insgesamt geprüfte Varianten: ca. 150 (+ 2 Endtests).
 
 ## Tägliche Suche (ab 08.12.2026, Regeln in forschung/SUCHE.md)
-Versuchs-Zähler: 232 (Stand 13.12.)
+Versuchs-Zähler: 252 (Stand 15.12.)
 STATUS 2026-12-07: Suche eingerichtet – noch nichts Gutes gefunden.
 
 ### 08.12. – Idee 1: Pairs Trading auf Tagesbasis (Regel VOR dem Rechnen festgelegt)
@@ -296,3 +296,41 @@ STATUS 2026-12-13: nichts Gutes gefunden (heute: Krypto-Trendfolge BTC/ETH auf T
   Merkposten für „Kombinationen“: nichts Brauchbares (der Filter ist nur eine Risikobremse, wie bei Idee 4/6).
   Versuche: Haupt + x2 + 7 Nachbarn + 2 Gegenproben = 11 → Zähler 243. Code: forschung/hebel.py.
 STATUS 2026-12-14: nichts Gutes gefunden (heute: gehebelte ETFs TQQQ/UPRO mit 200-Tage-Linie)
+
+### 15.12. – Idee 9: Doppel-Momentum nach Antonacci (Regel VOR dem Rechnen festgelegt)
+- „Kombinationen von Kandidaten“ übersprungen: es gibt keinen Kandidaten, nur Risikobremsen → kommt erst, wenn es
+  mindestens zwei Bausteine mit eigenem Vorsprung gibt.
+- Werte (fest): SPY (USA), EFA (Industrieländer ohne USA), IEF (US-Staatsanleihen 7–10 J.). Immer 100 % in GENAU
+  einem Wert, kein Bargeld, kein Hebel, nur lang.
+- Hauptregel (Antonacci 2014, „Global Equities Momentum“): am Schlusskurs des letzten Handelstags im Monat
+  12-Monats-Rendite (252 Handelstage, Schluss→Schluss) von SPY und EFA berechnen. Absolutes Momentum: ist die
+  bessere der beiden > 0 → den besseren Aktien-ETF halten (relatives Momentum); sonst IEF. Ausführung zum nächsten
+  Eröffnungskurs, Kosten 1 bp je Seite (nur bei Wechsel), Test mit 2 bp.
+- Nachbarn: 6 und 9 Monate Rückblick; absolutes Momentum gegen SHY-12-Monats-Rendite statt 0 (näher am Original mit
+  T-Bills); TLT statt IEF; SHY statt IEF (fast Bargeld); nur absolutes Momentum (SPY oder IEF, ohne EFA).
+- Gegenprobe (kein Kandidat möglich): geschätzte Ausschüttungen dazurechnen (Kurse sind unbereinigt!): SPY 1,6 %,
+  EFA 2,8 %, IEF 2,3 %, TLT 2,6 %, SHY 1,8 % pro Jahr, auch im Signal und beim SPY-Vergleich. Zeigt, wie sehr die
+  fehlenden Dividenden/Zinsen das Ergebnis verzerren (trifft vor allem IEF und EFA).
+- Zeiträume: Entwicklung 2016–2022 (nach 252 Tagen Anlauf, also ab Anfang 2017), Prüfung 2023–2024, Rest 2025–2026.
+  Sharpe √252 auf Tagesrenditen. Vergleich SPY halten. Hürde wie immer (SUCHE.md Punkt 6).
+- Ehrlich vorab: Bei monatlicher Prüfung gibt es nur wenige Wechsel – die Hürde „≥ 100 Trades“ ist praktisch nicht
+  zu schaffen. Die Idee wird trotzdem gerechnet, weil sie das bekannteste „Schlag-den-Markt“-Rezept im Netz ist.
+- **Ergebnis Idee 9:** ✗ kein Kandidat. Werte ab Januar 2017 (nach 252 Tagen Anlauf), Kosten drin, Konto mit Zinseszins.
+  Vergleich SPY halten: Sharpe 0,57 / 1,71 / 0,70 (Einbruch −32 / −10 / −20 %).
+  - Hauptregel (12 Monate, absolut > 0): Sharpe **0,32 / 1,33 / 0,63**, Endwert +26 / +36 / +21 %, Wechsel 12 / 4 / 6
+    (= 22), Jahre 2017 +18, 2018 −6, 2019 +15, 2020 −6, 2021 +27, 2022 −18, 2023 +9, 2024 +25, 2025 +15, 2026 +5 %;
+    größter Einbruch −32 / −11 / −20 %. Kosten x2: 0,31 / 1,32 / 0,62. Zeitanteile Entw.: SPY 75 %, IEF 17 %, EFA 8 %.
+  - Nachbarn: 6 Monate 0,04 / 1,50 / 0,38; 9 Monate 0,21 / 1,28 / 0,29; absolut gegen SHY 0,08 / 1,33 / 0,63;
+    TLT statt IEF 0,17 / 1,23 / 0,63; SHY statt IEF 0,36 / 1,33 / 0,63; nur absolut (SPY oder IEF) 0,28 / 1,56 / 0,70.
+  - Gegenprobe mit geschätzten Ausschüttungen: Hauptregel 0,41 / 1,25 / 0,76 vs. SPY halten 0,66 / 1,83 / 0,79 –
+    die fehlenden Dividenden ändern also nichts am Urteil.
+  - Urteil: In JEDEM Zeitraum und in JEDER Variante schlechter als SPY halten, nur 22 Wechsel in 10 Jahren (≪ 100).
+    Typischer Fehler: März 2020 erst nach dem Crash in Anleihen gewechselt und die Erholung verpasst (2020 −6 % statt
+    +16 %), 2022 zu spät raus (−18 %), 2023 zu spät wieder rein (+9 % statt +23 %). Monatliche 12-Monats-Signale sind
+    für die schnellen Crashs seit 2018 zu langsam. Die guten Zahlen aus dem Buch stammen v. a. aus 1974–2013 mit langen,
+    langsamen Bärenmärkten (2000–02, 2008) – die gab es in unseren Daten nicht.
+    Für den Kanal: „Dual Momentum“ ist ein Internet-Klassiker – hier 10 Jahre lang schlechter als einfach SPY halten.
+  Merkposten für „Kombinationen“: nichts (gleiche Erkenntnis wie Idee 4/6/8 – Trendfilter senken selten den Einbruch
+  und kosten Rendite).
+  Versuche: Haupt + x2 + 6 Nachbarn + 1 Gegenprobe = 9 → Zähler 252. Code: forschung/doppel.py.
+STATUS 2026-12-15: nichts Gutes gefunden (heute: Doppel-Momentum nach Antonacci SPY/EFA/IEF)
