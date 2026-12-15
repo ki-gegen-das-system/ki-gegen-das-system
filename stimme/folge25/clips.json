@@ -1,0 +1,575 @@
+{
+ "stimme": "chatterbox",
+ "clips": [
+  {
+   "szene": "s1",
+   "datei": "01.wav",
+   "dauer": 4.66,
+   "text": "Fast zweihundertvierundsiebzig Dollar Gewinn mit einem einzigen Trade.",
+   "hash": "8667c2a2480f97c28bf019698bca837457e3e037",
+   "pruefung": 0.9,
+   "woerter": [
+    [
+     "Fast",
+     0.0,
+     0.2
+    ],
+    [
+     "$274",
+     0.2,
+     2.06
+    ],
+    [
+     "Gewinn",
+     2.06,
+     2.88
+    ],
+    [
+     "mit",
+     2.88,
+     3.12
+    ],
+    [
+     "einem",
+     3.12,
+     3.4
+    ],
+    [
+     "einzigen",
+     3.4,
+     3.98
+    ],
+    [
+     "Trade.",
+     3.98,
+     4.44
+    ]
+   ]
+  },
+  {
+   "szene": "s1",
+   "datei": "02.wav",
+   "dauer": 6.718,
+   "text": "Bert ist ein mit KI gebauter Bot. Er handelt Aktien mit Spielgeld, ab heute mit zehnfachem Einsatz.",
+   "hash": "70da4e0c8dca460983483b5c69b047a987170ccd",
+   "pruefung": 0.98,
+   "woerter": [
+    [
+     "Bert",
+     0.0,
+     0.26
+    ],
+    [
+     "ist",
+     0.26,
+     0.56
+    ],
+    [
+     "ein",
+     0.56,
+     0.9
+    ],
+    [
+     "mit",
+     0.9,
+     1.14
+    ],
+    [
+     "Kieh",
+     1.14,
+     1.58
+    ],
+    [
+     "gebauter",
+     1.58,
+     2.06
+    ],
+    [
+     "Boot.",
+     2.06,
+     2.32
+    ],
+    [
+     "Er",
+     2.64,
+     2.74
+    ],
+    [
+     "handelt",
+     2.74,
+     3.24
+    ],
+    [
+     "Aktien",
+     3.24,
+     3.72
+    ],
+    [
+     "mit",
+     3.72,
+     3.88
+    ],
+    [
+     "Spielgeld",
+     3.88,
+     4.42
+    ],
+    [
+     "ab",
+     4.42,
+     4.92
+    ],
+    [
+     "heute",
+     4.92,
+     5.28
+    ],
+    [
+     "mit",
+     5.28,
+     5.5
+    ],
+    [
+     "zehnfachem",
+     5.5,
+     6.14
+    ],
+    [
+     "Einsatz.",
+     6.14,
+     6.46
+    ]
+   ]
+  },
+  {
+   "szene": "s2",
+   "datei": "03.wav",
+   "dauer": 7.678,
+   "text": "Siebzehn Uhr zwanzig: Nvidia fällt unter das Tief der ersten halben Stunde. Bert setzt auf fallende Kurse.",
+   "hash": "0d6b49fb2befe5e1e17fa10297a2a3db1b944e22",
+   "pruefung": 0.94,
+   "woerter": [
+    [
+     "17",
+     0.0,
+     0.42
+    ],
+    [
+     ".20",
+     0.42,
+     1.28
+    ],
+    [
+     "Uhr.",
+     1.28,
+     1.74
+    ],
+    [
+     "Nividia",
+     1.86,
+     2.62
+    ],
+    [
+     "fällt",
+     2.62,
+     3.02
+    ],
+    [
+     "unter",
+     3.02,
+     3.36
+    ],
+    [
+     "das",
+     3.36,
+     3.58
+    ],
+    [
+     "Tief",
+     3.58,
+     3.94
+    ],
+    [
+     "der",
+     3.94,
+     4.12
+    ],
+    [
+     "ersten",
+     4.12,
+     4.42
+    ],
+    [
+     "halben",
+     4.42,
+     4.88
+    ],
+    [
+     "Stunde.",
+     4.88,
+     5.12
+    ],
+    [
+     "Bert",
+     5.7,
+     5.98
+    ],
+    [
+     "setzt",
+     5.98,
+     6.38
+    ],
+    [
+     "auch",
+     6.38,
+     6.64
+    ],
+    [
+     "fallende",
+     6.64,
+     7.06
+    ],
+    [
+     "Kurse.",
+     7.06,
+     7.46
+    ]
+   ]
+  },
+  {
+   "szene": "s2",
+   "datei": "04.wav",
+   "dauer": 4.88,
+   "text": "Gut zwei Stunden später: Gewinnziel. Sein bester Trade überhaupt.",
+   "hash": "54ac5326c99f02d5ac9037409adc3aa2bd8ae655",
+   "pruefung": 1.0,
+   "woerter": [
+    [
+     "Gut",
+     0.0,
+     0.26
+    ],
+    [
+     "zwei",
+     0.26,
+     0.6
+    ],
+    [
+     "Stunden",
+     0.6,
+     1.04
+    ],
+    [
+     "später",
+     1.04,
+     1.48
+    ],
+    [
+     "Gewinnziel,",
+     1.48,
+     2.6
+    ],
+    [
+     "sein",
+     3.0,
+     3.22
+    ],
+    [
+     "bester",
+     3.22,
+     3.76
+    ],
+    [
+     "Trade",
+     3.76,
+     4.24
+    ],
+    [
+     "überhaupt.",
+     4.24,
+     4.66
+    ]
+   ]
+  },
+  {
+   "szene": "s3",
+   "datei": "05.wav",
+   "dauer": 6.5,
+   "text": "Aber drei von fünf Trades enden im Stop-Loss. Unterm Strich: plus einunddreißig Dollar.",
+   "hash": "de925184e46abfef188b0db7b4287332e3f2690e",
+   "pruefung": 0.96,
+   "woerter": [
+    [
+     "aber",
+     0.0,
+     0.22
+    ],
+    [
+     "3",
+     0.22,
+     0.52
+    ],
+    [
+     "von",
+     0.52,
+     0.9
+    ],
+    [
+     "5",
+     0.9,
+     1.36
+    ],
+    [
+     "Drades",
+     1.36,
+     1.96
+    ],
+    [
+     "enden",
+     1.96,
+     2.54
+    ],
+    [
+     "im",
+     2.54,
+     2.66
+    ],
+    [
+     "Stopp",
+     2.66,
+     3.04
+    ],
+    [
+     "los,",
+     3.04,
+     3.2
+    ],
+    [
+     "unterm",
+     3.76,
+     4.16
+    ],
+    [
+     "Strich",
+     4.16,
+     4.74
+    ],
+    [
+     "plus",
+     4.74,
+     5.0
+    ],
+    [
+     "31",
+     5.0,
+     5.8
+    ],
+    [
+     "Dollar.",
+     5.8,
+     6.28
+    ]
+   ]
+  },
+  {
+   "szene": "s4",
+   "datei": "06.wav",
+   "dauer": 5.171,
+   "text": "Momentum-Max, der zweite Bot: zehn Trades, minus fünfzehn Dollar.",
+   "hash": "3bfd728efd60c004f34717a7868eb2e6713de916",
+   "pruefung": 0.98,
+   "woerter": [
+    [
+     "Momentum",
+     0.0,
+     0.66
+    ],
+    [
+     "Max,",
+     0.66,
+     0.94
+    ],
+    [
+     "der",
+     1.26,
+     1.36
+    ],
+    [
+     "zweite",
+     1.36,
+     1.72
+    ],
+    [
+     "Boot,",
+     1.72,
+     2.12
+    ],
+    [
+     "10",
+     2.6,
+     2.9
+    ],
+    [
+     "Tades",
+     2.9,
+     3.48
+    ],
+    [
+     "minus",
+     3.48,
+     3.94
+    ],
+    [
+     "15",
+     3.94,
+     4.68
+    ],
+    [
+     "Dollar.",
+     4.68,
+     4.98
+    ]
+   ]
+  },
+  {
+   "szene": "s5",
+   "datei": "07.wav",
+   "dauer": 5.332,
+   "text": "Bert liegt zum ersten Mal am Abend über zehntausend Dollar. Max knapp darunter.",
+   "hash": "c963bfec1870db102301eea89bfc3ec2f6ebbbd8",
+   "pruefung": 0.93,
+   "woerter": [
+    [
+     "Bert",
+     0.0,
+     0.26
+    ],
+    [
+     "liegt",
+     0.26,
+     0.64
+    ],
+    [
+     "zum",
+     0.64,
+     0.88
+    ],
+    [
+     "ersten",
+     0.88,
+     1.24
+    ],
+    [
+     "Mal",
+     1.24,
+     1.64
+    ],
+    [
+     "am",
+     1.64,
+     1.88
+    ],
+    [
+     "Abend",
+     1.88,
+     2.3
+    ],
+    [
+     "über",
+     2.3,
+     2.64
+    ],
+    [
+     "10",
+     2.64,
+     3.0
+    ],
+    [
+     ".000",
+     3.0,
+     3.4
+    ],
+    [
+     "$,",
+     3.4,
+     3.76
+    ],
+    [
+     "max",
+     4.04,
+     4.28
+    ],
+    [
+     "knapp",
+     4.28,
+     4.64
+    ],
+    [
+     "darunter.",
+     4.64,
+     5.14
+    ]
+   ]
+  },
+  {
+   "szene": "s6",
+   "datei": "08.wav",
+   "dauer": 4.728,
+   "text": "Zehnfacher Einsatz heißt auch zehnfaches Risiko. Hält Bert sein Plus?",
+   "hash": "7c3c81cf2ff684a5605a2c2be2ac30b23d98eb9c",
+   "pruefung": 0.99,
+   "woerter": [
+    [
+     "Zehnfache",
+     0.0,
+     0.64
+    ],
+    [
+     "Einsatz",
+     0.64,
+     1.18
+    ],
+    [
+     "heißt",
+     1.18,
+     1.62
+    ],
+    [
+     "auch",
+     1.62,
+     1.98
+    ],
+    [
+     "Zehnfaches",
+     1.98,
+     2.76
+    ],
+    [
+     "Risiko.",
+     2.76,
+     3.36
+    ],
+    [
+     "Hält",
+     3.62,
+     3.82
+    ],
+    [
+     "Bert",
+     3.82,
+     4.02
+    ],
+    [
+     "sein",
+     4.02,
+     4.28
+    ],
+    [
+     "Plus?",
+     4.28,
+     4.54
+    ]
+   ]
+  }
+ ]
+}
