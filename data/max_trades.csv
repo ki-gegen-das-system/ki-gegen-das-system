@@ -141,3 +141,6 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-15 18:00,AAPL,Short,50,329.90,,
 2026-12-15 18:00,SPY,Short,19,694.99,,
 2026-12-15 18:00,AAPL,Short,11,329.87,,
+2026-12-15 18:30,NVDA,Short,62,121.14,,
+2026-12-15 19:00,MSFT,Short,27,423.08,,
+2026-12-15 19:30,MSFT,Eindecken,27,422.51,15.51,0.14
