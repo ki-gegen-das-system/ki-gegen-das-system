@@ -60,3 +60,7 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-15 16:25,AAPL,Short,12,329.78,,
 2026-12-15 16:25,SPY,Short,32,696.37,,
 2026-12-15 16:45,QQQ,Short,47,632.15,,
+2026-12-15 16:57,SPY,Eindecken,43,693.98,102.97,0.34
+2026-12-15 17:07,QQQ,Eindecken,47,634.38,-104.65,-0.35
+2026-12-15 17:20,NVDA,Short,246,121.55,,
+2026-12-15 17:23,AAPL,Eindecken,90,330.85,-98.20,-0.33

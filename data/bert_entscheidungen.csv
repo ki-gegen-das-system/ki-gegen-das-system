@@ -109,3 +109,8 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-15 16:25,AAPL,SCHUTZ,"Stop 330,86 · Ziel 328,29 · Risiko 77 $",330.00
 2026-12-15 16:45,QQQ,SHORT,Checkliste 5/5 · 47 Stück · Ausbruch nach unten,632.71
 2026-12-15 16:45,QQQ,SCHUTZ,"Stop 634,47 · Ziel 629,20 · Risiko 83 $",632.71
+2026-12-15 16:57,SPY,EINDECKEN,"Gewinnziel bei 693,98 (+102,97 $)",693.98
+2026-12-15 17:07,QQQ,EINDECKEN,"Stop-Loss bei 634,38 (-104,65 $)",634.38
+2026-12-15 17:20,NVDA,SHORT,Checkliste 5/5 · 246 Stück · Ausbruch nach unten,121.74
+2026-12-15 17:20,NVDA,SCHUTZ,"Stop 122,39 · Ziel 120,45 · Risiko 159 $",121.74
+2026-12-15 17:23,AAPL,EINDECKEN,"Stop-Loss bei 330,85 (-98,20 $)",330.85
