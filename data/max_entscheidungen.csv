@@ -139,3 +139,11 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-15 20:30,AAPL,EINDECKEN,"zurück in der Rauschzone: Kurs 330,01 | Zone 329,83–335,33, Ø 330,06",330.01
 2026-12-15 20:30,MSFT,EINDECKEN,"zurück in der Rauschzone: Kurs 425,68 | Zone 422,20–440,15, Ø 427,63",425.68
 2026-12-15 21:00,AAPL,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 329,72, Grenze 329,93 · 61 Stück · Hebel 1.6x",329.72
+2026-12-15 21:30,SPY,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 692,25, Grenze 692,36 · 33 Stück · Hebel 1.8x",692.25
+2026-12-15 21:30,AAPL,EINDECKEN,"zurück in der Rauschzone: Kurs 329,70 | Zone 329,68–335,48, Ø 330,04",329.70
+2026-12-15 21:40,NVDA,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,120.42
+2026-12-15 21:40,SPY,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,692.16
+2026-12-15 21:55,NVDA,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),119.82
+2026-12-15 21:55,NVDA,FEHLER,Not-Aus: Position ließ sich nicht schließen,119.82
+2026-12-15 21:55,SPY,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),689.89
+2026-12-15 21:55,SPY,FEHLER,Not-Aus: Position ließ sich nicht schließen,689.89
