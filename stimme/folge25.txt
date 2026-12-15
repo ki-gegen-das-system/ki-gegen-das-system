@@ -1,0 +1,9 @@
+# folge25 – automatisch aus video/folgen/folge25.json erzeugt
+s1|Fast zweihundertvierundsiebzig Dollar Gewinn mit einem einzigen Trade.
+s1|Bert ist ein mit KI gebauter Bot. Er handelt Aktien mit Spielgeld, ab heute mit zehnfachem Einsatz.
+s2|Siebzehn Uhr zwanzig: Nvidia fällt unter das Tief der ersten halben Stunde. Bert setzt auf fallende Kurse.
+s2|Gut zwei Stunden später: Gewinnziel. Sein bester Trade überhaupt.
+s3|Aber drei von fünf Trades enden im Stop-Loss. Unterm Strich: plus einunddreißig Dollar.
+s4|Momentum-Max, der zweite Bot: zehn Trades, minus fünfzehn Dollar.
+s5|Bert liegt zum ersten Mal am Abend über zehntausend Dollar. Max knapp darunter.
+s6|Zehnfacher Einsatz heißt auch zehnfaches Risiko. Hält Bert sein Plus?

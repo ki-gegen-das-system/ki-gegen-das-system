@@ -1,0 +1,84 @@
+{
+ "folge": 26,
+ "titel": "TIPPS · 15.12.",
+ "datum": "2026-12-15",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+730 €",
+   "farbe": "gruen",
+   "symbol": null,
+   "zeilen": [
+    "Darts-WM · 1 Tipp, 1 Treffer",
+    "Spielgeld · 1.000 € Einsatz"
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus siebenhundertdreißig Euro mit einem Darts-Tipp.",
+     "zeig": "+730 € mit einem Darts-Tipp."
+    },
+    {
+     "sag": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung. Einsatz: tausend Euro.",
+     "zeig": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung. Einsatz: 1.000 €."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "sport": "darts",
+   "von": "2026-12-15",
+   "bis": "2026-12-15",
+   "titel": "Darts-WM · Ergebnis",
+   "sprecher": [
+    {
+     "sag": "Ryan Searle gegen Tom Sykes. Searle führt zwei zu null in Sätzen, dann gleicht Sykes aus.",
+     "zeig": "Ryan Searle gegen Tom Sykes. Searle führt 2:0 in Sätzen, dann gleicht Sykes aus."
+    },
+    "Erst das allerletzte Leg entscheidet: Searle gewinnt."
+   ]
+  },
+  {
+   "typ": "kurt",
+   "max": 3,
+   "sprecher": [
+    {
+     "sag": "Kurt selbst prüft achtzehn Spiele der Conference League. Nirgends lohnt sich die Quote, also kein Tipp.",
+     "zeig": "Kurt selbst prüft 18 Spiele der Conference League. Nirgends lohnt sich die Quote, also kein Tipp."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "sport": "darts",
+   "von": "2026-12-16",
+   "bis": "2026-12-16",
+   "titel": "Neuer Darts-Tipp",
+   "sprecher": [
+    {
+     "sag": "Neuer Darts-Tipp für morgen: Niko Springer, Nummer dreißig der Setzliste, gegen WM-Neuling Tom Bissell.",
+     "zeig": "Neuer Darts-Tipp für morgen: Niko Springer, Nummer 30 der Setzliste, gegen WM-Neuling Tom Bissell."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": ["kurt"],
+   "sprecher": [
+    {
+     "sag": "Kurts Kasse: elftausendzweihundertvierundfünfzig Euro. Plus zwölfeinhalb Prozent seit dem Start.",
+     "zeig": "Kurts Kasse: 11.254 €. +12,5 % seit dem Start."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Springer gegen Bissell",
+    "Klappt der zweite Darts-Tipp?"
+   ],
+   "sprecher": [
+    "Klappt auch der zweite Darts-Tipp?"
+   ]
+  }
+ ]
+}

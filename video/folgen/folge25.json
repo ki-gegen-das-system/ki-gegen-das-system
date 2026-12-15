@@ -1,0 +1,90 @@
+{
+ "folge": 25,
+ "titel": "TRADING · 15.12.",
+ "datum": "2026-12-15",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+273,98 $",
+   "farbe": "gruen",
+   "symbol": "NVDA",
+   "zeilen": [
+    "1 Trade · Spielgeld",
+    "Ab heute: 10× Einsatz"
+   ],
+   "sprecher": [
+    {
+     "sag": "Fast zweihundertvierundsiebzig Dollar Gewinn mit einem einzigen Trade.",
+     "zeig": "+273,98 $ Gewinn mit einem einzigen Trade."
+    },
+    {
+     "sag": "Bert ist ein mit KI gebauter Bot. Er handelt Aktien mit Spielgeld, ab heute mit zehnfachem Einsatz.",
+     "zeig": "Bert ist ein mit KI gebauter Bot. Er handelt Aktien mit Spielgeld, ab heute mit 10-fachem Einsatz."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "NVDA",
+   "linien": [
+    {
+     "preis": 122.39,
+     "text": "Stop 122,39"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Siebzehn Uhr zwanzig: Nvidia fällt unter das Tief der ersten halben Stunde. Bert setzt auf fallende Kurse.",
+     "zeig": "17:20 Uhr: Nvidia fällt unter das Tief der ersten halben Stunde. Bert setzt auf fallende Kurse."
+    },
+    {
+     "sag": "Gut zwei Stunden später: Gewinnziel. Sein bester Trade überhaupt.",
+     "zeig": "Gut 2 Stunden später: Gewinnziel. Sein bester Trade überhaupt."
+    }
+   ]
+  },
+  {
+   "typ": "bilanz",
+   "sprecher": [
+    {
+     "sag": "Aber drei von fünf Trades enden im Stop-Loss. Unterm Strich: plus einunddreißig Dollar.",
+     "zeig": "Aber 3 von 5 Trades enden im Stop-Loss. Unterm Strich: +31,74 $."
+    }
+   ]
+  },
+  {
+   "typ": "bilanz",
+   "bot": "max",
+   "titel": "Max: alle 10 Trades heute",
+   "sprecher": [
+    {
+     "sag": "Momentum-Max, der zweite Bot: zehn Trades, minus fünfzehn Dollar.",
+     "zeig": "Momentum-Max, der zweite Bot: 10 Trades, −15,19 $."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [
+    {
+     "sag": "Bert liegt zum ersten Mal am Abend über zehntausend Dollar. Max knapp darunter.",
+     "zeig": "Bert liegt zum ersten Mal am Abend über 10.000 $. Max knapp darunter."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "10× Einsatz = 10× Risiko",
+    "Hält Bert sein Plus?"
+   ],
+   "sprecher": [
+    "Zehnfacher Einsatz heißt auch zehnfaches Risiko. Hält Bert sein Plus?"
+   ]
+  }
+ ]
+}

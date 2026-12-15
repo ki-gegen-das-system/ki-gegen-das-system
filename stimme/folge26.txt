@@ -1,0 +1,9 @@
+# folge26 – automatisch aus video/folgen/folge26.json erzeugt
+s1|Plus siebenhundertdreißig Euro mit einem Darts-Tipp.
+s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung. Einsatz: tausend Euro.
+s2|Ryan Searle gegen Tom Sykes. Searle führt zwei zu null in Sätzen, dann gleicht Sykes aus.
+s2|Erst das allerletzte Leg entscheidet: Searle gewinnt.
+s3|Kurt selbst prüft achtzehn Spiele der Conference League. Nirgends lohnt sich die Quote, also kein Tipp.
+s4|Neuer Darts-Tipp für morgen: Niko Springer, Nummer dreißig der Setzliste, gegen WM-Neuling Tom Bissell.
+s5|Kurts Kasse: elftausendzweihundertvierundfünfzig Euro. Plus zwölfeinhalb Prozent seit dem Start.
+s6|Klappt auch der zweite Darts-Tipp?
