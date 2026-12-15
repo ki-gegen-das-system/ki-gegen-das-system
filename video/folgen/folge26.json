@@ -30,10 +30,6 @@
    "bis": "2026-12-15",
    "titel": "Darts-WM · Ergebnis",
    "sprecher": [
-    {
-     "sag": "Ryan Searle gegen Tom Sykes. Searle führt zwei zu null in Sätzen, dann gleicht Sykes aus.",
-     "zeig": "Ryan Searle gegen Tom Sykes. Searle führt 2:0 in Sätzen, dann gleicht Sykes aus."
-    },
     "Erst das allerletzte Leg entscheidet: Searle gewinnt."
    ]
   },
@@ -62,7 +58,9 @@
   },
   {
    "typ": "stand",
-   "bots": ["kurt"],
+   "bots": [
+    "kurt"
+   ],
    "sprecher": [
     {
      "sag": "Kurts Kasse: elftausendzweihundertvierundfünfzig Euro. Plus zwölfeinhalb Prozent seit dem Start.",

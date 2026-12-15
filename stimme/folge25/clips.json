@@ -373,66 +373,6 @@
   },
   {
    "szene": "s4",
-   "datei": "06.wav",
-   "dauer": 5.171,
-   "text": "Momentum-Max, der zweite Bot: zehn Trades, minus fünfzehn Dollar.",
-   "hash": "3bfd728efd60c004f34717a7868eb2e6713de916",
-   "pruefung": 0.98,
-   "woerter": [
-    [
-     "Momentum",
-     0.0,
-     0.66
-    ],
-    [
-     "Max,",
-     0.66,
-     0.94
-    ],
-    [
-     "der",
-     1.26,
-     1.36
-    ],
-    [
-     "zweite",
-     1.36,
-     1.72
-    ],
-    [
-     "Boot,",
-     1.72,
-     2.12
-    ],
-    [
-     "10",
-     2.6,
-     2.9
-    ],
-    [
-     "Tades",
-     2.9,
-     3.48
-    ],
-    [
-     "minus",
-     3.48,
-     3.94
-    ],
-    [
-     "15",
-     3.94,
-     4.68
-    ],
-    [
-     "Dollar.",
-     4.68,
-     4.98
-    ]
-   ]
-  },
-  {
-   "szene": "s5",
    "datei": "07.wav",
    "dauer": 5.332,
    "text": "Bert liegt zum ersten Mal am Abend über zehntausend Dollar. Max knapp darunter.",
@@ -512,7 +452,7 @@
    ]
   },
   {
-   "szene": "s6",
+   "szene": "s5",
    "datei": "08.wav",
    "dauer": 4.728,
    "text": "Zehnfacher Einsatz heißt auch zehnfaches Risiko. Hält Bert sein Plus?",
