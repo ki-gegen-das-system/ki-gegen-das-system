@@ -123,3 +123,5 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-14 21:55,META,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),660.30
 2026-12-14 21:55,MSFT,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),428.94
 2026-12-14 21:55,TSLA,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),362.98
+2026-12-15 16:00,AAPL,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 330,38, Grenze 330,71 · 61 Stück · Hebel 1.6x",330.38
+2026-12-15 16:30,NVDA,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 121,09, Grenze 121,38 · 62 Stück · Hebel 0.6x",121.09

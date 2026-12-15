@@ -131,3 +131,5 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-14 21:56,META,Eindecken,1,660.59,20.91,3.07
 2026-12-14 21:56,MSFT,Eindecken,3,428.98,7.98,0.62
 2026-12-14 21:56,TSLA,Verkauf,1,362.84,-1.00,-0.27
+2026-12-15 16:00,AAPL,Short,61,330.62,,
+2026-12-15 16:30,NVDA,Short,62,120.96,,
