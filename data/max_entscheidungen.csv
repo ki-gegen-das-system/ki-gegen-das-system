@@ -134,3 +134,8 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-15 18:30,NVDA,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 121,03, Grenze 121,19 · 62 Stück · Hebel 0.6x",121.03
 2026-12-15 19:00,MSFT,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 422,25, Grenze 422,54 · 27 Stück · Hebel 0.9x",422.25
 2026-12-15 19:30,MSFT,EINDECKEN,"zurück in der Rauschzone: Kurs 422,74 | Zone 422,47–439,87, Ø 428,54",422.74
+2026-12-15 20:00,MSFT,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 421,57, Grenze 422,37 · 27 Stück · Hebel 0.9x",421.57
+2026-12-15 20:30,SPY,EINDECKEN,"zurück in der Rauschzone: Kurs 693,64 | Zone 692,46–706,13, Ø 694,81",693.64
+2026-12-15 20:30,AAPL,EINDECKEN,"zurück in der Rauschzone: Kurs 330,01 | Zone 329,83–335,33, Ø 330,06",330.01
+2026-12-15 20:30,MSFT,EINDECKEN,"zurück in der Rauschzone: Kurs 425,68 | Zone 422,20–440,15, Ø 427,63",425.68
+2026-12-15 21:00,AAPL,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 329,72, Grenze 329,93 · 61 Stück · Hebel 1.6x",329.72
