@@ -1,0 +1,81 @@
+{
+ "datum": "2026-12-15",
+ "vollstaendig": true,
+ "stand_kerze_ny": "15:55",
+ "hinweis": "PROBELAUF – keine echten Trades. So hätte Bert 2.0 nach seinen Regeln (strategie.py) mit den echten Kursen gehandelt. Simulator wie im Backtest (backtest.py), 0,02 % Kursabweichung je Kauf/Verkauf.",
+ "trades": [
+  {
+   "tag": "2026-12-15",
+   "symbol": "META",
+   "seite": "short",
+   "ein": "10:15",
+   "aus": "10:20",
+   "einstieg": 665.15,
+   "ausstieg": 668.33,
+   "stueck": 4,
+   "gewinn": -12.74,
+   "grund": "Stop-Loss",
+   "ein_berlin": "2026-12-15 16:15",
+   "aus_berlin": "2026-12-15 16:20"
+  },
+  {
+   "tag": "2026-12-15",
+   "symbol": "SPY",
+   "seite": "short",
+   "ein": "10:25",
+   "aus": "10:55",
+   "einstieg": 696.88,
+   "ausstieg": 694.05,
+   "stueck": 4,
+   "gewinn": 11.31,
+   "grund": "Gewinnziel",
+   "ein_berlin": "2026-12-15 16:25",
+   "aus_berlin": "2026-12-15 16:55"
+  },
+  {
+   "tag": "2026-12-15",
+   "symbol": "QQQ",
+   "seite": "short",
+   "ein": "10:45",
+   "aus": "11:05",
+   "einstieg": 632.62,
+   "ausstieg": 634.51,
+   "stueck": 4,
+   "gewinn": -7.54,
+   "grund": "Stop-Loss",
+   "ein_berlin": "2026-12-15 16:45",
+   "aus_berlin": "2026-12-15 17:05"
+  },
+  {
+   "tag": "2026-12-15",
+   "symbol": "AAPL",
+   "seite": "short",
+   "ein": "10:25",
+   "aus": "11:20",
+   "einstieg": 329.93,
+   "ausstieg": 330.85,
+   "stueck": 9,
+   "gewinn": -8.33,
+   "grund": "Stop-Loss",
+   "ein_berlin": "2026-12-15 16:25",
+   "aus_berlin": "2026-12-15 17:20"
+  },
+  {
+   "tag": "2026-12-15",
+   "symbol": "NVDA",
+   "seite": "short",
+   "ein": "11:20",
+   "aus": "13:50",
+   "einstieg": 121.73,
+   "ausstieg": 120.45,
+   "stueck": 24,
+   "gewinn": 30.5,
+   "grund": "Gewinnziel",
+   "ein_berlin": "2026-12-15 17:20",
+   "aus_berlin": "2026-12-15 19:50"
+  }
+ ],
+ "summe_usd": 13.2,
+ "checklisten_erfuellt": 7,
+ "checklisten_knapp": 100
+}
