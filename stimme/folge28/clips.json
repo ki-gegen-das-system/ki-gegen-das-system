@@ -263,81 +263,6 @@
   },
   {
    "szene": "s3",
-   "datei": "04.wav",
-   "dauer": 5.358,
-   "text": "Kurt selbst prüft sechs Spiele vom Freitag. Keins lohnt sich, also kein Tipp.",
-   "hash": "a28be4e9a164dcdc3f80ea47f9f510c0908f72b8",
-   "pruefung": 0.95,
-   "woerter": [
-    [
-     "Kurz",
-     0.0,
-     0.24
-    ],
-    [
-     "selbst",
-     0.24,
-     0.66
-    ],
-    [
-     "prüft",
-     0.66,
-     1.28
-    ],
-    [
-     "6",
-     1.28,
-     1.62
-    ],
-    [
-     "Spiele",
-     1.62,
-     2.16
-    ],
-    [
-     "von",
-     2.16,
-     2.34
-    ],
-    [
-     "3Tag.",
-     2.34,
-     2.98
-    ],
-    [
-     "Keins",
-     3.4,
-     3.76
-    ],
-    [
-     "lohnt",
-     3.76,
-     4.08
-    ],
-    [
-     "sich,",
-     4.08,
-     4.3
-    ],
-    [
-     "also",
-     4.52,
-     4.78
-    ],
-    [
-     "kein",
-     4.78,
-     5.04
-    ],
-    [
-     "Tipp.",
-     5.04,
-     5.28
-    ]
-   ]
-  },
-  {
-   "szene": "s4",
    "datei": "05.wav",
    "dauer": 9.485,
    "text": "Neu für Donnerstag: Darryl Pilgrim gegen Ricky Evans. Pilgrim hat beide bisherigen Duelle gewonnen. Dazu Labanauskas gegen Edhouse.",
@@ -442,7 +367,7 @@
    ]
   },
   {
-   "szene": "s5",
+   "szene": "s4",
    "datei": "06.wav",
    "dauer": 6.9,
    "text": "Kurts Kasse: elftausendzweihundertvierundfünfzig Euro. Plus zwölfeinhalb Prozent seit dem Start.",
@@ -512,7 +437,7 @@
    ]
   },
   {
-   "szene": "s6",
+   "szene": "s5",
    "datei": "07.wav",
    "dauer": 3.62,
    "text": "Drei Tipps, dreitausend Euro. Wie viele gehen durch?",

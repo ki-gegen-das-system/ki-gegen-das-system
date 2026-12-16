@@ -37,16 +37,6 @@
    ]
   },
   {
-   "typ": "kurt",
-   "max": 3,
-   "sprecher": [
-    {
-     "sag": "Kurt selbst prüft sechs Spiele vom Freitag. Keins lohnt sich, also kein Tipp.",
-     "zeig": "Kurt selbst prüft 6 Spiele vom Freitag. Keins lohnt sich, also kein Tipp."
-    }
-   ]
-  },
-  {
    "typ": "tipps",
    "sport": "darts",
    "von": "2026-12-17",
