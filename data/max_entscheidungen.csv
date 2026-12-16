@@ -147,3 +147,6 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-15 21:55,NVDA,FEHLER,Not-Aus: Position ließ sich nicht schließen,119.82
 2026-12-15 21:55,SPY,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),689.89
 2026-12-15 21:55,SPY,FEHLER,Not-Aus: Position ließ sich nicht schließen,689.89
+2026-12-16 16:00,AAPL,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 324,08, Grenze 325,04 · 66 Stück · Hebel 1.7x",324.08
+2026-12-16 16:00,AMZN,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 246,17, Grenze 248,55 · 54 Stück · Hebel 1.1x",246.17
+2026-12-16 16:30,AAPL,EINDECKEN,"zurück in der Rauschzone: Kurs 325,88 | Zone 324,79–329,54, Ø 325,19",325.88
