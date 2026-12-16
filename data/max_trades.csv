@@ -165,3 +165,6 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-16 18:00,AMZN,Eindecken,54,247.95,-41.96,-0.31
 2026-12-16 18:00,AMZN,Short,54,247.89,,
 2026-12-16 18:01,TSLA,Eindecken,18,362.94,-42.66,-0.66
+2026-12-16 18:30,AMZN,Eindecken,54,247.96,-3.75,-0.03
+2026-12-16 19:00,TSLA,Short,18,362.01,,
+2026-12-16 19:30,TSLA,Eindecken,18,363.76,-31.53,-0.48

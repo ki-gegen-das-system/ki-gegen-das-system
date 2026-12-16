@@ -158,3 +158,6 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-16 18:00,AMZN,EINDECKEN,"über den Tagesdurchschnitt gestiegen: Kurs 247,99 | Zone 248,05–252,68, Ø 247,22",247.99
 2026-12-16 18:00,AMZN,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 247,99, Grenze 248,05 · 54 Stück · Hebel 1.1x",247.99
 2026-12-16 18:00,TSLA,EINDECKEN,"zurück in der Rauschzone: Kurs 363,01 | Zone 361,43–376,30, Ø 364,11",363.01
+2026-12-16 18:30,AMZN,EINDECKEN,"zurück in der Rauschzone: Kurs 247,85 | Zone 247,66–253,08, Ø 247,31",247.85
+2026-12-16 19:00,TSLA,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 362,06, Grenze 362,09 · 18 Stück · Hebel 0.5x",362.06
+2026-12-16 19:30,TSLA,EINDECKEN,"zurück in der Rauschzone: Kurs 363,59 | Zone 361,27–376,47, Ø 363,82",363.59
