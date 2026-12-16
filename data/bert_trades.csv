@@ -65,3 +65,5 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-15 17:20,NVDA,Short,246,121.55,,
 2026-12-15 17:23,AAPL,Eindecken,90,330.85,-98.20,-0.33
 2026-12-15 19:42,NVDA,Eindecken,246,120.44,273.98,0.92
+2026-12-16 16:20,META,Kauf,44,677.75,,
+2026-12-16 16:29,META,Verkauf,44,673.01,-208.68,-0.70
