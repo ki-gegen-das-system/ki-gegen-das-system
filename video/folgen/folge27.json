@@ -1,0 +1,89 @@
+{
+ "folge": 27,
+ "titel": "TRADING · 16.12.",
+ "datum": "2026-12-16",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "−397,84 $",
+   "farbe": "rot",
+   "symbol": "META",
+   "zeilen": [
+    "3 Trades · 3× Stop-Loss",
+    "Spielgeld · seit gestern 10× Einsatz"
+   ],
+   "sprecher": [
+    {
+     "sag": "Minus dreihundertachtundneunzig Dollar an einem Tag.",
+     "zeig": "−397,84 $ an einem Tag."
+    },
+    {
+     "sag": "Bert ist ein mit KI gebauter Bot. Er handelt Aktien mit Spielgeld, seit gestern mit zehnfachem Einsatz.",
+     "zeig": "Bert ist ein mit KI gebauter Bot. Er handelt Aktien mit Spielgeld, seit gestern mit 10-fachem Einsatz."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "META",
+   "linien": [
+    {
+     "preis": 673.08,
+     "text": "Stop 673,08"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Sechzehn Uhr zwanzig: Meta bricht nach oben aus, Bert kauft. Neun Minuten später: Stop-Loss.",
+     "zeig": "16:20 Uhr: Meta bricht nach oben aus, Bert kauft. 9 Minuten später: Stop-Loss."
+    },
+    {
+     "sag": "Am Abend steht Meta wieder fast da, wo Bert gekauft hat.",
+     "zeig": "Am Abend steht Meta wieder fast da, wo Bert gekauft hat."
+    }
+   ]
+  },
+  {
+   "typ": "bilanz",
+   "sprecher": [
+    {
+     "sag": "Danach setzt er zweimal auf fallende Kurse. Der Markt dreht wieder hoch. Drei Trades, dreimal Stop-Loss.",
+     "zeig": "Danach setzt er 2× auf fallende Kurse. Der Markt dreht wieder hoch. 3 Trades, 3× Stop-Loss."
+    }
+   ]
+  },
+  {
+   "typ": "bilanz",
+   "bot": "max",
+   "sprecher": [
+    {
+     "sag": "Momentum-Max, der zweite Bot: neun Trades, nur zwei im Plus.",
+     "zeig": "Momentum-Max, der zweite Bot: 9 Trades, nur 2 im Plus."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [
+    {
+     "sag": "Berts Plus von gestern ist weg. Beide liegen jetzt rund drei bis vier Prozent im Minus.",
+     "zeig": "Berts Plus von gestern ist weg. Beide liegen jetzt rund 3 bis 4 % im Minus."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Gestern +31,74 $ · heute −397,84 $",
+    "Holt Bert das zurück?"
+   ],
+   "sprecher": [
+    "Zehnfacher Einsatz, zehnfache Ausschläge. Holt Bert das zurück?"
+   ]
+  }
+ ]
+}

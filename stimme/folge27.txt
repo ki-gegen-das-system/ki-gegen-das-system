@@ -1,0 +1,9 @@
+# folge27 – automatisch aus video/folgen/folge27.json erzeugt
+s1|Minus dreihundertachtundneunzig Dollar an einem Tag.
+s1|Bert ist ein mit KI gebauter Bot. Er handelt Aktien mit Spielgeld, seit gestern mit zehnfachem Einsatz.
+s2|Sechzehn Uhr zwanzig: Meta bricht nach oben aus, Bert kauft. Neun Minuten später: Stop-Loss.
+s2|Am Abend steht Meta wieder fast da, wo Bert gekauft hat.
+s3|Danach setzt er zweimal auf fallende Kurse. Der Markt dreht wieder hoch. Drei Trades, dreimal Stop-Loss.
+s4|Momentum-Max, der zweite Bot: neun Trades, nur zwei im Plus.
+s5|Berts Plus von gestern ist weg. Beide liegen jetzt rund drei bis vier Prozent im Minus.
+s6|Zehnfacher Einsatz, zehnfache Ausschläge. Holt Bert das zurück?
