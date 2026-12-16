@@ -379,7 +379,13 @@
     "1357e9782cf16f6d9cc532bd9ce260bf",
     "41479351149319309a91b42fafd352b6",
     "1540d70c35405743fea662bf56aecd3b",
-    "5d6ee5c808bd63367280e97a4d7c4c5a"
+    "5d6ee5c808bd63367280e97a4d7c4c5a",
+    "026080c40e97796947786400a5843ec9",
+    "a59c135ff20f24b122d68dc19653f8b5",
+    "2d1953b6e59e78fc4fa48b33501f0ed4",
+    "dabea24cefadb8aaa223153c97fa0eb7",
+    "55a14bce29704111c3648050324caa1f",
+    "986482be02b11ae3818dd624e2463771"
   ],
   "kandidaten": {
     "1bd7aa1e3f60563a1a32de29f80587e9": {
@@ -579,6 +585,72 @@
       "quote": 2.38,
       "fair": 0.406792302615439,
       "value": 0.9681656802247448
+    },
+    "026080c40e97796947786400a5843ec9": {
+      "liga": "Bundesliga",
+      "liga_key": "soccer_germany_bundesliga",
+      "heim": "Bayern Munich",
+      "gast": "Werder Bremen",
+      "anstoss": "2026-12-18T19:30:00Z",
+      "tipp": "Bayern Munich",
+      "quote": 1.35,
+      "fair": 0.7443381232485964,
+      "value": 1.0048564663856052
+    },
+    "a59c135ff20f24b122d68dc19653f8b5": {
+      "liga": "Serie A",
+      "liga_key": "soccer_italy_serie_a",
+      "heim": "Frosinone",
+      "gast": "Lazio",
+      "anstoss": "2026-12-18T17:30:00Z",
+      "tipp": "Lazio",
+      "quote": 2.33,
+      "fair": 0.4323286479347128,
+      "value": 1.007325749687881
+    },
+    "2d1953b6e59e78fc4fa48b33501f0ed4": {
+      "liga": "Serie A",
+      "liga_key": "soccer_italy_serie_a",
+      "heim": "Lecce",
+      "gast": "Inter Milan",
+      "anstoss": "2026-12-18T19:45:00Z",
+      "tipp": "Inter Milan",
+      "quote": 1.32,
+      "fair": 0.7620709213135607,
+      "value": 1.0059336161339
+    },
+    "dabea24cefadb8aaa223153c97fa0eb7": {
+      "liga": "2. Bundesliga",
+      "liga_key": "soccer_germany_bundesliga2",
+      "heim": "1. FC Nürnberg",
+      "gast": "VfL Osnabrück",
+      "anstoss": "2026-12-18T17:30:00Z",
+      "tipp": "1. FC Nürnberg",
+      "quote": 1.83,
+      "fair": 0.5438276625766042,
+      "value": 0.9952046225151857
+    },
+    "55a14bce29704111c3648050324caa1f": {
+      "liga": "2. Bundesliga",
+      "liga_key": "soccer_germany_bundesliga2",
+      "heim": "FC Energie Cottbus",
+      "gast": "Holstein Kiel",
+      "anstoss": "2026-12-18T17:30:00Z",
+      "tipp": "Holstein Kiel",
+      "quote": 1.95,
+      "fair": 0.502364380032714,
+      "value": 0.9796105410637923
+    },
+    "986482be02b11ae3818dd624e2463771": {
+      "liga": "Eredivisie",
+      "liga_key": "soccer_netherlands_eredivisie",
+      "heim": "SC Telstar",
+      "gast": "Willem II",
+      "anstoss": "2026-12-18T19:00:00Z",
+      "tipp": "SC Telstar",
+      "quote": 1.74,
+      "fair": 0.5697314498885752,
+      "value": 0.9913327228061207
     }
   },
   "notfall_wochenenden": [
