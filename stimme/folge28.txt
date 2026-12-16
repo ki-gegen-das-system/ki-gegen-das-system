@@ -1,0 +1,8 @@
+# folge28 – automatisch aus video/folgen/folge28.json erzeugt
+s1|Dreitausend Euro Spielgeld auf drei Darts-Tipps.
+s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung.
+s2|Der erste lief erst kurz vor Mitternacht: Niko Springer gegen WM-Neuling Tom Bissell. Das Ergebnis kommt im nächsten Video.
+s3|Kurt selbst prüft sechs Spiele vom Freitag. Keins lohnt sich, also kein Tipp.
+s4|Neu für Donnerstag: Darryl Pilgrim gegen Ricky Evans. Pilgrim hat beide bisherigen Duelle gewonnen. Dazu Labanauskas gegen Edhouse.
+s5|Kurts Kasse: elftausendzweihundertvierundfünfzig Euro. Plus zwölfeinhalb Prozent seit dem Start.
+s6|Drei Tipps, dreitausend Euro. Wie viele gehen durch?

@@ -1,0 +1,85 @@
+{
+ "folge": 28,
+ "titel": "TIPPS · 16.12.",
+ "datum": "2026-12-16",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "3.000 €",
+   "farbe": "gelb",
+   "symbol": null,
+   "zeilen": [
+    "Spielgeld auf 3 Darts-Tipps",
+    "je 1.000 € · seit 15.12. 10× Einsatz"
+   ],
+   "sprecher": [
+    {
+     "sag": "Dreitausend Euro Spielgeld auf drei Darts-Tipps.",
+     "zeig": "3.000 € Spielgeld auf 3 Darts-Tipps."
+    },
+    {
+     "sag": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung.",
+     "zeig": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "sport": "darts",
+   "von": "2026-12-16",
+   "bis": "2026-12-16",
+   "titel": "Darts-WM · Ergebnis folgt",
+   "sprecher": [
+    {
+     "sag": "Der erste lief erst kurz vor Mitternacht: Niko Springer gegen WM-Neuling Tom Bissell. Das Ergebnis kommt im nächsten Video.",
+     "zeig": "Der erste lief erst kurz vor Mitternacht: Niko Springer gegen WM-Neuling Tom Bissell. Das Ergebnis kommt im nächsten Video."
+    }
+   ]
+  },
+  {
+   "typ": "kurt",
+   "max": 3,
+   "sprecher": [
+    {
+     "sag": "Kurt selbst prüft sechs Spiele vom Freitag. Keins lohnt sich, also kein Tipp.",
+     "zeig": "Kurt selbst prüft 6 Spiele vom Freitag. Keins lohnt sich, also kein Tipp."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "sport": "darts",
+   "von": "2026-12-17",
+   "bis": "2026-12-17",
+   "titel": "Neue Darts-Tipps · Donnerstag",
+   "sprecher": [
+    {
+     "sag": "Neu für Donnerstag: Darryl Pilgrim gegen Ricky Evans. Pilgrim hat beide bisherigen Duelle gewonnen. Dazu Labanauskas gegen Edhouse.",
+     "zeig": "Neu für Donnerstag: Darryl Pilgrim gegen Ricky Evans. Pilgrim hat beide bisherigen Duelle gewonnen. Dazu Labanauskas gegen Edhouse."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [
+    {
+     "sag": "Kurts Kasse: elftausendzweihundertvierundfünfzig Euro. Plus zwölfeinhalb Prozent seit dem Start.",
+     "zeig": "Kurts Kasse: 11.254 €. +12,5 % seit dem Start."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "3 Tipps · 3.000 € Spielgeld",
+    "Wie viele gehen durch?"
+   ],
+   "sprecher": [
+    "Drei Tipps, dreitausend Euro. Wie viele gehen durch?"
+   ]
+  }
+ ]
+}
