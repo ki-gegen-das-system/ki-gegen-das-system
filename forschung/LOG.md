@@ -72,7 +72,7 @@ Mai 2024 veröffentlicht – typisch: Bekannte Effekte werden danach schwächer 
 Insgesamt geprüfte Varianten: ca. 150 (+ 2 Endtests).
 
 ## Tägliche Suche (ab 08.12.2026, Regeln in forschung/SUCHE.md)
-Versuchs-Zähler: 252 (Stand 15.12.)
+Versuchs-Zähler: 261 (Stand 16.12.)
 STATUS 2026-12-07: Suche eingerichtet – noch nichts Gutes gefunden.
 
 ### 08.12. – Idee 1: Pairs Trading auf Tagesbasis (Regel VOR dem Rechnen festgelegt)
@@ -334,3 +334,44 @@ STATUS 2026-12-14: nichts Gutes gefunden (heute: gehebelte ETFs TQQQ/UPRO mit 20
   und kosten Rendite).
   Versuche: Haupt + x2 + 6 Nachbarn + 1 Gegenprobe = 9 → Zähler 252. Code: forschung/doppel.py.
 STATUS 2026-12-15: nichts Gutes gefunden (heute: Doppel-Momentum nach Antonacci SPY/EFA/IEF)
+
+### 16.12. – Idee 10: Wochen-Umkehr im Querschnitt der großen Aktien (Regel VOR dem Rechnen festgelegt)
+- Werte: alle 76 Einzelaktien in tage.npz (COIN, PLTR, UBER erst ab Börsengang). **Achtung Überlebens-Verzerrung:**
+  Die Liste stammt von 2026 (lauter Gewinner wie NVDA, SMCI, MSTR, PLTR) → jedes Ergebnis wird zu gut. Darum zählt
+  vor allem der Vergleich mit „alle 76 gleich gewichtet halten“ (hat dieselbe Verzerrung) – nicht nur mit SPY.
+- Hauptregel (Lehmann 1990, Jegadeesh 1990: kurzfristige Umkehr): am Schlusskurs des letzten Handelstags der Woche
+  Wochenrendite (Schluss→Schluss, 5 Handelstage bzw. seit letztem Wochenschluss) aller Aktien berechnen. Die
+  **10 schlechtesten** kaufen, je 1/10, Ausführung zum nächsten Eröffnungskurs (Montag), eine Woche halten, dann neu
+  sortieren (was wieder dabei ist, bleibt liegen). Nur lang, immer voll investiert.
+- Kosten: 2 bp je Seite, 3 bp für die wilden (TSLA, MSTR, SMCI, COIN, PLTR) – nur auf den tatsächlichen Umschlag.
+  Test mit doppelten Kosten. Kurse unbereinigt: Splits herausgerechnet (inkl. 1:8 GE 2021); Abspaltungen
+  (GE 01/2023 + 04/2024, T 04/2022, MMM 04/2024, PFE 11/2020) als Faktor wie ein Split herausgerechnet, sonst sähen
+  sie wie Verluste aus. Dividenden fehlen (auch beim Vergleich).
+- Teil B (zeigt, ob der Effekt überhaupt da ist, ohne Markt): 10 Verlierer lang, 10 Gewinner leer (je 1/20 Brutto
+  pro Aktie, Leihe 0,5 %/Jahr). Gegenproben: alle 76 gleich gewichtet halten (wöchentlich neu gewichtet), SPY halten.
+- Nachbarn: 5 bzw. 20 Verlierer; Rückblick 1 Monat (21 Tage) statt 1 Woche; nur kaufen, wenn SPY > 200-Tage-Linie
+  (sonst Bargeld); Verlierer relativ zur eigenen Schwankung (Wochenrendite / 60-Tage-Schwankung).
+- Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Sharpe √252 auf Tagesrenditen (Eröffnung→
+  Eröffnung), Konto mit Zinseszins. Hürde wie immer (SUCHE.md Punkt 6) – zusätzlich muss die Hauptregel „alle 76
+  gleich gewichtet“ im Sharpe schlagen, sonst ist es nur Überlebens-Verzerrung.
+- **Ergebnis Idee 10:** ✗ kein Kandidat. Werte ab März 2016, Kosten drin, Konto mit Zinseszins. Abspaltungen und
+  GE-Zusammenlegung 1:8 geprüft und herausgerechnet (danach keine falschen Sprünge mehr).
+  Vergleich: SPY halten Sharpe 0,65 / 1,71 / 0,70; **alle 76 gleich gewichtet 0,88 / 1,90 / 0,86** (+179 / +69 / +30 %) –
+  so stark wirkt allein die Überlebens-Verzerrung der Liste von 2026.
+  - Hauptregel (10 Wochen-Verlierer lang): Sharpe **0,68 / 1,79 / 0,69**, Endwert +204 / +139 / +39 %, Trades
+    5.914 / 1.768 / 1.718, Jahre 2016 +33, 2017 +34, 2018 −1, 2019 +24, 2020 +63, 2021 −4, 2022 −11, 2023 +50,
+    2024 +60, 2025 +23, 2026 +13 %; größter Einbruch −49 / −18 / −26 %; Umschlag ~87× pro Jahr. Kosten x2: 0,63 / 1,71 / 0,64.
+  - B (Verlierer lang / Gewinner leer, ohne Markt): 0,15 / 0,26 / 0,03 → der eigentliche Umkehr-Effekt ist praktisch null.
+    Die guten Endwerte der Hauptregel kommen vom Markt + Überlebens-Verzerrung + mehr Risiko (Einbruch −49 %), nicht
+    von der Umkehr.
+  - Nachbarn: 5 Verlierer 0,63 / 1,78 / 0,66 (Einbruch −58 %); 20 Verlierer 0,82 / 1,64 / 0,64; Rückblick 21 Tage
+    0,62 / 2,02 / 0,49; nur SPY > 200-Tage-Linie 0,55 / 1,29 / 0,74; relativ zur Schwankung 0,73 / 0,91 / 0,40.
+  - Urteil: Entwicklung unter 0,8, nur 4 von 7 Entw-Jahren im Plus, und in JEDEM Zeitraum schlechter als einfach alle
+    76 gleich gewichtet halten. Kein Nachbar schlägt die Gleichgewichtung in Entwicklung UND Prüfung. Die Lehmann/
+    Jegadeesh-Umkehr war in den 1960–80ern stark; bei den größten US-Aktien ist sie heute weg (bekannte Literatur:
+    sie lebt vor allem bei kleinen, illiquiden Aktien – genau da, wo die Kosten hoch sind).
+    Für den Kanal: „Kauf die Verlierer der Woche“ hätte hier Geld gebracht – aber nur, weil die Liste lauter
+    spätere Gewinner enthält. Ehrlicher Vergleich: alle gleich gewichtet war besser.
+  Merkposten für „Kombinationen“: nichts (Teil B ≈ 0).
+  Versuche: Haupt + x2 + B + 5 Nachbarn + 1 Gegenprobe = 9 → Zähler 261. Code: forschung/wochen_umkehr.py.
+STATUS 2026-12-16: nichts Gutes gefunden (heute: Wochen-Umkehr – 10 Wochen-Verlierer der 76 großen Aktien)
