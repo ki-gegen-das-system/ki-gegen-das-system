@@ -150,3 +150,11 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-16 16:00,AAPL,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 324,08, Grenze 325,04 · 66 Stück · Hebel 1.7x",324.08
 2026-12-16 16:00,AMZN,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 246,17, Grenze 248,55 · 54 Stück · Hebel 1.1x",246.17
 2026-12-16 16:30,AAPL,EINDECKEN,"zurück in der Rauschzone: Kurs 325,88 | Zone 324,79–329,54, Ø 325,19",325.88
+2026-12-16 17:00,AAPL,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 324,01, Grenze 324,37 · 66 Stück · Hebel 1.7x",324.01
+2026-12-16 17:00,AMZN,EINDECKEN,"über den Tagesdurchschnitt gestiegen: Kurs 247,43 | Zone 247,55–253,19, Ø 247,42",247.43
+2026-12-16 17:00,AMZN,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 247,43, Grenze 247,55 · 54 Stück · Hebel 1.1x",247.43
+2026-12-16 17:30,TSLA,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 360,41, Grenze 361,50 · 18 Stück · Hebel 0.5x",360.41
+2026-12-16 18:00,AAPL,EINDECKEN,"zurück in der Rauschzone: Kurs 324,91 | Zone 324,19–330,13, Ø 325,01",324.91
+2026-12-16 18:00,AMZN,EINDECKEN,"über den Tagesdurchschnitt gestiegen: Kurs 247,99 | Zone 248,05–252,68, Ø 247,22",247.99
+2026-12-16 18:00,AMZN,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 247,99, Grenze 248,05 · 54 Stück · Hebel 1.1x",247.99
+2026-12-16 18:00,TSLA,EINDECKEN,"zurück in der Rauschzone: Kurs 363,01 | Zone 361,43–376,30, Ø 364,11",363.01
