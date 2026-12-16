@@ -118,3 +118,9 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-16 16:20,META,KAUF,Checkliste 5/5 · 44 Stück · Ausbruch nach oben,676.61
 2026-12-16 16:20,META,SCHUTZ,"Stop 673,08 · Ziel 683,67 · Risiko 155 $",676.61
 2026-12-16 16:29,META,VERKAUF,"Stop-Loss bei 673,01 (-208,68 $)",673.01
+2026-12-16 17:10,MSFT,SHORT,Checkliste 5/5 · 71 Stück · Ausbruch nach unten,419.21
+2026-12-16 17:10,MSFT,SCHUTZ,"Stop 420,50 · Ziel 416,63 · Risiko 91 $",419.21
+2026-12-16 17:18,MSFT,EINDECKEN,"Stop-Loss bei 420,60 (-127,32 $)",420.60
+2026-12-16 17:20,QQQ,SHORT,Checkliste 5/5 · 47 Stück · Ausbruch nach unten,630.55
+2026-12-16 17:20,QQQ,SCHUTZ,"Stop 632,27 · Ziel 627,11 · Risiko 81 $",630.55
+2026-12-16 17:43,QQQ,EINDECKEN,"Stop-Loss bei 632,38 (-61,84 $)",632.38

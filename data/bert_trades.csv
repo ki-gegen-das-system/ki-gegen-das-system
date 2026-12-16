@@ -67,3 +67,7 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-15 19:42,NVDA,Eindecken,246,120.44,273.98,0.92
 2026-12-16 16:20,META,Kauf,44,677.75,,
 2026-12-16 16:29,META,Verkauf,44,673.01,-208.68,-0.70
+2026-12-16 17:10,MSFT,Short,71,418.81,,
+2026-12-16 17:18,MSFT,Eindecken,71,420.60,-127.32,-0.43
+2026-12-16 17:20,QQQ,Short,47,631.06,,
+2026-12-16 17:43,QQQ,Eindecken,47,632.38,-61.84,-0.21
