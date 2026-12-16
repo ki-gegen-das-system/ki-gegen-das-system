@@ -162,3 +162,9 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-16 19:00,TSLA,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 362,06, Grenze 362,09 · 18 Stück · Hebel 0.5x",362.06
 2026-12-16 19:30,TSLA,EINDECKEN,"zurück in der Rauschzone: Kurs 363,59 | Zone 361,27–376,47, Ø 363,82",363.59
 2026-12-16 20:00,SPY,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 697,47, Grenze 696,75 · 32 Stück · Hebel 1.8x",697.47
+2026-12-16 21:30,NVDA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 123,75, Grenze 123,39 · 63 Stück · Hebel 0.6x",123.75
+2026-12-16 21:40,NVDA,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,123.34
+2026-12-16 21:40,SPY,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,697.30
+2026-12-16 21:55,NVDA,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),124.12
+2026-12-16 21:55,NVDA,FEHLER,Not-Aus: Position ließ sich nicht schließen,124.12
+2026-12-16 21:55,SPY,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),697.73
