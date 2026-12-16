@@ -1,0 +1,7 @@
+zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
+2026-12-16 16:20,META,Kauf,4,677.09,,
+2026-12-16 16:25,META,Verkauf,4,673.42,-14.66,-0.54
+2026-12-16 17:10,MSFT,Short,7,419.06,,
+2026-12-16 17:15,MSFT,Eindecken,7,420.43,-9.61,-0.33
+2026-12-16 17:20,QQQ,Short,4,630.35,,
+2026-12-16 17:40,QQQ,Eindecken,4,632.20,-7.39,-0.29
