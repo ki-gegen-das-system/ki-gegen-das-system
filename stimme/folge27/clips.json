@@ -218,7 +218,7 @@
   },
   {
    "szene": "s3",
-   "datei": "05.wav",
+   "datei": "04.wav",
    "dauer": 8.049,
    "text": "Danach setzt er zweimal auf fallende Kurse. Der Markt dreht wieder hoch. Drei Trades, dreimal Stop-Loss.",
    "hash": "ed62f3f7e48a946332d43055a9d039c3c72568f5",
@@ -308,7 +308,7 @@
   },
   {
    "szene": "s4",
-   "datei": "06.wav",
+   "datei": "05.wav",
    "dauer": 4.74,
    "text": "Momentum-Max, der zweite Bot: neun Trades, nur zwei im Plus.",
    "hash": "6ebb913c797c30e97671d3ca1823514449a41b6f",
@@ -373,7 +373,7 @@
   },
   {
    "szene": "s5",
-   "datei": "07.wav",
+   "datei": "06.wav",
    "dauer": 5.725,
    "text": "Berts Plus von gestern ist weg. Beide liegen jetzt rund drei bis vier Prozent im Minus.",
    "hash": "fdd9aa71f51bd0463a70d96f03df1d673f558872",
@@ -463,7 +463,7 @@
   },
   {
    "szene": "s6",
-   "datei": "08.wav",
+   "datei": "07.wav",
    "dauer": 4.43,
    "text": "Zehnfacher Einsatz, zehnfache Ausschläge. Holt Bert das zurück?",
    "hash": "e3f3f6799c65bcf7b5f8b9e220d4c4bad339fe55",
