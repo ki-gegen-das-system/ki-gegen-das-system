@@ -168,3 +168,14 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-16 21:55,NVDA,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),124.12
 2026-12-16 21:55,NVDA,FEHLER,Not-Aus: Position ließ sich nicht schließen,124.12
 2026-12-16 21:55,SPY,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),697.73
+2026-12-17 16:00,SPY,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 710,90, Grenze 707,31 · 30 Stück · Hebel 1.7x",710.90
+2026-12-17 16:00,QQQ,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 657,64, Grenze 654,54 · 22 Stück · Hebel 1.2x",657.64
+2026-12-17 16:00,MSFT,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 435,43, Grenze 433,76 · 26 Stück · Hebel 0.9x",435.43
+2026-12-17 16:00,NVDA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 133,72, Grenze 131,74 · 55 Stück · Hebel 0.6x",133.72
+2026-12-17 16:00,AMZN,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 257,42, Grenze 256,24 · 58 Stück · Hebel 1.2x",257.42
+2026-12-17 16:00,META,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 708,71, Grenze 698,16 · 13 Stück · Hebel 0.8x",708.71
+2026-12-17 16:00,TSLA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 380,40, Grenze 377,75 · 17 Stück · Hebel 0.5x",380.40
+2026-12-17 16:30,NVDA,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 132,85 | Zone 121,71–132,06, Ø 133,21",132.85
+2026-12-17 16:30,NVDA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 132,85, Grenze 132,06 · 55 Stück · Hebel 0.6x",132.85
+2026-12-17 16:30,META,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 699,21 | Zone 671,66–698,41, Ø 703,54",699.21
+2026-12-17 16:30,META,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 699,21, Grenze 698,41 · 14 Stück · Hebel 0.8x",699.21
