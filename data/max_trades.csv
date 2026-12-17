@@ -193,3 +193,7 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-17 16:31,META,Verkauf,13,698.12,-134.29,-1.46
 2026-12-17 16:31,NVDA,Kauf,8,132.84,,
 2026-12-17 16:31,META,Kauf,14,698.61,,
+2026-12-17 17:00,META,Verkauf,14,699.08,6.60,0.07
+2026-12-17 17:00,META,Kauf,14,699.49,,
+2026-12-17 17:00,TSLA,Verkauf,17,375.57,-71.50,-1.11
+2026-12-17 18:00,AAPL,Kauf,67,329.05,,
