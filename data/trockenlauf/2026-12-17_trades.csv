@@ -1,0 +1,5 @@
+zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
+2026-12-17 17:05,AMZN,Kauf,11,258.10,,
+2026-12-17 17:10,AAPL,Kauf,9,327.97,,
+2026-12-17 18:30,AAPL,Verkauf,9,329.36,12.59,0.42
+2026-12-17 18:40,AMZN,Verkauf,11,259.82,18.90,0.67

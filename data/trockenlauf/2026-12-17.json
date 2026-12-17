@@ -1,0 +1,39 @@
+{
+ "datum": "2026-12-17",
+ "vollstaendig": true,
+ "stand_kerze_ny": "15:55",
+ "hinweis": "PROBELAUF – keine echten Trades. So hätte Bert 2.0 nach seinen Regeln (strategie.py) mit den echten Kursen gehandelt. Simulator wie im Backtest (backtest.py), 0,02 % Kursabweichung je Kauf/Verkauf.",
+ "trades": [
+  {
+   "tag": "2026-12-17",
+   "symbol": "AAPL",
+   "seite": "long",
+   "ein": "11:10",
+   "aus": "12:30",
+   "einstieg": 327.97,
+   "ausstieg": 329.36,
+   "stueck": 9,
+   "gewinn": 12.59,
+   "grund": "Gewinnziel",
+   "ein_berlin": "2026-12-17 17:10",
+   "aus_berlin": "2026-12-17 18:30"
+  },
+  {
+   "tag": "2026-12-17",
+   "symbol": "AMZN",
+   "seite": "long",
+   "ein": "11:05",
+   "aus": "12:40",
+   "einstieg": 258.1,
+   "ausstieg": 259.82,
+   "stueck": 11,
+   "gewinn": 18.9,
+   "grund": "Gewinnziel",
+   "ein_berlin": "2026-12-17 17:05",
+   "aus_berlin": "2026-12-17 18:40"
+  }
+ ],
+ "summe_usd": 31.49,
+ "checklisten_erfuellt": 4,
+ "checklisten_knapp": 111
+}
