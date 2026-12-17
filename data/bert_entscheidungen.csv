@@ -128,3 +128,5 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-17 17:05,AMZN,SCHUTZ,"Stop 257,06 · Ziel 259,72 · Risiko 103 $",257.95
 2026-12-17 17:10,AAPL,KAUF,Checkliste 5/5 · 91 Stück · Ausbruch nach oben,327.88
 2026-12-17 17:10,AAPL,SCHUTZ,"Stop 327,15 · Ziel 329,34 · Risiko 67 $",327.88
+2026-12-17 18:26,AAPL,VERKAUF,"Gewinnziel bei 329,34 (+124,81 $)",329.34
+2026-12-17 18:32,AMZN,VERKAUF,"Gewinnziel bei 259,72 (+189,08 $)",259.72
