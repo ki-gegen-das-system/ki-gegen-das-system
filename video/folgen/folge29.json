@@ -1,0 +1,83 @@
+{
+ "folge": 29,
+ "titel": "TRADING · 17.12.",
+ "datum": "2026-12-17",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+313,89 $",
+   "farbe": "gruen",
+   "symbol": "AMZN",
+   "zeilen": [
+    "2 Trades · 2× Gewinnziel",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus dreihundertvierzehn Dollar an einem Tag.",
+     "zeig": "+313,89 $ an einem Tag."
+    },
+    {
+     "sag": "Bert ist ein mit KI gebauter Bot. Er handelt Aktien mit Spielgeld. Heute war sein bester Tag bisher.",
+     "zeig": "Bert ist ein mit KI gebauter Bot. Er handelt Aktien mit Spielgeld. Heute war sein bester Tag bisher."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "AMZN",
+   "sprecher": [
+    {
+     "sag": "Siebzehn Uhr fünf: Amazon bricht nach oben aus, Bert kauft. Achtzehn Uhr zweiunddreißig: Gewinnziel erreicht.",
+     "zeig": "17:05 Uhr: Amazon bricht nach oben aus, Bert kauft. 18:32 Uhr: Gewinnziel erreicht."
+    }
+   ]
+  },
+  {
+   "typ": "bilanz",
+   "sprecher": [
+    {
+     "sag": "Dazu Apple, auch mit Gewinnziel. Zwei Trades, zwei Treffer.",
+     "zeig": "Dazu Apple, auch mit Gewinnziel. 2 Trades, 2 Treffer."
+    }
+   ]
+  },
+  {
+   "typ": "konto",
+   "bot": "max",
+   "sprecher": [
+    {
+     "sag": "Momentum-Max, der zweite Bot, stand bei Börsenschluss über achthundert Dollar im Plus. Aber nur auf dem Papier.",
+     "zeig": "Momentum-Max, der zweite Bot, stand bei Börsenschluss über 800 $ im Plus. Aber nur auf dem Papier."
+    },
+    {
+     "sag": "Fünf Aktien konnte er nicht verkaufen. Sie liegen über Nacht, und das Plus schwankt schon.",
+     "zeig": "5 Aktien konnte er nicht verkaufen. Sie liegen über Nacht – und das Plus schwankt schon."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [
+    {
+     "sag": "Bert holt das meiste von gestern zurück. Max liegt vorne, aber mit offenen Aktien.",
+     "zeig": "Bert holt das meiste von gestern zurück. Max liegt vorne – aber mit offenen Aktien."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Max: 5 Aktien über Nacht",
+    "Bleibt das Plus bis morgen?"
+   ],
+   "sprecher": [
+    "Fünf Aktien über Nacht. Bleibt das Plus bis morgen?"
+   ]
+  }
+ ]
+}

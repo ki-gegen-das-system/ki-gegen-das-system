@@ -1,0 +1,8 @@
+# folge30 – automatisch aus video/folgen/folge30.json erzeugt
+s1|Plus siebenhundertdreißig Euro, minus tausend Euro. Zwei Darts-Tipps, ein Treffer.
+s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung.
+s2|Niko Springer gewinnt drei zu zwei, erst im Tie-Break des letzten Satzes. Labanauskas verliert eins zu drei.
+s2|Pilgrim gegen Evans spielt erst spät am Abend. Das Ergebnis kommt im nächsten Video.
+s3|Neu für Freitag: Brendan Dolan. Er ist seit neun Jahren bei der WM nie in Runde eins rausgeflogen. Dazu Mickey Mansell.
+s4|Fußball: sechsundzwanzig Spiele für Samstag gerechnet, kein Tipp. Kurts Kasse: zehntausendneunhundertvierundachtzig Euro, knapp zehn Prozent im Plus.
+s5|Drei Tipps offen, dreitausend Euro. Wie viele gehen durch?

@@ -1,0 +1,79 @@
+{
+ "folge": 30,
+ "titel": "TIPPS · 17.12.",
+ "datum": "2026-12-17",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "−270 €",
+   "farbe": "rot",
+   "symbol": null,
+   "zeilen": [
+    "Darts: +730 € und −1.000 €",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus siebenhundertdreißig Euro, minus tausend Euro. Zwei Darts-Tipps, ein Treffer.",
+     "zeig": "+730 €, −1.000 €. Zwei Darts-Tipps, ein Treffer."
+    },
+    {
+     "sag": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung.",
+     "zeig": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "sport": "darts",
+   "von": "2026-12-16",
+   "bis": "2026-12-17",
+   "titel": "Darts-WM · Ergebnisse",
+   "sprecher": [
+    {
+     "sag": "Niko Springer gewinnt drei zu zwei, erst im Tie-Break des letzten Satzes. Labanauskas verliert eins zu drei.",
+     "zeig": "Niko Springer gewinnt 3:2, erst im Tie-Break des letzten Satzes. Labanauskas verliert 1:3."
+    },
+    {
+     "sag": "Pilgrim gegen Evans spielt erst spät am Abend. Das Ergebnis kommt im nächsten Video.",
+     "zeig": "Pilgrim gegen Evans spielt erst spät am Abend. Das Ergebnis kommt im nächsten Video."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "sport": "darts",
+   "von": "2026-12-18",
+   "bis": "2026-12-18",
+   "titel": "Neue Darts-Tipps · Freitag",
+   "sprecher": [
+    {
+     "sag": "Neu für Freitag: Brendan Dolan. Er ist seit neun Jahren bei der WM nie in Runde eins rausgeflogen. Dazu Mickey Mansell.",
+     "zeig": "Neu für Freitag: Brendan Dolan. Er ist seit 9 Jahren bei der WM nie in Runde 1 rausgeflogen. Dazu Mickey Mansell."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [
+    {
+     "sag": "Fußball: sechsundzwanzig Spiele für Samstag gerechnet, kein Tipp. Kurts Kasse: zehntausendneunhundertvierundachtzig Euro, knapp zehn Prozent im Plus.",
+     "zeig": "Fußball: 26 Spiele für Samstag gerechnet, kein Tipp. Kurts Kasse: 10.984 €, knapp 10 % im Plus."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "3 Darts-Tipps offen · 3.000 €",
+    "Wie viele gehen durch?"
+   ],
+   "sprecher": [
+    "Drei Tipps offen, dreitausend Euro. Wie viele gehen durch?"
+   ]
+  }
+ ]
+}
