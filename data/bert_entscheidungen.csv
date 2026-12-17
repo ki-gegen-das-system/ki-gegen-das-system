@@ -124,3 +124,7 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-16 17:20,QQQ,SHORT,Checkliste 5/5 · 47 Stück · Ausbruch nach unten,630.55
 2026-12-16 17:20,QQQ,SCHUTZ,"Stop 632,27 · Ziel 627,11 · Risiko 81 $",630.55
 2026-12-16 17:43,QQQ,EINDECKEN,"Stop-Loss bei 632,38 (-61,84 $)",632.38
+2026-12-17 17:05,AMZN,KAUF,Checkliste 5/5 · 116 Stück · Ausbruch nach oben,257.95
+2026-12-17 17:05,AMZN,SCHUTZ,"Stop 257,06 · Ziel 259,72 · Risiko 103 $",257.95
+2026-12-17 17:10,AAPL,KAUF,Checkliste 5/5 · 91 Stück · Ausbruch nach oben,327.88
+2026-12-17 17:10,AAPL,SCHUTZ,"Stop 327,15 · Ziel 329,34 · Risiko 67 $",327.88
