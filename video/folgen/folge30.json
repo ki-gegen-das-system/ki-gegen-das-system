@@ -33,10 +33,6 @@
     {
      "sag": "Niko Springer gewinnt drei zu zwei, erst im Tie-Break des letzten Satzes. Labanauskas verliert eins zu drei.",
      "zeig": "Niko Springer gewinnt 3:2, erst im Tie-Break des letzten Satzes. Labanauskas verliert 1:3."
-    },
-    {
-     "sag": "Pilgrim gegen Evans spielt erst spät am Abend. Das Ergebnis kommt im nächsten Video.",
-     "zeig": "Pilgrim gegen Evans spielt erst spät am Abend. Das Ergebnis kommt im nächsten Video."
     }
    ]
   },
@@ -58,12 +54,8 @@
    "bots": [
     "kurt"
    ],
-   "sprecher": [
-    {
-     "sag": "Fußball: sechsundzwanzig Spiele für Samstag gerechnet, kein Tipp. Kurts Kasse: zehntausendneunhundertvierundachtzig Euro, knapp zehn Prozent im Plus.",
-     "zeig": "Fußball: 26 Spiele für Samstag gerechnet, kein Tipp. Kurts Kasse: 10.984 €, knapp 10 % im Plus."
-    }
-   ]
+   "sprecher": [],
+   "min_dauer": 3.0
   },
   {
    "typ": "frage",

@@ -228,66 +228,6 @@
   },
   {
    "szene": "s3",
-   "datei": "04.wav",
-   "dauer": 4.759,
-   "text": "Dazu Apple, auch mit Gewinnziel. Zwei Trades, zwei Treffer.",
-   "hash": "c500b29e5276bd9eedeb93d02a9142add8fffa87",
-   "pruefung": 0.95,
-   "woerter": [
-    [
-     "Dazu",
-     0.0,
-     0.38
-    ],
-    [
-     "Apple",
-     0.38,
-     0.86
-    ],
-    [
-     "auch",
-     0.86,
-     1.38
-    ],
-    [
-     "mit",
-     1.38,
-     1.64
-    ],
-    [
-     "Gewinn",
-     1.64,
-     2.02
-    ],
-    [
-     "-Siehlen,",
-     2.02,
-     2.4
-    ],
-    [
-     "zwei",
-     2.8,
-     3.04
-    ],
-    [
-     "Trades,",
-     3.04,
-     3.6
-    ],
-    [
-     "zwei",
-     3.94,
-     4.2
-    ],
-    [
-     "Treffer.",
-     4.2,
-     4.62
-    ]
-   ]
-  },
-  {
-   "szene": "s4",
    "datei": "05.wav",
    "dauer": 7.386,
    "text": "Momentum-Max, der zweite Bot, stand bei Börsenschluss über achthundert Dollar im Plus. Aber nur auf dem Papier.",
@@ -387,7 +327,7 @@
    ]
   },
   {
-   "szene": "s4",
+   "szene": "s3",
    "datei": "06.wav",
    "dauer": 5.76,
    "text": "Fünf Aktien konnte er nicht verkaufen. Sie liegen über Nacht, und das Plus schwankt schon.",
@@ -472,7 +412,7 @@
    ]
   },
   {
-   "szene": "s5",
+   "szene": "s4",
    "datei": "07.wav",
    "dauer": 6.189,
    "text": "Bert holt das meiste von gestern zurück. Max liegt vorne, aber mit offenen Aktien.",
@@ -552,7 +492,7 @@
    ]
   },
   {
-   "szene": "s6",
+   "szene": "s5",
    "datei": "08.wav",
    "dauer": 3.697,
    "text": "Fünf Aktien über Nacht. Bleibt das Plus bis morgen?",

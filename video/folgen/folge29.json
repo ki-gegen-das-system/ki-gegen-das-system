@@ -34,15 +34,6 @@
    ]
   },
   {
-   "typ": "bilanz",
-   "sprecher": [
-    {
-     "sag": "Dazu Apple, auch mit Gewinnziel. Zwei Trades, zwei Treffer.",
-     "zeig": "Dazu Apple, auch mit Gewinnziel. 2 Trades, 2 Treffer."
-    }
-   ]
-  },
-  {
    "typ": "konto",
    "bot": "max",
    "sprecher": [

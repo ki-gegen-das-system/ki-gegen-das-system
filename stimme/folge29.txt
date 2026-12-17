@@ -2,8 +2,7 @@
 s1|Plus dreihundertvierzehn Dollar an einem Tag.
 s1|Bert ist ein mit KI gebauter Bot. Er handelt Aktien mit Spielgeld. Heute war sein bester Tag bisher.
 s2|Siebzehn Uhr fünf: Amazon bricht nach oben aus, Bert kauft. Achtzehn Uhr zweiunddreißig: Gewinnziel erreicht.
-s3|Dazu Apple, auch mit Gewinnziel. Zwei Trades, zwei Treffer.
-s4|Momentum-Max, der zweite Bot, stand bei Börsenschluss über achthundert Dollar im Plus. Aber nur auf dem Papier.
-s4|Fünf Aktien konnte er nicht verkaufen. Sie liegen über Nacht, und das Plus schwankt schon.
-s5|Bert holt das meiste von gestern zurück. Max liegt vorne, aber mit offenen Aktien.
-s6|Fünf Aktien über Nacht. Bleibt das Plus bis morgen?
+s3|Momentum-Max, der zweite Bot, stand bei Börsenschluss über achthundert Dollar im Plus. Aber nur auf dem Papier.
+s3|Fünf Aktien konnte er nicht verkaufen. Sie liegen über Nacht, und das Plus schwankt schon.
+s4|Bert holt das meiste von gestern zurück. Max liegt vorne, aber mit offenen Aktien.
+s5|Fünf Aktien über Nacht. Bleibt das Plus bis morgen?
