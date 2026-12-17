@@ -375,3 +375,46 @@ STATUS 2026-12-15: nichts Gutes gefunden (heute: Doppel-Momentum nach Antonacci 
   Merkposten für „Kombinationen“: nichts (Teil B ≈ 0).
   Versuche: Haupt + x2 + B + 5 Nachbarn + 1 Gegenprobe = 9 → Zähler 261. Code: forschung/wochen_umkehr.py.
 STATUS 2026-12-16: nichts Gutes gefunden (heute: Wochen-Umkehr – 10 Wochen-Verlierer der 76 großen Aktien)
+
+### 17.12. – Idee 11: Volatilitäts-Prämie – VIXY leer verkaufen mit Contango-Filter (Regel VOR dem Rechnen festgelegt)
+- Wert: VIXY (kauft laufend 1–2-Monats-VIX-Futures; verliert im Normalfall durch „Contango“ jeden Monat Wert, springt
+  aber bei Panik nach oben). Idee: diesen Dauerverlust als Leerverkäufer einsammeln, aber nur in ruhigen Phasen.
+- Hauptregel: jeden Handelstag am Schlusskurs prüfen: VIXY schließt **unter seiner 50-Tage-Linie** → ab nächster
+  Eröffnung VIXY leer verkaufen in Höhe von **50 % des Kontos** (täglich zur Eröffnung auf −50 % zurückgestellt),
+  sonst Bargeld. Kein Zins auf Bargeld/Leerverkaufserlös (vorsichtig).
+- Kosten: 2 bp je Seite auf den tatsächlichen Umschlag (inkl. tägliches Zurückstellen), Test mit 4 bp.
+  **Leihgebühr 5 %/Jahr** auf den leer verkauften Betrag (vorsichtig, wie in der Idee notiert).
+- Rendite-Abschnitt Eröffnung→Eröffnung (Sprünge über Nacht, z. B. 05./06.02.2018, voll drin). Splits (VIXY 1:4)
+  herausgerechnet.
+- Nachbarn: 20- und 100-Tage-Linie; nur freitags prüfen; Höhe 100 % statt 50 % (zeigt das Pleite-Risiko);
+  Filter „SPY über 200-Tage-Linie“ statt VIXY-Linie. Gegenprobe: immer leer (ohne Filter); Leihgebühr 0,5 % statt 5 %.
+- Zeiträume: Entwicklung 2016–2022 (nach 100 Tagen Anlauf), Prüfung 2023–2024, Rest 2025–2026. Sharpe √252 auf
+  Tagesrenditen des Kontos (mit Zinseszins), dazu größter Einbruch, schlimmster Tag. Vergleich SPY halten. Hürde wie
+  immer (SUCHE.md Punkt 6). Zusätzlich ehrlich zeigen: Zusammenhang mit SPY (Korrelation) – Volatilität leer zu
+  verkaufen ist im Kern eine Wette auf ruhige Börsen, also kein „unabhängiger“ Effekt.
+- **Ergebnis Idee 11:** ✗ kein Kandidat. Werte ab Okt. 2016 (nach 200 Tagen Anlauf), Kosten + Leihe drin, Konto mit
+  Zinseszins. VIXY-Zusammenlegungen (1:5 2016, 1:4 2017, 1:4 2021, 1:5 2023, 1:4 2024) herausgerechnet. Plausibel:
+  VIXY verliert fast jedes Jahr stark (2016 −70, 2017 −71, 2019 −67, 2021 −75, 2023 −73 %), aber 2018 +73 %, 2020 +15 %;
+  größte Sprünge Eröffnung→Eröffnung: 05.08.2024 +66 %, 06.02.2018 +57 %, 16.03.2020 +30 %, 09.04.2025 +29 %.
+  Vergleich SPY halten: Sharpe 0,61 / 1,71 / 0,70 (Einbruch −32 / −10 / −20 %).
+  - Hauptregel (VIXY < 50-Tage-Linie, −50 %): Sharpe **0,24 / 0,13 / 0,08**, Endwert +20 / ±0 / −1 %, Trades 52 / 17 / 18
+    (= 87), Jahre 2016 +12, 2017 +35, 2018 −10, 2019 +22, 2020 −17, 2021 +23, 2022 −29, 2023 +20, 2024 −17, 2025 +7,
+    2026 −8 %; größter Einbruch −45 / −30 / −20 %, schlimmster Tag −11 / −11 / −13 %. Korrelation mit SPY +0,5 bis +0,6.
+    Kosten x2: 0,23 / 0,12 / 0,07.
+  - Nachbarn: 20 Tage 0,52 / 0,47 / −0,19; 100 Tage 0,36 / 0,54 / −0,16 (schlimmster Tag −29 %); nur freitags
+    0,40 / 0,52 / 0,99; Höhe 100 % 0,24 / 0,13 / 0,08, aber Einbruch −77 % und Endwert −7 % (Hebel frisst alles);
+    Filter SPY > 200-Tage-Linie 0,36 / 0,41 / 0,16 (Einbruch −59 %, schlimmster Tag −33 %).
+  - Gegenproben: immer leer ohne Filter 0,37 / 0,62 / 0,17 (Einbruch −69 %, Korr. SPY +0,8); Leihe 0,5 % statt 5 %
+    0,31 / 0,21 / 0,15 – auch mit billiger Leihe weit weg.
+  - Urteil: Fällt in jedem Punkt durch: Sharpe überall weit unter 0,8, nur 4 von 7 bzw. 1 von 2 Jahren im Plus, < 100
+    Trades, klar schlechter als SPY halten. Warum, obwohl VIXY jedes Jahr −70 % macht? (1) Die Sprünge kommen über
+    Nacht, bevor der Filter reagiert (Aug. 2024, Feb. 2018); (2) der Filter steigt nach dem Sprung aus und verpasst
+    dann genau den schnellen Rückgang danach – er kostet mehr als er schützt (immer leer ist besser als die
+    Hauptregel!); (3) täglich auf −50 % zurückstellen heißt nach Verlusten nachverkaufen (teuer) und nach Gewinnen
+    zurückkaufen; (4) die Leihgebühr frisst einen Teil. Und: es ist im Kern nur eine versteckte Wette auf steigende
+    Aktien (Korrelation bis +0,8), mit schlimmeren Abstürzen als SPY.
+    Für den Kanal: „VIX-ETF shorten, der verliert doch jedes Jahr 70 %“ – in diesen Daten schlechter als SPY halten,
+    mit Tagesverlusten bis −33 %. Genau so sind 2018 Fonds wie XIV an einem einzigen Tag pleite gegangen.
+  Merkposten für „Kombinationen“: nichts (hängt am Aktienmarkt, kein unabhängiger Baustein).
+  Versuche: Haupt + x2 + 5 Nachbarn + 2 Gegenproben = 9 → Zähler 270. Code: forschung/vola_praemie.py.
+STATUS 2026-12-17: nichts Gutes gefunden (heute: Volatilitäts-Prämie – VIXY leer mit 50-Tage-Linie)
