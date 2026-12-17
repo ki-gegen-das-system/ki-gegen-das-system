@@ -200,3 +200,6 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-17 20:30,AAPL,Verkauf,67,328.68,-24.80,-0.11
 2026-12-17 20:30,META,Verkauf,14,704.41,68.88,0.70
 2026-12-17 20:30,META,Kauf,14,704.99,,
+2026-12-17 21:30,META,Verkauf,14,703.60,-19.46,-0.20
+2026-12-17 21:30,META,Kauf,14,703.82,,
+2026-12-17 21:57,SPY,Verkauf,30,718.08,235.17,1.10

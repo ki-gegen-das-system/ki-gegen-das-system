@@ -186,3 +186,22 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-17 20:30,AAPL,VERKAUF,"zurück in der Rauschzone: Kurs 328,74 | Zone 323,83–328,95, Ø 327,85",328.74
 2026-12-17 20:30,META,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 704,17 | Zone 667,89–702,26, Ø 704,26",704.17
 2026-12-17 20:30,META,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 704,17, Grenze 702,26 · 14 Stück · Hebel 0.8x",704.17
+2026-12-17 21:30,META,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 703,86 | Zone 667,80–702,35, Ø 704,31",703.86
+2026-12-17 21:30,META,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 703,86, Grenze 702,35 · 14 Stück · Hebel 0.8x",703.86
+2026-12-17 21:40,AMZN,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,259.63
+2026-12-17 21:40,META,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,703.71
+2026-12-17 21:40,MSFT,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,439.11
+2026-12-17 21:40,NVDA,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,137.93
+2026-12-17 21:40,QQQ,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,665.36
+2026-12-17 21:40,SPY,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,717.48
+2026-12-17 21:55,AMZN,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),259.00
+2026-12-17 21:55,AMZN,FEHLER,Not-Aus: Position ließ sich nicht schließen,259.00
+2026-12-17 21:55,META,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),703.85
+2026-12-17 21:55,META,FEHLER,Not-Aus: Position ließ sich nicht schließen,703.85
+2026-12-17 21:55,MSFT,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),438.97
+2026-12-17 21:55,MSFT,FEHLER,Not-Aus: Position ließ sich nicht schließen,438.97
+2026-12-17 21:55,NVDA,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),137.77
+2026-12-17 21:55,NVDA,FEHLER,Not-Aus: Position ließ sich nicht schließen,137.77
+2026-12-17 21:55,QQQ,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),666.40
+2026-12-17 21:55,QQQ,FEHLER,Not-Aus: Position ließ sich nicht schließen,666.40
+2026-12-17 21:55,SPY,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),717.82
