@@ -197,3 +197,6 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-17 17:00,META,Kauf,14,699.49,,
 2026-12-17 17:00,TSLA,Verkauf,17,375.57,-71.50,-1.11
 2026-12-17 18:00,AAPL,Kauf,67,329.05,,
+2026-12-17 20:30,AAPL,Verkauf,67,328.68,-24.80,-0.11
+2026-12-17 20:30,META,Verkauf,14,704.41,68.88,0.70
+2026-12-17 20:30,META,Kauf,14,704.99,,

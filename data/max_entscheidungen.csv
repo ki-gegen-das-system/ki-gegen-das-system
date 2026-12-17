@@ -183,3 +183,6 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-17 17:00,META,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 699,42, Grenze 699,41 · 14 Stück · Hebel 0.8x",699.42
 2026-12-17 17:00,TSLA,VERKAUF,"zurück in der Rauschzone: Kurs 375,24 | Zone 358,85–377,87, Ø 377,10",375.24
 2026-12-17 18:00,AAPL,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 328,99, Grenze 328,86 · 67 Stück · Hebel 1.8x",328.99
+2026-12-17 20:30,AAPL,VERKAUF,"zurück in der Rauschzone: Kurs 328,74 | Zone 323,83–328,95, Ø 327,85",328.74
+2026-12-17 20:30,META,VERKAUF,"unter den Tagesdurchschnitt gefallen: Kurs 704,17 | Zone 667,89–702,26, Ø 704,26",704.17
+2026-12-17 20:30,META,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 704,17, Grenze 702,26 · 14 Stück · Hebel 0.8x",704.17
