@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie).
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -58,11 +58,16 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       Achtung: Aktienliste ist von 2026 → Überlebens-Verzerrung, Ergebnis wird zu gut; ehrlich erwähnen
 - [x] (17.12. ✗, Sharpe 0,24/0,13/0,08 – immer leer 0,37/0,62/0,17, Tagesverlust bis −33 %, < SPY) (neu 14.12.) Volatilitäts-Prämie: VIXY leer verkaufen nur, wenn VIXY unter seiner 50-Tage-Linie (Contango);
       Leihgebühr vorsichtig mit 5 %/Jahr ansetzen, Absturz-Risiko (Feb. 2018, März 2020) ehrlich zeigen
-- [ ] (neu 16.12.) Drift nach großem Sprung über Nacht (Ersatz für Gewinn-Überraschung/PEAD): große Aktie öffnet
+- [x] (18.12. ✗, Sharpe 0,48/1,95/1,06 < gleich gewichtet 0,88/1,90/0,86; Prüfung lebt von MSTR/SMCI/COIN) (neu 16.12.) Drift nach großem Sprung über Nacht (Ersatz für Gewinn-Überraschung/PEAD): große Aktie öffnet
       > +5 % über Vortagesschluss bei mind. doppeltem Volumen → ab nächster Eröffnung 20 Tage halten. Vergleich
       wieder mit „alle 76 gleich gewichtet“ (Überlebens-Verzerrung!), nicht nur SPY
 - [ ] (neu 16.12.) Nähe zum 52-Wochen-Hoch (George/Hwang 2004) im Querschnitt der 76 Aktien, monatlich die 10
       nächsten am Hoch kaufen – gleiche Warnung zur Überlebens-Verzerrung
+
+- [ ] (neu 18.12.) Sprung-Drift-Hauptregel von Idee 12 **unverändert** auf den Scanner-Daten (alle US-Aktien, keine
+      Rückschau-Liste → keine Überlebens-Verzerrung), nur liquide Werte (z. B. Kurs > 10 $, Dollar-Umsatz > 20 Mio.),
+      Kosten „kleinere“ (1 Cent + 2 bp). Kein Nachjustieren. Scanner-Artefakt läuft ca. 25.12. ab → bald machen
+      oder neu laden; vorher prüfen, ob die Scanner-Daten Tageskerzen mit Eröffnung + Umsatz enthalten.
 
 ## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
 1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
@@ -77,4 +82,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 17.12.2026: **270**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 18.12.2026: **281**. Weiter zählen im Abschnitt „Tägliche Suche“.

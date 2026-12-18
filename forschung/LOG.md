@@ -72,7 +72,7 @@ Mai 2024 veröffentlicht – typisch: Bekannte Effekte werden danach schwächer 
 Insgesamt geprüfte Varianten: ca. 150 (+ 2 Endtests).
 
 ## Tägliche Suche (ab 08.12.2026, Regeln in forschung/SUCHE.md)
-Versuchs-Zähler: 261 (Stand 16.12.)
+Versuchs-Zähler: 281 (Stand 18.12.)
 STATUS 2026-12-07: Suche eingerichtet – noch nichts Gutes gefunden.
 
 ### 08.12. – Idee 1: Pairs Trading auf Tagesbasis (Regel VOR dem Rechnen festgelegt)
@@ -418,3 +418,47 @@ STATUS 2026-12-16: nichts Gutes gefunden (heute: Wochen-Umkehr – 10 Wochen-Ver
   Merkposten für „Kombinationen“: nichts (hängt am Aktienmarkt, kein unabhängiger Baustein).
   Versuche: Haupt + x2 + 5 Nachbarn + 2 Gegenproben = 9 → Zähler 270. Code: forschung/vola_praemie.py.
 STATUS 2026-12-17: nichts Gutes gefunden (heute: Volatilitäts-Prämie – VIXY leer mit 50-Tage-Linie)
+
+### 18.12. – Idee 12: Drift nach großem Sprung über Nacht (Regel VOR dem Rechnen festgelegt)
+- Werte: alle 76 Einzelaktien in tage.npz (wie Idee 10, gleiche Split-/Abspaltungs-Bereinigung). **Achtung
+  Überlebens-Verzerrung:** Liste von 2026 → Vergleich vor allem mit „alle 76 gleich gewichtet halten“, nicht nur SPY.
+- Idee (Ersatz für Gewinn-Überraschung/PEAD, Bernard/Thomas 1989; Gap-Momentum): Ein großer Sprung nach oben über
+  Nacht mit viel Umsatz ist meist echte Neuigkeit (Quartalszahlen) – der Markt verdaut sie langsam, der Kurs driftet weiter.
+- Hauptregel: Am Schlusskurs von Tag t prüfen: Eröffnung t / Schluss t−1 − 1 **> +5 %** UND Dollar-Umsatz von Tag t
+  (Umsatz × Schlusskurs, unbereinigt → unabhängig von Splits) **≥ 2 ×** Durchschnitt der 20 Tage davor.
+  → Kauf zum Eröffnungskurs t+1, **20 Handelstage halten**, Verkauf zum Eröffnungskurs t+21.
+- Kapital: jede Position bekommt 1/10 des Kontos, höchstens 10 gleichzeitig; kommen mehr Signale, gewinnen die
+  größeren Sprünge, der Rest verfällt. Freies Geld ohne Zins. Nur lang.
+- Kosten: 2 bp je Seite, 3 bp für TSLA/MSTR/SMCI/COIN/PLTR; Test mit doppelten Kosten. Dividenden fehlen.
+- Teil B (zeigt, ob der Effekt überhaupt da ist): je Ereignis 20-Tage-Rendite MINUS Rendite „alle 76 gleich gewichtet“
+  im selben Fenster (Überrendite), Durchschnitt und Trefferquote je Zeitraum. Gegenprobe: Sprung nach UNTEN < −5 %.
+- Nachbarn: Sprung > 3 % / > 8 %; halten 10 / 40 Tage; ohne Umsatz-Bedingung; Umsatz ≥ 3 ×.
+- Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Sharpe √252 auf Tagesrenditen (Eröffnung→
+  Eröffnung), Konto mit Zinseszins. Hürde wie immer (SUCHE.md Punkt 6) + Hauptregel muss „alle 76 gleich gewichtet“
+  im Sharpe schlagen.
+- **Ergebnis Idee 12:** ✗ kein Kandidat. Werte ab März 2016, Kosten drin, Konto mit Zinseszins.
+  Vergleich: SPY halten Sharpe 0,65 / 1,71 / 0,70; **alle 76 gleich gewichtet 0,88 / 1,90 / 0,86**.
+  - Hauptregel (> +5 %, Umsatz ≥ 2×, 20 Tage, 10 Plätze): Sharpe **0,48 / 1,95 / 1,06**, Endwert +53 / +109 / +34 %,
+    Trades 295 / 131 / 107 (= 533), Jahre 2016 +10, 2017 +7, 2018 +8, 2019 +8, 2020 +5, 2021 ±0, 2022 +5, 2023 +35,
+    2024 +55, 2025 +9, 2026 +23 % (alle Jahre im Plus!); größter Einbruch −25 / −16 / −13 %; im Schnitt nur ~30–50 %
+    investiert. Kosten x2: 0,47 / 1,94 / 1,04 (Kosten egal).
+  - Teil B (Überrendite je Ereignis gegen „alle gleich gewichtet“, 20 Tage): Entw. Ø +0,5 % (Median −0,3 %, Treffer
+    48 %, t = +0,7 → kein Effekt); Prüf. Ø +6,3 % (Median +1,5 %, t = +3,7); Rest Ø +2,8 % (t = +1,9).
+    Gegenprobe Sprung nach unten: −0,9 / +1,3 / 0,0 % → nichts.
+  - Diagnose (warum ist die Prüfung so gut?): Die Überrendite 2023–24 stammt fast ganz von MSTR (20 Ereignisse,
+    Summe +589 %-Punkte), SMCI, COIN, PLTR – genau die Aktien, die nur WEGEN ihres späteren Erfolgs in der Liste von
+    2026 stehen. Ohne NVDA/SMCI/PLTR/MSTR/COIN/AVGO: Entw. Ø −0,7 % (t −1,2), Prüf. ±0,0 %, Rest +3,5 % (t +2,2).
+    → Der „Effekt“ in der Prüfung ist Überlebens-Verzerrung + Krypto-/KI-Blase, keine verlässliche Drift.
+  - Nachbarn: > 3 % **0,87 / 2,00 / 0,37** (447 Trades); > 8 % 0,67 / 2,10 / 0,88; 10 Tage 0,45 / 2,31 / 0,66;
+    40 Tage 0,50 / 2,03 / 0,62; ohne Umsatz 0,44 / 2,05 / 0,97; Umsatz ≥ 3× 0,55 / 1,71 / 1,51.
+  - Urteil: Entwicklung Sharpe 0,48 ≪ 0,8 und unter „alle gleich gewichtet“ (0,88) → durchgefallen. Kein Nachbar
+    schlägt die Gleichgewichtung in Entwicklung UND Prüfung UND Rest (> 3 % ist nur ein Nachbar, Rest 0,37). Ehrliche
+    Stärken: sehr gleichmäßig (jedes Jahr im Plus, kleine Einbrüche), wenige Kosten. Die bekannte PEAD-Drift ist bei
+    den größten US-Aktien in 2016–22 nicht messbar (passt zur Literatur: Effekt seit 2000ern stark geschrumpft).
+    Merkposten (NICHT nachjustieren, nur beobachten): Rest 2025–26 ohne Superstars t = +2,2 – könnte Zufall sein;
+    ehrlich prüfbar wäre das nur mit einer Aktienliste ohne Rückschau (Scanner-Daten = alle US-Aktien) oder vorwärts.
+    Für den Kanal: „Kauf nach dem Zahlen-Sprung“ sah 2023–24 super aus (+109 %) – aber nur wegen MSTR, SMCI & Co.,
+    die man 2023 nicht als „spätere Gewinner“ kennen konnte.
+  Merkposten für „Kombinationen“: evtl. als ruhiger Baustein (Korrelation zu prüfen), aber ohne eigenen Vorsprung.
+  Versuche: Haupt + x2 + B + Gegenprobe unten + 6 Nachbarn + 1 Diagnose = 11 → Zähler 281. Code: forschung/sprung_drift.py.
+STATUS 2026-12-18: nichts Gutes gefunden (heute: Drift nach großem Sprung über Nacht – 76 große Aktien)
