@@ -1,1 +1,470 @@
-{"stimme": "chatterbox", "clips": [{"szene": "s1", "datei": "01.wav", "dauer": 3.458, "text": "Plus siebzehnhundert Dollar. Durch zwei Fehler.", "hash": "0d5fa6788d02071e452c2c5c2e139b2a6c3a4ffc", "pruefung": 0.9, "woerter": [["plus", 0.0, 0.24], ["17h00", 0.24, 1.36], ["$.", 1.36, 1.74], ["Durch", 2.0, 2.38], ["zwei", 2.38, 2.74], ["Fehler", 2.74, 3.2]]}, {"szene": "s1", "datei": "02.wav", "dauer": 7.873, "text": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Gestern Abend konnte er fünf Aktien nicht verkaufen.", "hash": "b0d8dc9246e887f59a46a74a0437f9cb7b95a878", "pruefung": 0.98, "woerter": [["Max", 0.0, 0.26], ["ist", 0.26, 0.64], ["ein", 0.64, 0.96], ["mit", 0.96, 1.18], ["Kieh", 1.18, 1.54], ["gebauter", 1.54, 1.98], ["Boot,", 1.98, 2.26], ["er", 2.7, 2.82], ["handelt", 2.82, 3.26], ["Aktien", 3.26, 3.72], ["mit", 3.72, 3.86], ["Spielgeld,", 3.86, 4.4], ["gestern", 4.62, 5.0], ["Abend", 5.0, 5.36], ["konnte", 5.36, 5.84], ["er", 5.84, 6.1], ["fünf", 6.1, 6.36], ["Aktien", 6.36, 6.94], ["nicht", 6.94, 7.18], ["verkaufen.", 7.18, 7.72]]}, {"szene": "s2", "datei": "03.wav", "dauer": 6.82, "text": "Fehler zwei: Heute startet GitHub ihn nicht. Max wacht erst um siebzehn Uhr vierundvierzig auf.", "hash": "66e52e16d4bef630bd095f56602c934c1a4dd785", "pruefung": 1.0, "woerter": [["Fehler", 0.0, 0.34], ["2,", 0.34, 0.82], ["heute", 1.26, 1.52], ["startet", 1.52, 2.16], ["GitHub", 2.16, 2.54], ["ihn", 2.54, 2.88], ["nicht.", 2.88, 3.14], ["Max", 3.56, 3.94], ["wacht", 3.94, 4.3], ["erst", 4.3, 4.56], ["um", 4.56, 4.82], ["17", 4.82, 5.22], ["Uhr", 5.22, 5.52], ["44", 5.52, 6.12], ["auf.", 6.12, 6.6]]}, {"szene": "s2", "datei": "04.wav", "dauer": 6.06, "text": "Bis dahin sind die Kurse gestiegen. Zur Börsenöffnung wären es nur rund tausend Dollar gewesen.", "hash": "e73639924c4585453cbb2def2f3a5218a0d116ad", "pruefung": 0.98, "woerter": [["bis", 0.0, 0.16], ["dahin", 0.16, 0.76], ["sind", 0.76, 0.98], ["die", 0.98, 1.2], ["Kurse", 1.2, 1.6], ["gestiegen.", 1.6, 2.1], ["Zur", 2.56, 2.72], ["Börsenöffnung", 2.72, 3.6], ["wären", 3.6, 4.0], ["es", 4.0, 4.26], ["nur", 4.26, 4.5], ["rund", 4.5, 4.74], ["1000", 4.74, 5.16], ["Dollar", 5.16, 5.48], ["gewesen.", 5.48, 5.84]]}, {"szene": "s3", "datei": "05.wav", "dauer": 8.448, "text": "Börsen-Bert, der vorsichtige Bot: Nvidia bricht aus, nach achtundvierzig Minuten Gewinnziel. Plus dreihundertdreiundzwanzig Dollar.", "hash": "5b03de9809b7e8cecba24b15ace317e67ac876b9", "pruefung": 0.96, "woerter": [["Börsenbärt,", 0.0, 0.82], ["der", 0.94, 1.02], ["vorsichtige", 1.02, 1.7], ["Boot,", 1.7, 1.98], ["Nivedia", 2.42, 3.02], ["bricht", 3.02, 3.38], ["aus", 3.38, 3.66], ["nach", 3.66, 4.1], ["48", 4.1, 4.74], ["Minuten", 4.74, 5.2], ["Gewinnzieh", 5.2, 6.26], ["plus", 6.26, 6.5], ["323", 6.5, 8.0], ["Dollar.", 8.0, 8.28]]}, {"szene": "s5", "datei": "07.wav", "dauer": 3.907, "text": "Morgen kommt die ganze Woche mit zehnfachem Einsatz. Wer gewinnt?", "hash": "3969d67e78ddaaaf4e5235fc443d5a889b6ca929", "pruefung": 1.0, "woerter": [["Morgen", 0.0, 0.36], ["kommt", 0.36, 0.68], ["die", 0.68, 0.94], ["ganze", 0.94, 1.18], ["Woche", 1.18, 1.56], ["mit", 1.56, 1.92], ["10", 1.92, 2.2], ["-fachem", 2.2, 2.66], ["Einsatz.", 2.66, 3.12], ["Wer", 3.36, 3.5], ["gewinnt?", 3.5, 3.88]]}]}
+{
+ "stimme": "chatterbox",
+ "clips": [
+  {
+   "szene": "s1",
+   "datei": "01.wav",
+   "dauer": 3.458,
+   "text": "Plus siebzehnhundert Dollar. Durch zwei Fehler.",
+   "hash": "0d5fa6788d02071e452c2c5c2e139b2a6c3a4ffc",
+   "pruefung": 0.9,
+   "woerter": [
+    [
+     "plus",
+     0.0,
+     0.24
+    ],
+    [
+     "17h00",
+     0.24,
+     1.36
+    ],
+    [
+     "$.",
+     1.36,
+     1.74
+    ],
+    [
+     "Durch",
+     2.0,
+     2.38
+    ],
+    [
+     "zwei",
+     2.38,
+     2.74
+    ],
+    [
+     "Fehler",
+     2.74,
+     3.2
+    ]
+   ]
+  },
+  {
+   "szene": "s1",
+   "datei": "02.wav",
+   "dauer": 7.873,
+   "text": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Gestern Abend konnte er fünf Aktien nicht verkaufen.",
+   "hash": "b0d8dc9246e887f59a46a74a0437f9cb7b95a878",
+   "pruefung": 0.98,
+   "woerter": [
+    [
+     "Max",
+     0.0,
+     0.26
+    ],
+    [
+     "ist",
+     0.26,
+     0.64
+    ],
+    [
+     "ein",
+     0.64,
+     0.96
+    ],
+    [
+     "mit",
+     0.96,
+     1.18
+    ],
+    [
+     "Kieh",
+     1.18,
+     1.54
+    ],
+    [
+     "gebauter",
+     1.54,
+     1.98
+    ],
+    [
+     "Boot,",
+     1.98,
+     2.26
+    ],
+    [
+     "er",
+     2.7,
+     2.82
+    ],
+    [
+     "handelt",
+     2.82,
+     3.26
+    ],
+    [
+     "Aktien",
+     3.26,
+     3.72
+    ],
+    [
+     "mit",
+     3.72,
+     3.86
+    ],
+    [
+     "Spielgeld,",
+     3.86,
+     4.4
+    ],
+    [
+     "gestern",
+     4.62,
+     5.0
+    ],
+    [
+     "Abend",
+     5.0,
+     5.36
+    ],
+    [
+     "konnte",
+     5.36,
+     5.84
+    ],
+    [
+     "er",
+     5.84,
+     6.1
+    ],
+    [
+     "fünf",
+     6.1,
+     6.36
+    ],
+    [
+     "Aktien",
+     6.36,
+     6.94
+    ],
+    [
+     "nicht",
+     6.94,
+     7.18
+    ],
+    [
+     "verkaufen.",
+     7.18,
+     7.72
+    ]
+   ]
+  },
+  {
+   "szene": "s2",
+   "datei": "03.wav",
+   "dauer": 6.82,
+   "text": "Fehler zwei: Heute startet GitHub ihn nicht. Max wacht erst um siebzehn Uhr vierundvierzig auf.",
+   "hash": "66e52e16d4bef630bd095f56602c934c1a4dd785",
+   "pruefung": 1.0,
+   "woerter": [
+    [
+     "Fehler",
+     0.0,
+     0.34
+    ],
+    [
+     "2,",
+     0.34,
+     0.82
+    ],
+    [
+     "heute",
+     1.26,
+     1.52
+    ],
+    [
+     "startet",
+     1.52,
+     2.16
+    ],
+    [
+     "GitHub",
+     2.16,
+     2.54
+    ],
+    [
+     "ihn",
+     2.54,
+     2.88
+    ],
+    [
+     "nicht.",
+     2.88,
+     3.14
+    ],
+    [
+     "Max",
+     3.56,
+     3.94
+    ],
+    [
+     "wacht",
+     3.94,
+     4.3
+    ],
+    [
+     "erst",
+     4.3,
+     4.56
+    ],
+    [
+     "um",
+     4.56,
+     4.82
+    ],
+    [
+     "17",
+     4.82,
+     5.22
+    ],
+    [
+     "Uhr",
+     5.22,
+     5.52
+    ],
+    [
+     "44",
+     5.52,
+     6.12
+    ],
+    [
+     "auf.",
+     6.12,
+     6.6
+    ]
+   ]
+  },
+  {
+   "szene": "s2",
+   "datei": "04.wav",
+   "dauer": 6.06,
+   "text": "Bis dahin sind die Kurse gestiegen. Zur Börsenöffnung wären es nur rund tausend Dollar gewesen.",
+   "hash": "e73639924c4585453cbb2def2f3a5218a0d116ad",
+   "pruefung": 0.98,
+   "woerter": [
+    [
+     "bis",
+     0.0,
+     0.16
+    ],
+    [
+     "dahin",
+     0.16,
+     0.76
+    ],
+    [
+     "sind",
+     0.76,
+     0.98
+    ],
+    [
+     "die",
+     0.98,
+     1.2
+    ],
+    [
+     "Kurse",
+     1.2,
+     1.6
+    ],
+    [
+     "gestiegen.",
+     1.6,
+     2.1
+    ],
+    [
+     "Zur",
+     2.56,
+     2.72
+    ],
+    [
+     "Börsenöffnung",
+     2.72,
+     3.6
+    ],
+    [
+     "wären",
+     3.6,
+     4.0
+    ],
+    [
+     "es",
+     4.0,
+     4.26
+    ],
+    [
+     "nur",
+     4.26,
+     4.5
+    ],
+    [
+     "rund",
+     4.5,
+     4.74
+    ],
+    [
+     "1000",
+     4.74,
+     5.16
+    ],
+    [
+     "Dollar",
+     5.16,
+     5.48
+    ],
+    [
+     "gewesen.",
+     5.48,
+     5.84
+    ]
+   ]
+  },
+  {
+   "szene": "s3",
+   "datei": "05.wav",
+   "dauer": 8.448,
+   "text": "Börsen-Bert, der vorsichtige Bot: Nvidia bricht aus, nach achtundvierzig Minuten Gewinnziel. Plus dreihundertdreiundzwanzig Dollar.",
+   "hash": "5b03de9809b7e8cecba24b15ace317e67ac876b9",
+   "pruefung": 0.96,
+   "woerter": [
+    [
+     "Börsenbärt,",
+     0.0,
+     0.82
+    ],
+    [
+     "der",
+     0.94,
+     1.02
+    ],
+    [
+     "vorsichtige",
+     1.02,
+     1.7
+    ],
+    [
+     "Boot,",
+     1.7,
+     1.98
+    ],
+    [
+     "Nivedia",
+     2.42,
+     3.02
+    ],
+    [
+     "bricht",
+     3.02,
+     3.38
+    ],
+    [
+     "aus",
+     3.38,
+     3.66
+    ],
+    [
+     "nach",
+     3.66,
+     4.1
+    ],
+    [
+     "48",
+     4.1,
+     4.74
+    ],
+    [
+     "Minuten",
+     4.74,
+     5.2
+    ],
+    [
+     "Gewinnzieh",
+     5.2,
+     6.26
+    ],
+    [
+     "plus",
+     6.26,
+     6.5
+    ],
+    [
+     "323",
+     6.5,
+     8.0
+    ],
+    [
+     "Dollar.",
+     8.0,
+     8.28
+    ]
+   ]
+  },
+  {
+   "szene": "s5",
+   "datei": "06.wav",
+   "dauer": 3.907,
+   "text": "Morgen kommt die ganze Woche mit zehnfachem Einsatz. Wer gewinnt?",
+   "hash": "3969d67e78ddaaaf4e5235fc443d5a889b6ca929",
+   "pruefung": 1.0,
+   "woerter": [
+    [
+     "Morgen",
+     0.0,
+     0.36
+    ],
+    [
+     "kommt",
+     0.36,
+     0.68
+    ],
+    [
+     "die",
+     0.68,
+     0.94
+    ],
+    [
+     "ganze",
+     0.94,
+     1.18
+    ],
+    [
+     "Woche",
+     1.18,
+     1.56
+    ],
+    [
+     "mit",
+     1.56,
+     1.92
+    ],
+    [
+     "10",
+     1.92,
+     2.2
+    ],
+    [
+     "-fachem",
+     2.2,
+     2.66
+    ],
+    [
+     "Einsatz.",
+     2.66,
+     3.12
+    ],
+    [
+     "Wer",
+     3.36,
+     3.5
+    ],
+    [
+     "gewinnt?",
+     3.5,
+     3.88
+    ]
+   ]
+  }
+ ]
+}
