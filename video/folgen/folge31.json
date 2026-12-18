@@ -1,0 +1,88 @@
+{
+ "folge": 31,
+ "titel": "TRADING · 18.12.",
+ "datum": "2026-12-18",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+1.707 $",
+   "farbe": "gruen",
+   "symbol": "AMZN",
+   "zeilen": [
+    "Momentum-Max · 5 Aktien über Nacht",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus siebzehnhundert Dollar. Durch zwei Fehler.",
+     "zeig": "+1.707 $. Durch zwei Fehler."
+    },
+    {
+     "sag": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Gestern Abend konnte er fünf Aktien nicht verkaufen.",
+     "zeig": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Gestern Abend konnte er 5 Aktien nicht verkaufen."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "AMZN",
+   "bot": "max",
+   "sprecher": [
+    {
+     "sag": "Fehler zwei: Heute startet GitHub ihn nicht. Max wacht erst um siebzehn Uhr vierundvierzig auf.",
+     "zeig": "Fehler 2: Heute startet GitHub ihn nicht. Max wacht erst um 17:44 Uhr auf."
+    },
+    {
+     "sag": "Bis dahin sind die Kurse gestiegen. Zur Börsenöffnung wären es nur rund tausend Dollar gewesen.",
+     "zeig": "Bis dahin sind die Kurse gestiegen. Zur Börsenöffnung wären es nur rund 1.000 $ gewesen."
+    }
+   ],
+   "markierungen": [
+    {
+     "zeit": "17:44",
+     "text": "Max wacht auf"
+    }
+   ],
+   "linien": [
+    {
+     "preis": 257.25,
+     "text": "gekauft am 17.12.: 257,25 $",
+     "links": true
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "NVDA",
+   "sprecher": [
+    {
+     "sag": "Börsen-Bert, der vorsichtige Bot: Nvidia bricht aus, nach achtundvierzig Minuten Gewinnziel. Plus dreihundertdreiundzwanzig Dollar.",
+     "zeig": "Börsen-Bert, der vorsichtige Bot: Nvidia bricht aus, nach 48 Minuten Gewinnziel. +323 $."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [
+    {
+     "sag": "Heute Abend ist alles verkauft. Max liegt weit vorne, aber vor allem durch Glück.",
+     "zeig": "Heute Abend ist alles verkauft. Max liegt weit vorne – aber vor allem durch Glück."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Morgen: Wochenrückblick",
+    "Wer gewinnt die 10×-Woche?"
+   ],
+   "sprecher": [
+    "Morgen kommt die ganze Woche mit zehnfachem Einsatz. Wer gewinnt?"
+   ]
+  }
+ ]
+}

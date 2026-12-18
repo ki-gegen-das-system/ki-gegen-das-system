@@ -19,7 +19,7 @@ Szenen-Typen (Feld "typ"):
   kurt    – Kurts Rechnung (Tabelle):   optional "datum", "max" (Standard 5)
   tipps   – Kurts Tipps mit Ergebnis:   optional "von", "bis" (Anstoß-Datum JJJJ-MM-TT), "titel",
             "sport": "darts" | "fussball" (Update #15, Standard: beides),
-            "max" (Standard 5, höchstens 6 – dann etwas enger)
+            "max" (Standard 5, höchstens 6 – dann etwas enger), "ids": [spiel_id, ..] (nur diese Tipps)
   value   – Erklärung „Was heißt Value?" (Münzwurf)
   update  – Update-Hinweis:             "nummer", "titel", "punkte": [..]
   stand   – Zwischenstand Bert vs. Kurt in Prozent; optional "bots": ["bert", "max"] oder ["kurt"] (Update #15)
@@ -760,6 +760,8 @@ class Tipps(Scene):
                 ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%d")
         if von:
             rows = [r for r in rows if von <= kick(r) <= bis]
+        if self.s.get("ids"):   # nur bestimmte Tipps (spiel_id), z. B. ohne schon gezeigte
+            rows = [r for r in rows if r["spiel_id"] in self.s["ids"]]
         sport = self.s.get("sport")   # Update #15: "darts" oder "fussball" (Standard: beides)
         if sport == "darts":
             rows = [r for r in rows if r["liga_key"].startswith("darts")]

@@ -1,0 +1,8 @@
+# folge32 – automatisch aus video/folgen/folge32.json erzeugt
+s1|Minus dreitausend Euro. Drei Darts-Tipps, drei Niederlagen.
+s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung.
+s2|Pilgrim verliert null zu drei. Dolan verliert im letzten Satz, sechs zu fünf in den Legs. Mansell geht null zu drei unter.
+s3|Für Samstag: Veenstra und Pietreczko im Darts, beide in der Weltrangliste weit vor ihren Gegnern.
+s3|Kurt findet im Fußball wieder keinen Value. Darum sein Notfall-Tipp: Augsburg gegen Paderborn, fünfhundert Euro.
+s4|Kurts Kasse: tiefster Stand bisher.
+s5|Zwei Treffer, vier Nieten. Dreht sich das am Wochenende?

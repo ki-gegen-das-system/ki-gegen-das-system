@@ -1,0 +1,77 @@
+{
+ "folge": 32,
+ "titel": "TIPPS · 18.12.",
+ "datum": "2026-12-18",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "−3.000 €",
+   "farbe": "rot",
+   "symbol": null,
+   "zeilen": [
+    "3 Darts-Tipps · 3× verloren",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Minus dreitausend Euro. Drei Darts-Tipps, drei Niederlagen.",
+     "zeig": "−3.000 €. Drei Darts-Tipps, drei Niederlagen."
+    },
+    {
+     "sag": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung.",
+     "zeig": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "sport": "darts",
+   "ids": ["darts-20261217-1", "darts-20261218-1", "darts-20261218-2"],
+   "titel": "Darts-WM · Ergebnisse",
+   "sprecher": [
+    {
+     "sag": "Pilgrim verliert null zu drei. Dolan verliert im letzten Satz, sechs zu fünf in den Legs. Mansell geht null zu drei unter.",
+     "zeig": "Pilgrim verliert 0:3. Dolan verliert im letzten Satz, 6:5 in den Legs. Mansell geht 0:3 unter."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "von": "2026-12-19",
+   "bis": "2026-12-19",
+   "titel": "Neue Tipps · Samstag",
+   "sprecher": [
+    {
+     "sag": "Für Samstag: Veenstra und Pietreczko im Darts, beide in der Weltrangliste weit vor ihren Gegnern.",
+     "zeig": "Für Samstag: Veenstra und Pietreczko im Darts – beide in der Weltrangliste weit vor ihren Gegnern."
+    },
+    {
+     "sag": "Kurt findet im Fußball wieder keinen Value. Darum sein Notfall-Tipp: Augsburg gegen Paderborn, fünfhundert Euro.",
+     "zeig": "Kurt findet im Fußball wieder keinen Value. Darum sein Notfall-Tipp: Augsburg gegen Paderborn, 500 €."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [
+    {
+     "sag": "Kurts Kasse: tiefster Stand bisher.",
+     "zeig": "Kurts Kasse: tiefster Stand bisher."
+    }
+   ]
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Darts: 2 Treffer, 4 Nieten",
+    "Dreht sich das am Wochenende?"
+   ],
+   "sprecher": [
+    "Zwei Treffer, vier Nieten. Dreht sich das am Wochenende?"
+   ]
+  }
+ ]
+}
