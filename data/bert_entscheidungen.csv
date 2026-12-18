@@ -130,3 +130,6 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-17 17:10,AAPL,SCHUTZ,"Stop 327,15 · Ziel 329,34 · Risiko 67 $",327.88
 2026-12-17 18:26,AAPL,VERKAUF,"Gewinnziel bei 329,34 (+124,81 $)",329.34
 2026-12-17 18:32,AMZN,VERKAUF,"Gewinnziel bei 259,72 (+189,08 $)",259.72
+2026-12-18 17:15,NVDA,KAUF,Checkliste 5/5 · 218 Stück · Ausbruch nach oben,137.53
+2026-12-18 17:15,NVDA,SCHUTZ,"Stop 136,87 · Ziel 138,85 · Risiko 143 $",137.53
+2026-12-18 18:03,NVDA,VERKAUF,"Gewinnziel bei 138,90 (+323,42 $)",138.90
