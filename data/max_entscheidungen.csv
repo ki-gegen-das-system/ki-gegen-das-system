@@ -205,3 +205,15 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-17 21:55,QQQ,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),666.40
 2026-12-17 21:55,QQQ,FEHLER,Not-Aus: Position ließ sich nicht schließen,666.40
 2026-12-17 21:55,SPY,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),717.82
+2026-12-18 17:44,AMZN,VERKAUF,Position vom Vortag übrig – wird geschlossen,265.99
+2026-12-18 17:44,META,VERKAUF,Position vom Vortag übrig – wird geschlossen,713.55
+2026-12-18 17:44,MSFT,VERKAUF,Position vom Vortag übrig – wird geschlossen,449.85
+2026-12-18 17:44,NVDA,VERKAUF,Position vom Vortag übrig – wird geschlossen,137.78
+2026-12-18 17:44,QQQ,VERKAUF,Position vom Vortag übrig – wird geschlossen,674.89
+2026-12-18 17:44,SPY,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 726,12, Grenze 722,97 · 24 Stück · Hebel 1.4x",726.12
+2026-12-18 17:44,QQQ,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 673,77, Grenze 672,38 · 19 Stück · Hebel 1.0x",673.77
+2026-12-18 17:44,AAPL,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 338,03, Grenze 333,89 · 66 Stück · Hebel 1.8x",338.03
+2026-12-18 17:44,MSFT,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 449,96, Grenze 449,84 · 22 Stück · Hebel 0.8x",449.96
+2026-12-18 17:44,AMZN,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 265,68, Grenze 262,75 · 58 Stück · Hebel 1.2x",265.68
+2026-12-18 17:44,TSLA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 390,83, Grenze 381,05 · 18 Stück · Hebel 0.6x",390.83
+2026-12-18 18:00,MSFT,VERKAUF,"zurück in der Rauschzone: Kurs 449,54 | Zone 433,91–450,46, Ø 446,87",449.54
