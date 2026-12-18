@@ -26,7 +26,11 @@
   {
    "typ": "tipps",
    "sport": "darts",
-   "ids": ["darts-20261217-1", "darts-20261218-1", "darts-20261218-2"],
+   "ids": [
+    "darts-20261217-1",
+    "darts-20261218-1",
+    "darts-20261218-2"
+   ],
    "titel": "Darts-WM · Ergebnisse",
    "sprecher": [
     {
@@ -56,12 +60,8 @@
    "bots": [
     "kurt"
    ],
-   "sprecher": [
-    {
-     "sag": "Kurts Kasse: tiefster Stand bisher.",
-     "zeig": "Kurts Kasse: tiefster Stand bisher."
-    }
-   ]
+   "sprecher": [],
+   "min_dauer": 2.5
   },
   {
    "typ": "frage",

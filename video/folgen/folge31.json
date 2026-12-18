@@ -67,12 +67,8 @@
     "bert",
     "max"
    ],
-   "sprecher": [
-    {
-     "sag": "Heute Abend ist alles verkauft. Max liegt weit vorne, aber vor allem durch Glück.",
-     "zeig": "Heute Abend ist alles verkauft. Max liegt weit vorne – aber vor allem durch Glück."
-    }
-   ]
+   "sprecher": [],
+   "min_dauer": 3.0
   },
   {
    "typ": "frage",
