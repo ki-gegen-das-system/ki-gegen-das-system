@@ -217,3 +217,18 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-18 17:44,AMZN,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 265,68, Grenze 262,75 · 58 Stück · Hebel 1.2x",265.68
 2026-12-18 17:44,TSLA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 390,83, Grenze 381,05 · 18 Stück · Hebel 0.6x",390.83
 2026-12-18 18:00,MSFT,VERKAUF,"zurück in der Rauschzone: Kurs 449,54 | Zone 433,91–450,46, Ø 446,87",449.54
+2026-12-18 21:00,MSFT,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 453,19, Grenze 452,04 · 22 Stück · Hebel 0.8x",453.19
+2026-12-18 21:40,AAPL,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,336.97
+2026-12-18 21:40,AMZN,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,265.11
+2026-12-18 21:40,MSFT,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,452.90
+2026-12-18 21:40,QQQ,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,676.66
+2026-12-18 21:40,SPY,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,726.99
+2026-12-18 21:40,TSLA,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,388.78
+2026-12-18 21:55,AAPL,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),336.70
+2026-12-18 21:55,AAPL,FEHLER,Not-Aus: Position ließ sich nicht schließen,336.70
+2026-12-18 21:55,AMZN,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),264.40
+2026-12-18 21:55,AMZN,FEHLER,Not-Aus: Position ließ sich nicht schließen,264.40
+2026-12-18 21:55,MSFT,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),452.02
+2026-12-18 21:55,QQQ,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),677.03
+2026-12-18 21:55,SPY,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),726.59
+2026-12-18 21:55,TSLA,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),393.41
