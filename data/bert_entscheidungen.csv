@@ -133,3 +133,6 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-18 17:15,NVDA,KAUF,Checkliste 5/5 · 218 Stück · Ausbruch nach oben,137.53
 2026-12-18 17:15,NVDA,SCHUTZ,"Stop 136,87 · Ziel 138,85 · Risiko 143 $",137.53
 2026-12-18 18:03,NVDA,VERKAUF,"Gewinnziel bei 138,90 (+323,42 $)",138.90
+2026-12-18 18:20,TSLA,KAUF,Checkliste 5/5 · 76 Stück · Ausbruch nach oben,392.64
+2026-12-18 18:20,TSLA,SCHUTZ,"Stop 391,48 · Ziel 394,96 · Risiko 88 $",392.64
+2026-12-18 18:34,TSLA,VERKAUF,"Stop-Loss bei 391,40 (-97,45 $)",391.40

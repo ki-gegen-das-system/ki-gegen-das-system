@@ -77,3 +77,5 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-17 18:32,AMZN,Verkauf,116,259.72,189.08,0.63
 2026-12-18 17:15,NVDA,Kauf,218,137.42,,
 2026-12-18 18:03,NVDA,Verkauf,218,138.90,323.42,1.08
+2026-12-18 18:20,TSLA,Kauf,76,392.68,,
+2026-12-18 18:34,TSLA,Verkauf,76,391.40,-97.45,-0.33
