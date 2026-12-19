@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz).
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -62,9 +62,11 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       > +5 % über Vortagesschluss bei mind. doppeltem Volumen → ab nächster Eröffnung 20 Tage halten. Vergleich
       wieder mit „alle 76 gleich gewichtet“ (Überlebens-Verzerrung!), nicht nur SPY
 - [ ] (neu 16.12.) Nähe zum 52-Wochen-Hoch (George/Hwang 2004) im Querschnitt der 76 Aktien, monatlich die 10
-      nächsten am Hoch kaufen – gleiche Warnung zur Überlebens-Verzerrung
+      nächsten am Hoch kaufen – gleiche Warnung zur Überlebens-Verzerrung. (19.12.: Idee 14 zeigt, wie stark die 76er-Liste
+      täuscht → besser gleich auf den Scanner-Daten rechnen, solange das Artefakt lebt (bis 25.12.), sonst neu laden.)
 
-- [ ] (neu 18.12.) Sprung-Drift-Hauptregel von Idee 12 **unverändert** auf den Scanner-Daten (alle US-Aktien, keine
+- [x] (19.12. ✗, Sharpe +0,29 / −0,49 / −1,41, Überrendite je Sprung Ø −1,1 / −0,8 / −3,2 % → Effekt negativ; Idee 12 war
+      Überlebens-Verzerrung) (neu 18.12.) Sprung-Drift-Hauptregel von Idee 12 **unverändert** auf den Scanner-Daten (alle US-Aktien, keine
       Rückschau-Liste → keine Überlebens-Verzerrung), nur liquide Werte (z. B. Kurs > 10 $, Dollar-Umsatz > 20 Mio.),
       Kosten „kleinere“ (1 Cent + 2 bp). Kein Nachjustieren. Scanner-Artefakt läuft ca. 25.12. ab → bald machen
       oder neu laden; vorher prüfen, ob die Scanner-Daten Tageskerzen mit Eröffnung + Umsatz enthalten.
@@ -82,4 +84,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 18.12.2026: **281**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 19.12.2026: **292**. Weiter zählen im Abschnitt „Tägliche Suche“.

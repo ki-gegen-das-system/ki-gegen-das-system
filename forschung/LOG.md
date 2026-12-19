@@ -72,7 +72,7 @@ Mai 2024 veröffentlicht – typisch: Bekannte Effekte werden danach schwächer 
 Insgesamt geprüfte Varianten: ca. 150 (+ 2 Endtests).
 
 ## Tägliche Suche (ab 08.12.2026, Regeln in forschung/SUCHE.md)
-Versuchs-Zähler: 281 (Stand 18.12.)
+Versuchs-Zähler: 292 (Stand 19.12.)
 STATUS 2026-12-07: Suche eingerichtet – noch nichts Gutes gefunden.
 
 ### 08.12. – Idee 1: Pairs Trading auf Tagesbasis (Regel VOR dem Rechnen festgelegt)
@@ -462,3 +462,57 @@ STATUS 2026-12-17: nichts Gutes gefunden (heute: Volatilitäts-Prämie – VIXY 
   Merkposten für „Kombinationen“: evtl. als ruhiger Baustein (Korrelation zu prüfen), aber ohne eigenen Vorsprung.
   Versuche: Haupt + x2 + B + Gegenprobe unten + 6 Nachbarn + 1 Diagnose = 11 → Zähler 281. Code: forschung/sprung_drift.py.
 STATUS 2026-12-18: nichts Gutes gefunden (heute: Drift nach großem Sprung über Nacht – 76 große Aktien)
+
+### 19.12. – Idee 14: Sprung-Drift unverändert auf den Scanner-Daten (Regel VOR dem Rechnen festgelegt)
+- Warum: Idee 12 litt an der Überlebens-Verzerrung (Liste von 2026). Die Scanner-Daten (Lauf 45691734348) enthalten
+  Tageskerzen aller US-Aktien, auch später verschwundener („inactive“), die irgendwann Scanner-Kandidat waren.
+  Idee 13 (52-Wochen-Hoch) wird vorgezogen-übersprungen, weil das Scanner-Artefakt am 25.12. abläuft; sie kommt morgen.
+- Hauptregel **unverändert von Idee 12**: Signal am Schluss von Tag t, wenn Eröffnung t / Schluss t−1 − 1 > +5 % UND
+  Dollar-Umsatz t ≥ 2 × Ø der 20 Tage davor → Kauf Eröffnung t+1, 20 Handelstage halten, Verkauf Eröffnung t+21.
+  1/10 des Kontos je Position, max. 10 gleichzeitig, größere Sprünge zuerst, freies Geld ohne Zins, nur lang.
+- Liquiditäts-Filter (jetzt festgelegt, nur aus Vortagen → keine Zukunftsinfo): Schluss t−1 > 10 $, Ø Dollar-Umsatz
+  der 20 Tage vor t > 20 Mio. $, dazu die Scanner-Bedingung am Vortag (Ø-Volumen 14 T. > 1 Mio. Stück, ATR 14 T.
+  > 0,50 $), damit die Auswahl zu jedem Zeitpunkt nur bekannte Infos nutzt.
+- Kurse sind unbereinigt (raw) → Splits/Zusammenlegungen werden erkannt (Sprung über Nacht ≈ k oder 1/k bei passendem
+  Volumen-Sprung) und herausgerechnet; ein Signal an einem Split-Tag zählt nicht. Dividenden fehlen.
+- Kosten „kleinere“: 1 Cent/Aktie + 2 bp je Seite; Test mit doppelten Kosten.
+- Teil B: je Ereignis 20-Tage-Rendite minus SPY im selben Fenster (Überrendite), Ø/Median/Treffer/t-Wert je Zeitraum.
+- Nachbarn wie Idee 12: > 3 % / > 8 %; 10 / 40 Tage halten; ohne Umsatz-Bedingung; Umsatz ≥ 3 ×.
+- Zeiträume: Entwicklung 2018–2022 (Daten beginnen 2018), Prüfung 2023–2024, Rest 2025–2026. Sharpe √252 auf
+  Tagesrenditen (Eröffnung→Eröffnung), Konto mit Zinseszins. Vergleich SPY halten. Hürde wie immer (SUCHE.md Punkt 6).
+  Kein Nachjustieren.
+- **Ergebnis Idee 14:** ✗ kein Kandidat – im Gegenteil: ohne Rückschau-Liste ist die „Drift“ nach Sprüngen NEGATIV.
+  Daten: 8,7 Mio. Tageskerzen, 5.115 Werte, 02.01.2018 – 25.11.2026; 1.696 Splits/Zusammenlegungen erkannt und
+  herausgerechnet; liquide Werte pro Tag: Median 960. Achtung: Das Scanner-Universum enthält auch ETFs (viele Hebel-
+  und Gegen-ETFs wie MUU, CONL, UVIX, AMDL) – die Regel von Idee 12 sagt nichts dazu, darum zählt die Hauptregel MIT
+  ihnen; eine Diagnose ohne sie steht unten. Delistings: Position endet am letzten verfügbaren Schlusskurs; ein
+  Rest-Verlust danach fehlt (macht das Ergebnis eher zu gut, nicht zu schlecht). Einzelne Datenfehler (z. B. WFF +3.180 % an einem Tag) kommen vor.
+  Vergleich: SPY halten Sharpe 0,46 / 1,71 / 0,67; alle liquiden Werte gleich gewichtet 0,28 / 0,83 / 0,44.
+  - Hauptregel (> +5 %, Umsatz ≥ 2×, 20 Tage, 10 Plätze): Sharpe **+0,29 / −0,49 / −1,41**, Endwert +14 / −44 / −81 %,
+    Trades 617 / 249 / 238, Jahre 2018 −10, 2019 +65, 2020 +102, 2021 −28, 2022 −47, 2023 −10, 2024 −38, 2025 −58,
+    2026 −56 %; größter Einbruch −81 / −53 / −85 %. Kosten x2: 0,26 / −0,52 / −1,44. Konto schwankt bis ±10 % am Tag.
+  - Teil B (Überrendite je Ereignis gegen SPY, 20 Tage, ohne Kosten): Entw. Ø −1,1 % (Median −1,7 %, Treffer 44 %,
+    t −2,6, 4.514 Ereignisse); Prüf. Ø −0,8 % (Median −1,7 %, t −1,8); Rest Ø −3,2 % (Median −3,0 %, t −7,2).
+    Auch ohne die extremsten 1 % oben/unten negativ.
+  - Diagnose ohne ETF-ähnliche Werte (grob erkannt über Korrelation > 0,95 mit einem anderen Wert, 931 Werte raus,
+    leider auch ein paar echte Aktien): Hauptregel −0,22 / −0,13 / +0,24 (Endwert −61 / −22 / −60 %); Teil B
+    Ø −0,9 / −1,4 / −3,7 % (t −2,2 / −2,9 / −8,3). → Nicht die ETFs sind schuld.
+  - Validierung (gleicher Code, nur die Werte aus tage.npz = Rückschau-Liste von 2026): Teil B +1,3 / +4,7 / +0,5 %
+    (t +1,1 / +2,7 / +0,3) – das ist das positive Bild von Idee 12. Gleiche Regel, gleicher Code, nur andere Liste →
+    das Plus von Idee 12 war Überlebens-Verzerrung, kein Effekt.
+  - Nachbarn (alle durchgefallen): > 3 % −0,28 / −0,02 / −0,87; > 8 % −0,18 / −0,66 / +0,47; 10 Tage −0,29 / +0,36 /
+    −0,80; 40 Tage −0,34 / −0,16 / +0,40; ohne Umsatz −0,01 / −0,21 / +0,29; Umsatz ≥ 3× −0,15 / −0,36 / −1,18
+    (Endwerte fast alle −20 bis −75 %).
+  - Urteil: Klar durchgefallen in jedem Punkt. Bei allen liquiden US-Aktien laufen Werte nach einem großen Sprung nach
+    oben im Schnitt SCHLECHTER als der Markt (passt zur Literatur über Aufmerksamkeits-Käufe: Kleinanleger kaufen
+    Schlagzeilen-Aktien zu teuer, danach geht es zurück). Achtung, das heißt NICHT, dass „Sprünge leer verkaufen“
+    funktioniert: Die Verteilung hat riesige Ausreißer nach oben (bis +450 % in 20 Tagen, z. B. QS 2020, TLRY 2018),
+    Leerverkauf solcher Werte ist teuer/oft unmöglich – wird hier nicht weiter verfolgt (wäre ein neuer Versuch mit
+    eigener vorher festgelegter Regel).
+    Für den Kanal: „Kauf, was nach Zahlen springt“ sah mit einer Liste heutiger Gewinner super aus (Idee 12: +109 % in
+    2023–24). Mit ALLEN Aktien von damals: −44 % in 2023–24 und −81 % in 2025–26. Lehrstück Überlebens-Verzerrung.
+  Merkposten für „Kombinationen“: nichts. Merkposten allgemein: Ergebnisse mit der 76er-Liste (Ideen 10, 12, 13) immer
+  skeptisch sehen; wo möglich auf den Scanner-Daten gegenprüfen (Artefakt läuft am 25.12.2026 ab).
+  Versuche: Haupt + x2 + B + 6 Nachbarn + 2 Diagnosen (ohne ETF, Validierung) = 11 → Zähler 292.
+  Code: forschung/sprung_scanner.py, forschung/sprung_scanner_etf.py (Daten: Scanner-Artefakt, nicht im Repo).
+STATUS 2026-12-19: nichts Gutes gefunden (heute: Sprung-Drift auf allen US-Aktien ohne Rückschau-Liste – Effekt negativ)
