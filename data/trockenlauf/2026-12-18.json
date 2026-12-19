@@ -1,0 +1,39 @@
+{
+ "datum": "2026-12-18",
+ "vollstaendig": true,
+ "stand_kerze_ny": "15:55",
+ "hinweis": "PROBELAUF – keine echten Trades. So hätte Bert 2.0 nach seinen Regeln (strategie.py) mit den echten Kursen gehandelt. Simulator wie im Backtest (backtest.py), 0,02 % Kursabweichung je Kauf/Verkauf.",
+ "trades": [
+  {
+   "tag": "2026-12-18",
+   "symbol": "NVDA",
+   "seite": "long",
+   "ein": "11:15",
+   "aus": "12:00",
+   "einstieg": 137.57,
+   "ausstieg": 138.85,
+   "stueck": 21,
+   "gewinn": 27.03,
+   "grund": "Gewinnziel",
+   "ein_berlin": "2026-12-18 17:15",
+   "aus_berlin": "2026-12-18 18:00"
+  },
+  {
+   "tag": "2026-12-18",
+   "symbol": "TSLA",
+   "seite": "long",
+   "ein": "12:20",
+   "aus": "12:30",
+   "einstieg": 392.72,
+   "ausstieg": 391.48,
+   "stueck": 7,
+   "gewinn": -8.66,
+   "grund": "Stop-Loss",
+   "ein_berlin": "2026-12-18 18:20",
+   "aus_berlin": "2026-12-18 18:30"
+  }
+ ],
+ "summe_usd": 18.37,
+ "checklisten_erfuellt": 2,
+ "checklisten_knapp": 111
+}

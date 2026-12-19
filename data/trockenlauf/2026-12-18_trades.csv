@@ -1,0 +1,5 @@
+zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
+2026-12-18 17:15,NVDA,Kauf,21,137.57,,
+2026-12-18 18:00,NVDA,Verkauf,21,138.85,27.03,0.93
+2026-12-18 18:20,TSLA,Kauf,7,392.72,,
+2026-12-18 18:30,TSLA,Verkauf,7,391.48,-8.66,-0.32
