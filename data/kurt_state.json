@@ -1,5 +1,5 @@
 {
-  "kasse": 5484.0,
+  "kasse": 6334.0,
   "gecheckt": [
     "cae480fb1195f0032554a268cb80eb44",
     "c24cf629b4eaf0ebc4ca2c5beb73747c",
@@ -464,119 +464,11 @@
     "757d17128db67ba3b3eb351149229ff8|tore",
     "757d17128db67ba3b3eb351149229ff8",
     "70331a1e2004af674f62c3517c3839c5",
-    "31348cffd76312794d62f735906f8617"
+    "31348cffd76312794d62f735906f8617",
+    "a93e4f2c350026246c0a25c01fc0ee76",
+    "4f1841a9aef77583f8479fb1c91b014b"
   ],
   "kandidaten": {
-    "026080c40e97796947786400a5843ec9": {
-      "liga": "Bundesliga",
-      "liga_key": "soccer_germany_bundesliga",
-      "heim": "Bayern Munich",
-      "gast": "Werder Bremen",
-      "anstoss": "2026-12-18T19:30:00Z",
-      "tipp": "Bayern Munich",
-      "quote": 1.35,
-      "fair": 0.7443381232485964,
-      "value": 1.0048564663856052
-    },
-    "a59c135ff20f24b122d68dc19653f8b5": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Frosinone",
-      "gast": "Lazio",
-      "anstoss": "2026-12-18T17:30:00Z",
-      "tipp": "Lazio",
-      "quote": 2.33,
-      "fair": 0.4323286479347128,
-      "value": 1.007325749687881
-    },
-    "2d1953b6e59e78fc4fa48b33501f0ed4": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Lecce",
-      "gast": "Inter Milan",
-      "anstoss": "2026-12-18T19:45:00Z",
-      "tipp": "Inter Milan",
-      "quote": 1.32,
-      "fair": 0.7620709213135607,
-      "value": 1.0059336161339
-    },
-    "dabea24cefadb8aaa223153c97fa0eb7": {
-      "liga": "2. Bundesliga",
-      "liga_key": "soccer_germany_bundesliga2",
-      "heim": "1. FC Nürnberg",
-      "gast": "VfL Osnabrück",
-      "anstoss": "2026-12-18T17:30:00Z",
-      "tipp": "1. FC Nürnberg",
-      "quote": 1.83,
-      "fair": 0.5438276625766042,
-      "value": 0.9952046225151857
-    },
-    "55a14bce29704111c3648050324caa1f": {
-      "liga": "2. Bundesliga",
-      "liga_key": "soccer_germany_bundesliga2",
-      "heim": "FC Energie Cottbus",
-      "gast": "Holstein Kiel",
-      "anstoss": "2026-12-18T17:30:00Z",
-      "tipp": "Holstein Kiel",
-      "quote": 1.95,
-      "fair": 0.502364380032714,
-      "value": 0.9796105410637923
-    },
-    "986482be02b11ae3818dd624e2463771": {
-      "liga": "Eredivisie",
-      "liga_key": "soccer_netherlands_eredivisie",
-      "heim": "SC Telstar",
-      "gast": "Willem II",
-      "anstoss": "2026-12-18T19:00:00Z",
-      "tipp": "SC Telstar",
-      "quote": 1.74,
-      "fair": 0.5697314498885752,
-      "value": 0.9913327228061207
-    },
-    "592b678b0f51776333175cc4990ca4fd": {
-      "liga": "Bundesliga",
-      "liga_key": "soccer_germany_bundesliga",
-      "heim": "FSV Mainz 05",
-      "gast": "1. FC Köln",
-      "anstoss": "2026-12-19T14:30:00Z",
-      "tipp": "FSV Mainz 05",
-      "quote": 1.94,
-      "fair": 0.510107560775166,
-      "value": 0.989608667903822
-    },
-    "89ba6600a4435ce9f3105249d817181f": {
-      "liga": "Bundesliga",
-      "liga_key": "soccer_germany_bundesliga",
-      "heim": "Augsburg",
-      "gast": "SC Paderborn",
-      "anstoss": "2026-12-19T14:30:00Z",
-      "tipp": "Augsburg",
-      "quote": 1.7,
-      "fair": 0.5992716567513545,
-      "value": 1.0187618164773027
-    },
-    "93366399c3dcfe51628430ae56bb543d": {
-      "liga": "Bundesliga",
-      "liga_key": "soccer_germany_bundesliga",
-      "heim": "Bayer Leverkusen",
-      "gast": "Eintracht Frankfurt",
-      "anstoss": "2026-12-19T14:30:00Z",
-      "tipp": "Bayer Leverkusen",
-      "quote": 1.5,
-      "fair": 0.6718692607742435,
-      "value": 1.0078038911613652
-    },
-    "49b6a52e56428849ae93399bf72cae75": {
-      "liga": "Bundesliga",
-      "liga_key": "soccer_germany_bundesliga",
-      "heim": "Elversberg",
-      "gast": "Hamburger SV",
-      "anstoss": "2026-12-19T14:30:00Z",
-      "tipp": "Elversberg",
-      "quote": 1.88,
-      "fair": 0.5378757583518882,
-      "value": 1.0112064257015496
-    },
     "97932228df42d4a81f22f3863058756c": {
       "liga": "Bundesliga",
       "liga_key": "soccer_germany_bundesliga",
@@ -588,50 +480,6 @@
       "fair": 0.32956706882061026,
       "value": 0.9985882185264491
     },
-    "fc73f0c76cc7c7d2a4c371486578dddd": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Brentford",
-      "gast": "Newcastle United",
-      "anstoss": "2026-12-19T12:30:00Z",
-      "tipp": "Brentford",
-      "quote": 2.0,
-      "fair": 0.5003961092734975,
-      "value": 1.000792218546995
-    },
-    "f5e520d67f4c776f3b24ba967e835d4c": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Bournemouth",
-      "gast": "Coventry City",
-      "anstoss": "2026-12-19T15:00:00Z",
-      "tipp": "Bournemouth",
-      "quote": 1.41,
-      "fair": 0.7086128969833275,
-      "value": 0.9991441847464918
-    },
-    "66284619d2539becc21eabc92bcfdc67": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Leeds United",
-      "gast": "Fulham",
-      "anstoss": "2026-12-19T15:00:00Z",
-      "tipp": "Leeds United",
-      "quote": 1.86,
-      "fair": 0.537312585391025,
-      "value": 0.9994014088273065
-    },
-    "071f9e0e91b0a046d4ea64ceb0634310": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Manchester City",
-      "gast": "Hull City",
-      "anstoss": "2026-12-19T15:00:00Z",
-      "tipp": "Manchester City",
-      "quote": 1.26,
-      "fair": 0.8013849189673395,
-      "value": 1.0097449978988478
-    },
     "6a21bda9a4928a268d1cf1c325cc4c2e": {
       "liga": "Premier League",
       "liga_key": "soccer_epl",
@@ -642,17 +490,6 @@
       "quote": 1.92,
       "fair": 0.528133045031865,
       "value": 1.0140154464611808
-    },
-    "4e063d889e9d5d8bc623315204500961": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Sevilla",
-      "gast": "Real Racing Club de Santander",
-      "anstoss": "2026-12-19T13:00:00Z",
-      "tipp": "Sevilla",
-      "quote": 1.56,
-      "fair": 0.6473348775893173,
-      "value": 1.009842409039335
     },
     "3e1b08cd98612c721defb58a375b1920": {
       "liga": "La Liga",
@@ -687,17 +524,6 @@
       "fair": 0.8882129421360987,
       "value": 1.0036806246137915
     },
-    "b857ec611e5bcede079ed808e01ddc22": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Sassuolo",
-      "gast": "Parma",
-      "anstoss": "2026-12-19T14:00:00Z",
-      "tipp": "Sassuolo",
-      "quote": 1.85,
-      "fair": 0.5327619868370931,
-      "value": 0.9856096756486222
-    },
     "63ec986b44f57f7b3ac8236fcb1f5436": {
       "liga": "Serie A",
       "liga_key": "soccer_italy_serie_a",
@@ -719,39 +545,6 @@
       "quote": 1.98,
       "fair": 0.5107123110932094,
       "value": 1.0112103759645545
-    },
-    "d68263f80e37846c3f4acd72ba4ce01f": {
-      "liga": "2. Bundesliga",
-      "liga_key": "soccer_germany_bundesliga2",
-      "heim": "VfL Wolfsburg",
-      "gast": "Arminia Bielefeld",
-      "anstoss": "2026-12-19T12:00:00Z",
-      "tipp": "VfL Wolfsburg",
-      "quote": 1.88,
-      "fair": 0.5200606697720622,
-      "value": 0.9777140591714769
-    },
-    "1f28fe807b802cbad109dce6cc6c4d7c": {
-      "liga": "2. Bundesliga",
-      "liga_key": "soccer_germany_bundesliga2",
-      "heim": "Karlsruher SC",
-      "gast": "Dynamo Dresden",
-      "anstoss": "2026-12-19T12:00:00Z",
-      "tipp": "Dynamo Dresden",
-      "quote": 2.6,
-      "fair": 0.3795633939965235,
-      "value": 0.9868648243909611
-    },
-    "2ff05e8e8937a89b83cd5a39dc6ece49": {
-      "liga": "2. Bundesliga",
-      "liga_key": "soccer_germany_bundesliga2",
-      "heim": "FC St. Pauli",
-      "gast": "Hertha Berlin",
-      "anstoss": "2026-12-19T12:00:00Z",
-      "tipp": "Hertha Berlin",
-      "quote": 2.43,
-      "fair": 0.4081528693939376,
-      "value": 0.9918114726272684
     },
     "08766679f4ad8f95c34742dba38da9df": {
       "liga": "2. Bundesliga",
@@ -1170,6 +963,28 @@
       "quote": 1.45,
       "fair": 0.6810161588924032,
       "value": 0.9874734303939846
+    },
+    "a93e4f2c350026246c0a25c01fc0ee76": {
+      "liga": "Primeira Liga",
+      "liga_key": "soccer_portugal_primeira_liga",
+      "heim": "Braga",
+      "gast": "Académico de Viseu",
+      "anstoss": "2026-12-22T18:45:00Z",
+      "tipp": "Braga",
+      "quote": 1.4,
+      "fair": 0.702497385142147,
+      "value": 0.9834963391990057
+    },
+    "4f1841a9aef77583f8479fb1c91b014b": {
+      "liga": "Primeira Liga",
+      "liga_key": "soccer_portugal_primeira_liga",
+      "heim": "Sporting Lisbon",
+      "gast": "Estoril",
+      "anstoss": "2026-12-22T20:45:00Z",
+      "tipp": "Sporting Lisbon",
+      "quote": 1.18,
+      "fair": 0.8461173215598743,
+      "value": 0.9984184394406516
     }
   },
   "notfall_wochenenden": [
