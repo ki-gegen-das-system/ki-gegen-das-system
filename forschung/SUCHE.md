@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien).
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -61,7 +61,7 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 - [x] (18.12. ✗, Sharpe 0,48/1,95/1,06 < gleich gewichtet 0,88/1,90/0,86; Prüfung lebt von MSTR/SMCI/COIN) (neu 16.12.) Drift nach großem Sprung über Nacht (Ersatz für Gewinn-Überraschung/PEAD): große Aktie öffnet
       > +5 % über Vortagesschluss bei mind. doppeltem Volumen → ab nächster Eröffnung 20 Tage halten. Vergleich
       wieder mit „alle 76 gleich gewichtet“ (Überlebens-Verzerrung!), nicht nur SPY
-- [ ] (neu 16.12.) Nähe zum 52-Wochen-Hoch (George/Hwang 2004) im Querschnitt der 76 Aktien, monatlich die 10
+- [x] (20.12. ✗, auf Scanner-Daten: Sharpe 0,28 / 0,84 / 0,90 < SPY 0,64 / 1,71 / 0,67; oberstes Zehntel ohne Vorsprung, t +0,05) (neu 16.12.) Nähe zum 52-Wochen-Hoch (George/Hwang 2004) im Querschnitt der 76 Aktien, monatlich die 10
       nächsten am Hoch kaufen – gleiche Warnung zur Überlebens-Verzerrung. (19.12.: Idee 14 zeigt, wie stark die 76er-Liste
       täuscht → besser gleich auf den Scanner-Daten rechnen, solange das Artefakt lebt (bis 25.12.), sonst neu laden.)
 
@@ -70,6 +70,11 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       Rückschau-Liste → keine Überlebens-Verzerrung), nur liquide Werte (z. B. Kurs > 10 $, Dollar-Umsatz > 20 Mio.),
       Kosten „kleinere“ (1 Cent + 2 bp). Kein Nachjustieren. Scanner-Artefakt läuft ca. 25.12. ab → bald machen
       oder neu laden; vorher prüfen, ob die Scanner-Daten Tageskerzen mit Eröffnung + Umsatz enthalten.
+
+- [ ] (neu 20.12.) Klassisches Querschnitts-Momentum 12−1 (Jegadeesh/Titman 1993) auf den Scanner-Daten: monatlich alle
+      liquiden Werte (Filter wie Idee 14) nach Rendite der letzten 12 Monate OHNE den letzten Monat sortieren, die 10 besten
+      kaufen, 1 Monat halten; Vergleich SPY + alle liquiden gleich gewichtet; Teil B Zehntel-Gruppen. Code-Gerüst:
+      forschung/hoch52_scanner.py. Scanner-Artefakt läuft ca. 25.12. ab → vorher machen oder neu laden.
 
 ## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
 1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
@@ -84,4 +89,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 19.12.2026: **292**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 20.12.2026: **300**. Weiter zählen im Abschnitt „Tägliche Suche“.

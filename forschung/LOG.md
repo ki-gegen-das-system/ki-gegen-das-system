@@ -516,3 +516,46 @@ STATUS 2026-12-18: nichts Gutes gefunden (heute: Drift nach großem Sprung über
   Versuche: Haupt + x2 + B + 6 Nachbarn + 2 Diagnosen (ohne ETF, Validierung) = 11 → Zähler 292.
   Code: forschung/sprung_scanner.py, forschung/sprung_scanner_etf.py (Daten: Scanner-Artefakt, nicht im Repo).
 STATUS 2026-12-19: nichts Gutes gefunden (heute: Sprung-Drift auf allen US-Aktien ohne Rückschau-Liste – Effekt negativ)
+
+### 20.12. – Idee 13: Nähe zum 52-Wochen-Hoch (George/Hwang 2004) auf den Scanner-Daten (Regel VOR dem Rechnen festgelegt)
+- Warum Scanner statt 76er-Liste: Idee 14 hat gezeigt, wie stark die Rückschau-Liste täuscht. Scanner-Daten = Tageskerzen
+  aller US-Werte, die irgendwann Scanner-Kandidat waren, auch verschwundene (Lauf 45691734348, läuft 25.12. ab).
+- Idee: Anleger trauen sich nicht, Aktien nahe ihrem Jahreshoch zu kaufen („Anker“) → gute Nachrichten werden dort
+  langsam eingepreist, Aktien nahe am Hoch laufen weiter besser als der Rest.
+- Hauptregel: Am letzten Handelstag jedes Monats (Schluss t) für jeden liquiden Wert (gleicher Filter wie Idee 14,
+  nur Vortage: Schluss t−1 > 10 $, Ø Dollar-Umsatz 20 T. > 20 Mio., Ø-Volumen 14 T. > 1 Mio. Stück, ATR 14 T. > 0,50 $,
+  kein Split-Tag) mit mind. 252 Handelstagen Vorgeschichte: Nähe = Schluss t / höchstes Hoch der letzten 252 Tage
+  (inkl. t, split-bereinigt). Die **10 Werte mit der größten Nähe** kaufen, je 1/10, zur Eröffnung t+1; halten bis
+  zur Eröffnung nach dem nächsten Monatsende, dann neu auswählen. Gleichstand: höherer Dollar-Umsatz zuerst. Nur lang.
+- Kosten „kleinere“ 1 Cent/Aktie + 2 bp je Seite, nur für Werte, die rein-/rausgehen (bleibende Werte werden nicht
+  nachgewichtet – kleine Vereinfachung); Test mit doppelten Kosten. Verschwindet ein Wert, endet er am letzten
+  Schlusskurs, der Platz bleibt bis zum Monatsende Bargeld. Dividenden fehlen. ETFs im Universum zählen mit (wie Idee 14).
+- Teil B (ist der Effekt da?): jeden Monat liquide Werte nach Nähe in 10 Gruppen; Monatsrendite (Eröffnung→Eröffnung)
+  oberste Gruppe minus alle liquiden gleich gewichtet, dazu unterste Gruppe; Ø, t-Wert je Zeitraum.
+- Nachbarn: 5 / 20 Werte; 26-Wochen-Hoch (126 Tage); ganze oberste Zehntel-Gruppe gleich gewichtet.
+  Diagnose: ohne ETF-ähnliche Werte (Erkennung aus sprung_scanner_etf.py).
+- Zeiträume: Entwicklung 2019–2022 (2018 geht als Vorgeschichte für das 52-Wochen-Hoch drauf), Prüfung 2023–2024,
+  Rest 2025–2026. Sharpe √252, Vergleich SPY halten UND alle liquiden gleich gewichtet. Hürde wie immer
+  (SUCHE.md Punkt 6). Kein Nachjustieren.
+- **Ergebnis Idee 13:** ✗ kein Kandidat. Daten wie Idee 14 (5.115 Werte, 02.01.2018 – 25.11.2026, 1.696 Splits
+  herausgerechnet), Kandidaten je Monatsende Median 928. Vergleich: SPY halten Sharpe 0,64 / 1,71 / 0,67;
+  alle liquiden gleich gewichtet 0,45 / 0,83 / 0,44.
+  - Hauptregel (10 nächste am 52-Wochen-Hoch, monatlich): Sharpe **0,28 / 0,84 / 0,90**, Endwert +16 / +27 / +33 %,
+    Trades 461 / 227 / 214, Jahre 2019 +15, 2020 +20, 2021 +8, 2022 −23, 2023 −5, 2024 +33, 2025 +46, 2026 −9 %
+    (nur 5 von 8 Jahren im Plus); größter Einbruch −28 / −17 / −21 %. Kosten x2: 0,24 / 0,79 / 0,85.
+    Die Auswahl landet oft bei ruhigen ETFs (VIG, DIA, DGRO, IJH …) – die sitzen naturgemäß nah am Hoch.
+  - Teil B (Zehntel-Gruppen gegen alle liquiden, Monatsrendite, ohne Kosten): oberste Gruppe Ø +0,03 / +0,09 / −0,19 %
+    pro Monat (t +0,05 / +0,22 / −0,39) → **kein Vorsprung der Werte am Hoch**. Unterste Gruppe (weit weg vom Hoch)
+    Ø −1,64 / −0,18 / −0,56 % (t −1,9 / −0,3 / −0,7) – nur in der Entwicklung schwach negativ, danach nichts.
+  - Nachbarn: 5 Werte 0,28 / 0,80 / 1,67 (Rest gut, Entwicklung schlecht); 20 Werte 0,52 / 0,65 / 0,87; oberstes
+    Zehntel 0,69 / 0,76 / 0,50; 26-Wochen-Hoch 0,27 / 1,27 / 0,84. Kein Nachbar besteht (Entwicklung überall < 0,8).
+  - Diagnose ohne ETF-ähnliche (932 raus): Hauptregel 0,29 / 0,43 / 0,35; Teil B oberste Gruppe −0,01 / +0,03 / −0,41 %.
+  - Urteil: Durchgefallen in jedem Punkt (Sharpe Entw 0,28 ≪ 0,8, schlechter als SPY in allen drei Zeiträumen, nur
+    62 % der Jahre im Plus). Der George/Hwang-Effekt (1963–2001 gemessen) ist bei liquiden US-Werten 2019–2026 nicht
+    da. Für den Kanal: „Kauf, was am Rekordhoch steht“ klingt schlau, bringt aber nichts – mit allen Aktien gerechnet
+    genauso gut wie blind alles kaufen, und schlechter als einfach SPY.
+  Merkposten für „Kombinationen“: nichts. Merkposten: „weit weg vom Hoch meiden“ war nur 2019–22 schwach (t −1,9) –
+  NICHT nachjustieren; wäre höchstens ein eigener, vorher festgelegter Versuch.
+  Versuche: Haupt + x2 + B + 4 Nachbarn + 1 Diagnose = 8 → Zähler 300. Code: forschung/hoch52_scanner.py
+  (Daten: Scanner-Artefakt, nicht im Repo).
+STATUS 2026-12-20: nichts Gutes gefunden (heute: Nähe zum 52-Wochen-Hoch auf allen US-Aktien)
