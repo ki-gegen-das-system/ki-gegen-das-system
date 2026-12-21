@@ -559,3 +559,19 @@ STATUS 2026-12-19: nichts Gutes gefunden (heute: Sprung-Drift auf allen US-Aktie
   Versuche: Haupt + x2 + B + 4 Nachbarn + 1 Diagnose = 8 → Zähler 300. Code: forschung/hoch52_scanner.py
   (Daten: Scanner-Artefakt, nicht im Repo).
 STATUS 2026-12-20: nichts Gutes gefunden (heute: Nähe zum 52-Wochen-Hoch auf allen US-Aktien)
+
+### 21.12. – Idee 15: Querschnitts-Momentum 12−1 (Jegadeesh/Titman 1993) auf den Scanner-Daten (Regel VOR dem Rechnen festgelegt)
+- Idee: Aktien, die im letzten Jahr am stärksten gestiegen sind, laufen im nächsten Monat weiter besser (der letzte Monat
+  wird ausgelassen, weil dort eher kurzfristige Umkehr herrscht). Bekanntester „Faktor“ der Forschung – aber mit
+  bekannten Absturz-Phasen (Momentum-Crash z. B. 2009, Herbst 2020 / 2021).
+- Hauptregel: Am letzten Handelstag jedes Monats (Schluss t) für jeden liquiden Wert (gleicher Filter wie Idee 13/14,
+  nur Vortage) mit mind. 252 Handelstagen Vorgeschichte: Momentum = Schluss t−21 / Schluss t−252 − 1 (split-bereinigt,
+  Handelstage des Werts). Die **10 Werte mit dem höchsten Momentum** kaufen, je 1/10, zur Eröffnung t+1; halten bis zur
+  Eröffnung nach dem nächsten Monatsende. Gleichstand: höherer Dollar-Umsatz zuerst. Nur lang.
+- Kosten, Verschwinden, Dividenden, ETFs: genau wie Idee 13 (1 Cent + 2 bp je Seite für Wechsel; Test Kosten x2).
+- Teil B: jeden Monat liquide Werte nach Momentum in 10 Gruppen; Monatsrendite oberste/unterste Gruppe minus alle liquiden
+  gleich gewichtet; Ø, t-Wert je Zeitraum.
+- Nachbarn: 20 Werte; ganzes oberstes Zehntel gleich gewichtet; 6−1-Momentum (Schluss t−21 / Schluss t−126).
+  Diagnose: ohne ETF-ähnliche Werte.
+- Zeiträume: Entwicklung 2019–2022, Prüfung 2023–2024, Rest 2025–2026. Vergleich SPY halten UND alle liquiden gleich
+  gewichtet. Hürde wie immer (SUCHE.md Punkt 6). Kein Nachjustieren.
