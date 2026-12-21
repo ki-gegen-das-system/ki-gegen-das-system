@@ -13,7 +13,7 @@ Ablauf (siehe video/ANLEITUNG.md):
 
 Szenen-Typen (Feld "typ"):
   hook    – großer Einstieg:            "gross", "zeilen": [..], optional "farbe"
-  chart   – echter Kerzen-Chart:        "symbol", optional "datum", "markierungen": [{"zeit": "16:35", "text": ".."}]
+  chart   – echter Kerzen-Chart:        "symbol", optional "datum", "markierungen": [{"zeit": "16:35", "text": "..", "links": true}]
   trades  – Berts Entscheidungen (Log): optional "datum" (liest data/bert_entscheidungen.csv)
   konto   – Berts Kontoverlauf am Tag:  optional "datum"
   kurt    – Kurts Rechnung (Tabelle):   optional "datum", "max" (Standard 5)
@@ -557,7 +557,10 @@ class Chart(Scene):
                 dl = ImageDraw.Draw(img)
                 for yy in range(self.box[1], self.box[3], 18):
                     dl.line([(x, yy), (x, yy + 9)], fill=GREY + (int(200 * a),), width=2)
-                T(img, f"{mk['zeit']} {mk['text']}", 26, WHITE, x + 8, self.box[1] + 18, SEMI, a, anchor="l")
+                if mk.get("links"):   # Beschriftung links von der Linie (z. B. kurz vor Börsenschluss)
+                    T(img, f"{mk['zeit']} {mk['text']}", 26, WHITE, x - 8, self.box[1] + 18, SEMI, a, anchor="r")
+                else:
+                    T(img, f"{mk['zeit']} {mk['text']}", 26, WHITE, x + 8, self.box[1] + 18, SEMI, a, anchor="l")
         # Echte Trades als Pfeile
         for ti, tr in enumerate(self.trades):
             hhmm = tr["zeit"][11:16]

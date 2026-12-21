@@ -1,0 +1,95 @@
+{
+ "folge": 33,
+ "titel": "TRADING · 21.12.",
+ "datum": "2026-12-21",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "18.114 $",
+   "farbe": "orange",
+   "symbol": "AAPL",
+   "zeilen": [
+    "Momentum-Max · Apple über Nacht",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Über achtzehntausend Dollar in Apple-Aktien. Und der Bot wird sie nicht los.",
+     "zeig": "Über 18.000 $ in Apple-Aktien. Und der Bot wird sie nicht los."
+    },
+    {
+     "sag": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn fast sechs Stunden lang nicht gestartet.",
+     "zeig": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn fast 6 Stunden lang nicht gestartet."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "AAPL",
+   "bot": "max",
+   "markierungen": [
+    {
+     "zeit": "21:11",
+     "text": "Bots wachen auf",
+     "links": true
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Erst um einundzwanzig Uhr elf wacht er auf und kauft sofort dreiundfünfzig Apple.",
+     "zeig": "Erst um 21:11 Uhr wacht er auf und kauft sofort 53 Apple."
+    },
+    {
+     "sag": "Fünf Minuten vor Börsenschluss soll er alles verkaufen. Wieder ein Fehler. Apple bleibt über Nacht liegen.",
+     "zeig": "5 Minuten vor Börsenschluss soll er alles verkaufen. Wieder ein Fehler. Apple bleibt über Nacht liegen."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "PROBELAUF · was wäre gewesen?",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    "Börsen-Bert: 0 Trades (wach erst 21:11)",
+    {
+     "text": "Probelauf: 1 Trade, Apple, Stop-Loss ≈ −70 $",
+     "farbe": "rot"
+    },
+    "Momentum-Max: 1 statt 4 Einstiege",
+    {
+     "text": "Probelauf: 4 Einstiege ≈ −44 $",
+     "farbe": "rot"
+    },
+    {
+     "text": "Probelauf = keine echten Trades",
+     "farbe": "grau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Bert, der vorsichtige Bot, hat heute gar nicht gehandelt. Im Probelauf hätten beide verloren. Verschlafen hat sie also Geld gespart.",
+     "zeig": "Bert, der vorsichtige Bot, hat heute gar nicht gehandelt. Im Probelauf hätten beide verloren. Verschlafen hat sie also Geld gespart."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [],
+   "min_dauer": 3.0
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "18.114 $ Apple über Nacht",
+    "Plus oder Minus morgen früh?"
+   ],
+   "sprecher": [
+    "Achtzehntausend Dollar Apple über Nacht. Plus oder Minus morgen früh?"
+   ]
+  }
+ ]
+}

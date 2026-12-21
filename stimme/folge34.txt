@@ -1,0 +1,7 @@
+# folge34 – automatisch aus video/folgen/folge34.json erzeugt
+s1|Plus dreihundert Euro am Wochenende. Zwei von drei Tipps gehen durch.
+s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung.
+s2|Kurts Notfall-Tipp Augsburg gewinnt drei zu zwei, plus dreihundertfünfzig Euro.
+s2|Im Darts verliert Veenstra null zu drei. Pietreczko gewinnt drei zu null, plus neunhundertfünfzig.
+s3|Im Fußball ist fast Weihnachtspause, Kurt findet nichts. Neuer Darts-Tipp: Gurney gegen Suljovic. Gurney hat die letzten drei Duelle gewonnen.
+s5|Drei Treffer, fünf Nieten. Klappt es mit Gurney?

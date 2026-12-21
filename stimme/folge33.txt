@@ -1,0 +1,7 @@
+# folge33 – automatisch aus video/folgen/folge33.json erzeugt
+s1|Über achtzehntausend Dollar in Apple-Aktien. Und der Bot wird sie nicht los.
+s1|Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn fast sechs Stunden lang nicht gestartet.
+s2|Erst um einundzwanzig Uhr elf wacht er auf und kauft sofort dreiundfünfzig Apple.
+s2|Fünf Minuten vor Börsenschluss soll er alles verkaufen. Wieder ein Fehler. Apple bleibt über Nacht liegen.
+s3|Bert, der vorsichtige Bot, hat heute gar nicht gehandelt. Im Probelauf hätten beide verloren. Verschlafen hat sie also Geld gespart.
+s5|Achtzehntausend Dollar Apple über Nacht. Plus oder Minus morgen früh?
