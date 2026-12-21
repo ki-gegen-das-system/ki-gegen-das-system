@@ -575,3 +575,29 @@ STATUS 2026-12-20: nichts Gutes gefunden (heute: Nähe zum 52-Wochen-Hoch auf al
   Diagnose: ohne ETF-ähnliche Werte.
 - Zeiträume: Entwicklung 2019–2022, Prüfung 2023–2024, Rest 2025–2026. Vergleich SPY halten UND alle liquiden gleich
   gewichtet. Hürde wie immer (SUCHE.md Punkt 6). Kein Nachjustieren.
+- **Ergebnis Idee 15:** ✗ kein Kandidat. Daten wie Idee 13/14 (5.115 Werte, 02.01.2018 – 25.11.2026, 1.696 Splits
+  herausgerechnet), Kandidaten je Monatsende Median 928. Vergleich: SPY halten Sharpe 0,64 / 1,71 / 0,67;
+  alle liquiden gleich gewichtet 0,45 / 0,83 / 0,44.
+  - Hauptregel (10 stärkste 12−1, monatlich): Sharpe **0,59 / 0,41 / 0,14**, Endwert +102 / +18 / −32 %, Trades
+    204 / 113 / 95, Jahre 2019 +73, 2020 +47, 2021 −2, 2022 −18, 2023 +13, 2024 +5, 2025 −51, 2026 +39 % (5 von 8 im
+    Plus); größter Einbruch **−65 / −32 / −56 %**. Kosten x2: 0,58 / 0,40 / 0,13 (Kosten spielen kaum eine Rolle).
+    Die 10 Gewinner sind fast immer Raketen mit +1.000 bis +14.000 % im Jahr (2026 z. B. AXTI, SNDK, WOLF, JAN, MULL) –
+    extrem wackelig. Einzelne Riesenwerte (WOLF +14.250 %, JAN +7.774 %) sind evtl. Zusammenlegungen/Umstrukturierungen,
+    die die Split-Erkennung nicht erwischt – Datenvorbehalt, ändert am Urteil nichts.
+  - Teil B (Zehntel-Gruppen gegen alle liquiden, Monatsrendite, ohne Kosten): oberste Gruppe Ø +1,02 / +1,29 / +0,96 %
+    pro Monat (t +1,19 / +1,35 / +0,64); unterste −1,07 / −0,58 / −0,73 % (t −1,5 / −0,7 / −1,0); oben−unten
+    +2,10 / +1,87 / +1,69 % (t +1,71 / +1,39 / +0,84). → Der Momentum-Effekt ist **in allen drei Zeiträumen in der
+    richtigen Richtung**, aber nie statistisch sicher (t < 2) und sehr schwankend.
+  - Nachbarn: 20 Werte 0,67 / 0,84 / 0,25 (Einbruch −65 %); oberstes Zehntel gleich gewichtet **0,76 / 0,94 / 0,39**
+    (bester, aber Entwicklung < 0,8, Rest schwach, immer schlechter als SPY); 6−1-Momentum 0,05 / −0,09 / −0,44 (klar
+    negativ). Kein Nachbar besteht.
+  - Diagnose ohne ETF-ähnliche (932 raus): Hauptregel 0,53 / 0,08 / −0,10; Teil B oben−unten +1,91 / +1,84 / +0,59 %.
+  - Urteil: Durchgefallen (Sharpe Entw 0,59 < 0,8, Prüf 0,41, nur 62 % der Jahre im Plus, schlechter als SPY in allen
+    drei Zeiträumen, Einbrüche bis −65 %). Für den Kanal: „Kauf die größten Gewinner des Jahres“ ist eine Achterbahn –
+    2019 +73 %, 2025 −51 %. Am Ende schlechter als einfach SPY.
+  Merkposten für „Kombinationen“: Momentum-Zehntel hat als einzige Scanner-Idee bisher in allen 3 Zeiträumen einen
+  positiven (aber unsicheren, t ≈ 1,2–1,4) Vorsprung → möglicher schwacher Baustein, kein eigener Kandidat.
+  NICHT nachjustieren (z. B. Crash-Schutz) – das wäre ein neuer, vorher festgelegter Versuch.
+  Versuche: Haupt + x2 + B + 3 Nachbarn + 1 Diagnose = 7 → Zähler 307. Code: forschung/momentum_scanner.py
+  (Daten: Scanner-Artefakt, nicht im Repo).
+STATUS 2026-12-21: nichts Gutes gefunden (heute: Momentum 12−1 auf allen US-Aktien – Effekt da, aber zu schwach und zu wild)

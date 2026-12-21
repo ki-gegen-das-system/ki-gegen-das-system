@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien).
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -71,10 +71,16 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       Kosten „kleinere“ (1 Cent + 2 bp). Kein Nachjustieren. Scanner-Artefakt läuft ca. 25.12. ab → bald machen
       oder neu laden; vorher prüfen, ob die Scanner-Daten Tageskerzen mit Eröffnung + Umsatz enthalten.
 
-- [ ] (neu 20.12.) Klassisches Querschnitts-Momentum 12−1 (Jegadeesh/Titman 1993) auf den Scanner-Daten: monatlich alle
+- [x] (21.12. ✗, Sharpe 0,59 / 0,41 / 0,14 < SPY, Einbruch −65 %; Zehntel-Vorsprung +1 %/Monat aber t < 1,4) (neu 20.12.) Klassisches Querschnitts-Momentum 12−1 (Jegadeesh/Titman 1993) auf den Scanner-Daten: monatlich alle
       liquiden Werte (Filter wie Idee 14) nach Rendite der letzten 12 Monate OHNE den letzten Monat sortieren, die 10 besten
       kaufen, 1 Monat halten; Vergleich SPY + alle liquiden gleich gewichtet; Teil B Zehntel-Gruppen. Code-Gerüst:
       forschung/hoch52_scanner.py. Scanner-Artefakt läuft ca. 25.12. ab → vorher machen oder neu laden.
+
+- [ ] (neu 21.12.) Niedrige Schwankung (Low-Volatility-Anomalie, Ang u. a. 2006 / Frazzini-Pedersen) auf den Scanner-Daten:
+      monatlich alle liquiden Werte (Filter wie Idee 14) nach Schwankung der Tagesrenditen der letzten 252 Tage sortieren,
+      die 10 % ruhigsten gleich gewichtet kaufen, 1 Monat halten; Vergleich SPY + alle liquiden gleich gewichtet; Teil B
+      Zehntel-Gruppen. Hier zählt Sharpe (ruhig, nicht unbedingt mehr Rendite). ETF-ähnliche getrennt zeigen (ruhige ETFs
+      würden sonst dominieren). Code-Gerüst: forschung/momentum_scanner.py. Scanner-Artefakt läuft ca. 25.12. ab.
 
 ## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
 1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
@@ -89,4 +95,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 20.12.2026: **300**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 21.12.2026: **307**. Weiter zählen im Abschnitt „Tägliche Suche“.
