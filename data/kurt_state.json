@@ -1,5 +1,5 @@
 {
-  "kasse": 6334.0,
+  "kasse": 7284.0,
   "gecheckt": [
     "cae480fb1195f0032554a268cb80eb44",
     "c24cf629b4eaf0ebc4ca2c5beb73747c",
@@ -469,50 +469,6 @@
     "4f1841a9aef77583f8479fb1c91b014b"
   ],
   "kandidaten": {
-    "f39ad3b2d7ee539f8c661ce41b931a29": {
-      "liga": "La Liga",
-      "liga_key": "soccer_spain_la_liga",
-      "heim": "Deportivo La Coruña",
-      "gast": "Real Madrid",
-      "anstoss": "2026-12-20T20:00:00Z",
-      "tipp": "Real Madrid",
-      "quote": 1.25,
-      "fair": 0.8023341679650179,
-      "value": 1.0029177099562723
-    },
-    "552b63b2a82982737926242c050629ef": {
-      "liga": "Serie A",
-      "liga_key": "soccer_italy_serie_a",
-      "heim": "Atalanta BC",
-      "gast": "Napoli",
-      "anstoss": "2026-12-20T19:45:00Z",
-      "tipp": "Atalanta BC",
-      "quote": 2.66,
-      "fair": 0.3722777317857491,
-      "value": 0.9902587665500926
-    },
-    "64ebd69afb820c20cacf734c23e4325e": {
-      "liga": "Eredivisie",
-      "liga_key": "soccer_netherlands_eredivisie",
-      "heim": "PSV Eindhoven",
-      "gast": "FC Zwolle",
-      "anstoss": "2026-12-20T19:00:00Z",
-      "tipp": "PSV Eindhoven",
-      "quote": 1.13,
-      "fair": 0.8899097215524367,
-      "value": 1.0055979853542534
-    },
-    "dd2aa42799b26ee608f10caf910b2c74": {
-      "liga": "Primeira Liga",
-      "liga_key": "soccer_portugal_primeira_liga",
-      "heim": "Santa Clara",
-      "gast": "Vitória SC",
-      "anstoss": "2026-12-20T20:30:00Z",
-      "tipp": "Santa Clara",
-      "quote": 2.43,
-      "fair": 0.39996240992397425,
-      "value": 0.9719086561152575
-    },
     "99bda48fd8bed04e7157ac15a1b50a9a": {
       "liga": "Premier League",
       "liga_key": "soccer_epl",
