@@ -601,3 +601,51 @@ STATUS 2026-12-20: nichts Gutes gefunden (heute: Nähe zum 52-Wochen-Hoch auf al
   Versuche: Haupt + x2 + B + 3 Nachbarn + 1 Diagnose = 7 → Zähler 307. Code: forschung/momentum_scanner.py
   (Daten: Scanner-Artefakt, nicht im Repo).
 STATUS 2026-12-21: nichts Gutes gefunden (heute: Momentum 12−1 auf allen US-Aktien – Effekt da, aber zu schwach und zu wild)
+
+### 22.12. – Idee 16: Niedrige Schwankung (Low-Volatility-Anomalie) auf den Scanner-Daten (Regel VOR dem Rechnen festgelegt)
+- Idee: Ruhige Aktien bringen nach Risiko (Sharpe) mehr als wilde – viele Anleger zahlen für „Lotterie-Aktien“ zu viel
+  und meiden langweilige (Ang u. a. 2006, Frazzini/Pedersen 2014). Hier zählt Sharpe, nicht unbedingt mehr Rendite.
+- Hauptregel: Am letzten Handelstag jedes Monats (Schluss t) für jeden liquiden Wert (gleicher Filter wie Idee 13–15,
+  nur Vortage) mit mind. 252 Handelstagen Vorgeschichte: Schwankung = Standardabweichung der täglichen Schluss-Renditen
+  (log, split-bereinigt) der letzten 252 Handelstage (mind. 200 Werte). Das **ruhigste Zehntel** gleich gewichtet
+  kaufen, zur Eröffnung t+1; halten bis zur Eröffnung nach dem nächsten Monatsende. Nur lang.
+- Universum: **nur Aktien** – ETF-ähnliche Werte (Erkennung aus sprung_scanner_etf.py) raus, weil ruhige ETFs (Anleihen,
+  Dividenden-ETFs) sonst das Zehntel füllen würden. Vorbehalt: die ETF-Erkennung nutzt Korrelationen über den ganzen
+  Zeitraum (leichte Rückschau bei der Auswahl des Universums) und wirft ein paar echte Aktien mit raus.
+- Kosten, Verschwinden, Dividenden: wie Idee 13 (1 Cent + 2 bp je Seite für Wechsel; Test Kosten x2). Fehlende
+  Dividenden benachteiligen ruhige Aktien (oft Dividendenzahler, ~2–3 %/Jahr) – ehrlich erwähnen, nicht einrechnen.
+- Teil B: jeden Monat liquide Aktien nach Schwankung in 10 Gruppen; Monatsrendite ruhigste/wildeste Gruppe minus alle
+  liquiden gleich gewichtet (Vergleichsreihe enthält alle Werte); Ø, t-Wert je Zeitraum.
+- Nachbarn: 10 ruhigste; 50 ruhigste; Schwankung über 126 Tage (mind. 100 Werte). Diagnose: mit ETF-ähnlichen.
+- Zeiträume: Entwicklung 2019–2022, Prüfung 2023–2024, Rest 2025–2026. Vergleich SPY halten UND alle liquiden gleich
+  gewichtet. Hürde wie immer (SUCHE.md Punkt 6, inkl. Sharpe besser als SPY). Kein Nachjustieren.
+- **Ergebnis Idee 16:** ✗ kein Kandidat. Daten wie Idee 13–15 (5.115 Werte, 02.01.2018 – 25.11.2026, 1.696 Splits
+  herausgerechnet), Kandidaten je Monatsende Median 928, davon nach ETF-Filter 745. Vergleich: SPY halten Sharpe
+  0,64 / 1,71 / 0,67; alle liquiden gleich gewichtet 0,45 / 0,83 / 0,44.
+  - Hauptregel (ruhigstes Zehntel, ~75 Werte, monatlich): Sharpe **0,52 / 0,48 / 0,71**, Endwert +32 / +9 / +16 %,
+    Trades 742 / 368 / 454, Jahre 2019 +25, 2020 −1, 2021 +16, 2022 −8, 2023 −3, 2024 +12, 2025 +7, 2026 +8 %
+    (5 von 8 im Plus); größter Einbruch −34 / −13 / −10 %. Schwankung pro Jahr 15 / 9 / 12 % (SPY 21 / 13 / 18 %).
+    Kosten x2: 0,51 / 0,46 / 0,69.
+    Ehrlicher Vorbehalt: Der ETF-Filter erwischt nur ETFs mit einem „Zwilling“ – ruhige Einzel-ETFs (USMV, SPLV, XLP,
+    MBB, EMB, COWZ, JEPQ …) rutschen trotzdem ins Zehntel. Das Zehntel ist also eine Mischung aus Versorgern,
+    Immobilien-/Basiskonsum-Aktien und ruhigen ETFs. Ändert am Urteil nichts (siehe Diagnose mit allen Werten).
+    Fehlende Dividenden benachteiligen ruhige Werte um grob 2–3 %/Jahr (≈ +0,2 Sharpe) – selbst dann bliebe die
+    Prüfung (≈ 0,7) weit unter SPY (1,71).
+  - Teil B (Zehntel-Gruppen der Aktien gegen alle liquiden, Monatsrendite, ohne Kosten): ruhigste Gruppe Ø −0,30 /
+    −0,36 / −0,26 % pro Monat (t −0,5 / −0,6 / −0,3); wildeste −0,73 / −0,56 / −1,19 % (t −0,7 / −0,5 / −0,7);
+    ruhig−wild +0,44 / +0,20 / +0,93 % (t +0,29 / +0,12 / +0,36). → Ruhige Werte bringen weniger als der Schnitt,
+    wilde auch; ein Unterschied ist da, aber statistisch nichts (t < 0,4).
+  - Nachbarn: 10 ruhigste 0,20 / 0,33 / 0,65; 50 ruhigste 0,31 / 0,58 / 0,83; Schwankung 126 Tage 0,52 / 0,68 / 0,46.
+    Kein Nachbar besteht (Entwicklung überall ≤ 0,52).
+  - Diagnose mit ETF-ähnlichen (alle Werte): ruhigstes Zehntel 0,43 / 0,86 / 0,92 (Prüfung/Rest besser, weil Anleihen-
+    ETFs mitlaufen) – immer noch unter SPY in Entwicklung (0,64) und Prüfung (1,71). Teil B ruhig−wild t < 0,2.
+  - Urteil: Durchgefallen (Sharpe Entw 0,52 < 0,8, Prüf 0,48, nur 62 % der Jahre im Plus, schlechter als SPY in
+    Entwicklung und Prüfung). Die Low-Vol-Strategie macht, was sie verspricht – ein Drittel weniger Schwankung –, aber
+    nach Risiko ist sie nicht besser als einfach SPY. 2019–2026 war eine Zeit, in der wilde Tech-Riesen den Markt
+    trugen; „langweilig gewinnt“ hat in diesen Jahren nicht funktioniert.
+    Für den Kanal: „Kauf die langweiligsten Aktien“ – ruhiger Puls, aber weniger Geld als einfach den Markt halten.
+  Merkposten für „Kombinationen“: Als Risikobremse denkbar (Einbrüche −10 bis −13 % in 2023–26), aber ohne eigenen
+  Vorsprung – wie VIXY-Ampel/Schwankungs-Steuerung (Idee 6). Kein Baustein.
+  Versuche: Haupt + x2 + B + 3 Nachbarn + 1 Diagnose = 7 → Zähler 314. Code: forschung/ruhig_scanner.py
+  (Daten: Scanner-Artefakt, nicht im Repo).
+STATUS 2026-12-22: nichts Gutes gefunden (heute: Niedrige Schwankung auf allen US-Aktien – ruhiger, aber nach Risiko schlechter als SPY)
