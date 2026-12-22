@@ -1,0 +1,6 @@
+# folge36 – automatisch aus video/folgen/folge36.json erzeugt
+s1|Plus elfhundert Euro. Und dabei lag der Spieler schon null zu zwei hinten.
+s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung.
+s2|Gurney gegen Suljovic. Suljovic holt die ersten zwei Sätze, dann gewinnt Gurney drei in Folge. Bei Quote zwei Komma eins sind das elfhundert Euro Gewinn.
+s3|Im Fußball ist Weihnachtspause. Letzter Darts-Tipp vor der Pause: Soutar gegen Smith. Soutar hatte in Runde eins den besseren Average.
+s5|Vier Treffer, fünf Nieten. Klappt der letzte Tipp vor Weihnachten?

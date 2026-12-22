@@ -1,0 +1,70 @@
+{
+ "folge": 36,
+ "titel": "TIPPS · 22.12.",
+ "datum": "2026-12-22",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+1.100 €",
+   "farbe": "gruen",
+   "symbol": null,
+   "zeilen": [
+    "Darts-WM · 0:2 hinten · 3:2 gewonnen",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus elfhundert Euro. Und dabei lag der Spieler schon null zu zwei hinten.",
+     "zeig": "+1.100 €. Und dabei lag der Spieler schon 0:2 hinten."
+    },
+    {
+     "sag": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung.",
+     "zeig": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "ids": [
+    "darts-20261222-1"
+   ],
+   "titel": "Ergebnis · Dienstag",
+   "sprecher": [
+    {
+     "sag": "Gurney gegen Suljovic. Suljovic holt die ersten zwei Sätze, dann gewinnt Gurney drei in Folge. Bei Quote zwei Komma eins sind das elfhundert Euro Gewinn.",
+     "zeig": "Gurney gegen Suljovic. Suljovic holt die ersten 2 Sätze, dann gewinnt Gurney 3 in Folge. Bei Quote 2,10 sind das 1.100 € Gewinn."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "von": "2026-12-23",
+   "bis": "2026-12-23",
+   "titel": "Neuer Tipp · Mittwoch",
+   "sprecher": [
+    {
+     "sag": "Im Fußball ist Weihnachtspause. Letzter Darts-Tipp vor der Pause: Soutar gegen Smith. Soutar hatte in Runde eins den besseren Average.",
+     "zeig": "Im Fußball ist Weihnachtspause. Letzter Darts-Tipp vor der Pause: Soutar gegen Smith. Soutar hatte in Runde 1 den besseren Average."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.5
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Darts: 4 Treffer, 5 Nieten",
+    "Klappt der letzte Tipp vor Weihnachten?"
+   ],
+   "sprecher": [
+    "Vier Treffer, fünf Nieten. Klappt der letzte Tipp vor Weihnachten?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# folge35 – automatisch aus video/folgen/folge35.json erzeugt
+s1|Plus sechsundsechzig Dollar mit einem einzigen Trade. Obwohl der Bot dreieinhalb Stunden verschlafen hat.
+s1|Bert ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um achtzehn Uhr sechsundfünfzig gestartet.
+s2|Um zwanzig Uhr dreißig, in der letzten erlaubten Minute, sind alle fünf Punkte erfüllt. Bert kauft hundertzehn Amazon.
+s2|Das Gewinnziel verpasst er knapp. Kurz vor Schluss verkauft er mit Gewinn.
+s3|Wäre Bert wach gewesen, hätte er im Probelauf dreimal verloren. Verschlafen hat ihm Geld gespart.
+s3|Max dagegen wird seine Apple-Aktien vom Vortag erst spät los. Minus vierunddreißig Dollar.
+s5|Dreimal verschlafen in drei Handelstagen. Wachen die Bots morgen pünktlich auf?

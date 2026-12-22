@@ -1,0 +1,98 @@
+{
+ "folge": 35,
+ "titel": "TRADING · 22.12.",
+ "datum": "2026-12-22",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+66 $",
+   "farbe": "gruen",
+   "symbol": "AMZN",
+   "zeilen": [
+    "Börsen-Bert · 1 Trade · Amazon",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus sechsundsechzig Dollar mit einem einzigen Trade. Obwohl der Bot dreieinhalb Stunden verschlafen hat.",
+     "zeig": "+66 $ mit einem einzigen Trade. Obwohl der Bot 3,5 Stunden verschlafen hat."
+    },
+    {
+     "sag": "Bert ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um achtzehn Uhr sechsundfünfzig gestartet.",
+     "zeig": "Bert ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um 18:56 Uhr gestartet."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "AMZN",
+   "markierungen": [
+    {
+     "zeit": "18:56",
+     "text": "Bots wachen auf",
+     "links": true
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Um zwanzig Uhr dreißig, in der letzten erlaubten Minute, sind alle fünf Punkte erfüllt. Bert kauft hundertzehn Amazon.",
+     "zeig": "Um 20:30 Uhr, in der letzten erlaubten Minute, sind alle 5 Punkte erfüllt. Bert kauft 110 Amazon."
+    },
+    {
+     "sag": "Das Gewinnziel verpasst er knapp. Kurz vor Schluss verkauft er mit Gewinn.",
+     "zeig": "Das Gewinnziel verpasst er knapp. Kurz vor Schluss verkauft er mit Gewinn."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "VERSCHLAFEN · was hat es gekostet?",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    "Bert, Probelauf 17:20–19:40:",
+    {
+     "text": "3 Shorts, 3× Stop-Loss ≈ −180 $",
+     "farbe": "rot"
+    },
+    "Max: Apple vom Vortag erst 18:57 verkauft",
+    {
+     "text": "−33,60 $ (zur Eröffnung grob +170 $)",
+     "farbe": "rot"
+    },
+    {
+     "text": "Probelauf = keine echten Trades",
+     "farbe": "grau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Wäre Bert wach gewesen, hätte er im Probelauf dreimal verloren. Verschlafen hat ihm Geld gespart.",
+     "zeig": "Wäre Bert wach gewesen, hätte er im Probelauf 3× verloren. Verschlafen hat ihm Geld gespart."
+    },
+    {
+     "sag": "Max dagegen wird seine Apple-Aktien vom Vortag erst spät los. Minus vierunddreißig Dollar.",
+     "zeig": "Max dagegen wird seine Apple-Aktien vom Vortag erst spät los. −34 $."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [],
+   "min_dauer": 3.0
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "3× verschlafen in 3 Handelstagen",
+    "Wachen die Bots morgen pünktlich auf?"
+   ],
+   "sprecher": [
+    "Dreimal verschlafen in drei Handelstagen. Wachen die Bots morgen pünktlich auf?"
+   ]
+  }
+ ]
+}
