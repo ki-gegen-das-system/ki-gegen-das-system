@@ -136,3 +136,6 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-18 18:20,TSLA,KAUF,Checkliste 5/5 · 76 Stück · Ausbruch nach oben,392.64
 2026-12-18 18:20,TSLA,SCHUTZ,"Stop 391,48 · Ziel 394,96 · Risiko 88 $",392.64
 2026-12-18 18:34,TSLA,VERKAUF,"Stop-Loss bei 391,40 (-97,45 $)",391.40
+2026-12-22 20:30,AMZN,KAUF,Checkliste 5/5 · 110 Stück · Ausbruch nach oben,271.61
+2026-12-22 20:30,AMZN,SCHUTZ,"Stop 271,07 · Ziel 272,70 · Risiko 60 $",271.61
+2026-12-22 21:45,AMZN,VERKAUF,Börsenschluss naht – alles schließen (Daytrading),272.35
