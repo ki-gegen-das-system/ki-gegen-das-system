@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien).
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -82,12 +82,19 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       Zehntel-Gruppen. Hier zählt Sharpe (ruhig, nicht unbedingt mehr Rendite). ETF-ähnliche getrennt zeigen (ruhige ETFs
       würden sonst dominieren). Code-Gerüst: forschung/momentum_scanner.py. Scanner-Artefakt läuft ca. 25.12. ab.
 
-- [ ] (neu 22.12.) Kurzfristige Umkehr 1 Monat (Jegadeesh 1990 / Lehmann 1990) auf den Scanner-Daten: am Monatsende alle
+- [x] (23.12. ✗, Sharpe 0,23 / 0,20 / −0,00 < SPY; Verlierer−Gewinner t ≈ 0, Verlierer eher schlechter) (neu 22.12.) Kurzfristige Umkehr 1 Monat (Jegadeesh 1990 / Lehmann 1990) auf den Scanner-Daten: am Monatsende alle
       liquiden Werte (Filter wie Idee 14, ETF-ähnliche raus wie Idee 16) nach Rendite des letzten Monats (21 Tage)
       sortieren, das Zehntel mit dem größten Verlust gleich gewichtet kaufen, 1 Monat halten; Vergleich SPY + alle liquiden
       gleich gewichtet; Teil B Zehntel-Gruppen. Unterschied zu Idee 10: alle US-Aktien (keine Rückschau-Liste), Monat
       statt Woche. Code-Gerüst: forschung/ruhig_scanner.py. Scanner-Artefakt läuft ca. 25.12. ab → spätestens 24.12.
       (Danach ohne neues Laden nur noch Ideen auf tage.npz – Rückschau-Liste, Ergebnisse skeptisch sehen.)
+
+- [ ] (neu 23.12.) Umsatz-Schock / „High-Volume Return Premium“ (Gervais/Kaniel/Mingelgrin 2001) auf den Scanner-Daten:
+      am Monatsende alle liquiden Aktien (Filter wie Idee 14, ETF-ähnliche raus wie Idee 16, mind. 252 Tage Vorgeschichte)
+      nach Umsatz-Schock sortieren = Ø Dollar-Umsatz der letzten 21 Tage / Ø der 231 Tage davor; das Zehntel mit dem
+      größten Schock gleich gewichtet kaufen, 1 Monat halten. Teil B Zehntel-Gruppen. Nachbarn: 50 Werte; Umsatz 5 statt
+      21 Tage; nur Werte mit Monatsrendite > 0 (Schock ohne Absturz). Code-Gerüst: forschung/umkehr_scanner.py.
+      Scanner-Artefakt läuft ca. 25.12. ab → 24.12. ist der letzte Tag (Daten neu laden kostet ~75 Min. Workflow).
 
 ## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
 1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
@@ -102,4 +109,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 22.12.2026: **314**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 23.12.2026: **321**. Weiter zählen im Abschnitt „Tägliche Suche“.

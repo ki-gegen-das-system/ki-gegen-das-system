@@ -649,3 +649,42 @@ STATUS 2026-12-21: nichts Gutes gefunden (heute: Momentum 12−1 auf allen US-Ak
   Versuche: Haupt + x2 + B + 3 Nachbarn + 1 Diagnose = 7 → Zähler 314. Code: forschung/ruhig_scanner.py
   (Daten: Scanner-Artefakt, nicht im Repo).
 STATUS 2026-12-22: nichts Gutes gefunden (heute: Niedrige Schwankung auf allen US-Aktien – ruhiger, aber nach Risiko schlechter als SPY)
+
+### 23.12. – Idee 17: Kurzfristige Umkehr 1 Monat (Jegadeesh 1990 / Lehmann 1990) auf den Scanner-Daten (Regel VOR dem Rechnen festgelegt)
+- Idee: Aktien, die im letzten Monat am stärksten gefallen sind, holen im nächsten Monat einen Teil wieder auf
+  (Überreaktion, Liquiditäts-Druck). In der Forschung einer der ältesten Effekte, aber seit den 2000ern bei großen
+  Aktien viel schwächer und stark kostenabhängig. Unterschied zu Idee 10: alle US-Aktien (keine Rückschau-Liste), Monat statt Woche.
+- Hauptregel: Am letzten Handelstag jedes Monats (Schluss t) für jeden liquiden Wert (gleicher Filter wie Idee 13–16,
+  nur Vortage) mit mind. 252 Handelstagen Vorgeschichte: Monatsrendite = Schluss t / Schluss t−21 − 1 (split-bereinigt,
+  Handelstage des Werts). Das **Zehntel mit der schlechtesten Monatsrendite** gleich gewichtet kaufen, zur Eröffnung
+  t+1; halten bis zur Eröffnung nach dem nächsten Monatsende. Gleichstand: höherer Dollar-Umsatz zuerst. Nur lang.
+- Universum: nur Aktien – ETF-ähnliche raus (wie Idee 16, gleiche Vorbehalte).
+- Kosten, Verschwinden, Dividenden: wie Idee 13 (1 Cent + 2 bp je Seite für Wechsel; Test Kosten x2).
+- Teil B: jeden Monat liquide Aktien nach Monatsrendite in 10 Gruppen; Monatsrendite Verlierer-/Gewinner-Gruppe minus
+  alle liquiden gleich gewichtet; Ø, t-Wert je Zeitraum.
+- Nachbarn: 10 größte Verlierer; Rendite über 10 Tage (Schluss t / t−10); Rendite 21 Tage ohne den letzten Tag
+  (Schluss t−1 / t−22, gegen Geld-Brief-Effekt). Diagnose: mit ETF-ähnlichen.
+- Zeiträume: Entwicklung 2019–2022, Prüfung 2023–2024, Rest 2025–2026. Vergleich SPY halten UND alle liquiden gleich
+  gewichtet. Hürde wie immer (SUCHE.md Punkt 6, inkl. Sharpe besser als SPY). Kein Nachjustieren.
+- **Ergebnis Idee 17:** ✗ kein Kandidat. Daten wie Idee 13–16 (5.115 Werte, 02.01.2018 – 25.11.2026, 1.696 Splits
+  herausgerechnet), Kandidaten je Monatsende Median 928, davon Aktien 745. Vergleich: SPY halten Sharpe 0,64 / 1,71 / 0,67;
+  alle liquiden gleich gewichtet 0,45 / 0,83 / 0,44.
+  - Hauptregel (Verlierer-Zehntel des Monats, ~75 Aktien, monatlich): Sharpe **0,23 / 0,20 / −0,00**, Endwert +4 / +4 /
+    −10 %, Trades 2.937 / 1.449 / 1.930, Jahre 2019 +35, 2020 +21, 2021 −8, 2022 −31, 2023 +9, 2024 −5, 2025 +2,
+    2026 −12 % (4 von 8 im Plus); größter Einbruch **−59 / −24 / −29 %**. Kosten x2: 0,20 / 0,15 / −0,04.
+    Die Verlierer sind typischerweise Biotech-/Krypto-Werte nach Absturz und gehebelte Gegen-ETFs (GDXD, SOXS, MSTX,
+    BMNU – vom ETF-Filter nicht erwischt).
+  - Teil B (Zehntel-Gruppen der Aktien gegen alle liquiden, Monatsrendite, ohne Kosten): Verlierer-Gruppe Ø −0,30 /
+    −1,08 / −0,71 % pro Monat (t −0,4 / −1,8 / −0,9); Gewinner-Gruppe −0,25 / −0,64 / −0,40 %; Verlierer−Gewinner
+    −0,05 / −0,44 / −0,31 % (t ≈ 0). → **Keine Umkehr**: Verlierer des Monats laufen im nächsten Monat eher weiter
+    schlechter als der Schnitt (in der Prüfung fast signifikant), nicht besser.
+  - Nachbarn: 10 größte Verlierer −0,00 / −0,33 / −0,49 (Einbruch −77 %); 10 Tage 0,15 / 0,48 / 0,20; 21 Tage ohne
+    letzten Tag 0,26 / 0,19 / −0,14. Kein Nachbar besteht.
+  - Diagnose mit ETF-ähnlichen: 0,25 / 0,35 / −0,23; Teil B Verlierer−Gewinner t < 0,7.
+  - Urteil: Durchgefallen (Sharpe überall < 0,3, nur 50 % der Jahre im Plus, weit schlechter als SPY und als „alle
+    gleich gewichtet“). Der Lehrbuch-Effekt aus den 1960–80ern ist auf heutigen US-Aktien weg – eher das Gegenteil.
+    Für den Kanal: „Kauf die größten Verlierer des Monats“ – das fallende Messer schneidet: 4 von 8 Jahren im Minus.
+  Merkposten für „Kombinationen“: kein Baustein (Effekt null bis negativ).
+  Versuche: Haupt + x2 + B + 3 Nachbarn + 1 Diagnose = 7 → Zähler 321. Code: forschung/umkehr_scanner.py
+  (Daten: Scanner-Artefakt, nicht im Repo).
+STATUS 2026-12-23: nichts Gutes gefunden (heute: Kurzfristige Umkehr 1 Monat auf allen US-Aktien – Verlierer laufen eher weiter schlecht)
