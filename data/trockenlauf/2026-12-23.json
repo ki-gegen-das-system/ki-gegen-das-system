@@ -1,0 +1,25 @@
+{
+ "datum": "2026-12-23",
+ "vollstaendig": true,
+ "stand_kerze_ny": "15:55",
+ "hinweis": "PROBELAUF – keine echten Trades. So hätte Bert 2.0 nach seinen Regeln (strategie.py) mit den echten Kursen gehandelt. Simulator wie im Backtest (backtest.py), 0,02 % Kursabweichung je Kauf/Verkauf.",
+ "trades": [
+  {
+   "tag": "2026-12-23",
+   "symbol": "TSLA",
+   "seite": "short",
+   "ein": "10:20",
+   "aus": "10:25",
+   "einstieg": 385.79,
+   "ausstieg": 387.14,
+   "stueck": 7,
+   "gewinn": -9.44,
+   "grund": "Stop-Loss",
+   "ein_berlin": "2026-12-23 16:20",
+   "aus_berlin": "2026-12-23 16:25"
+  }
+ ],
+ "summe_usd": -9.44,
+ "checklisten_erfuellt": 1,
+ "checklisten_knapp": 22
+}
