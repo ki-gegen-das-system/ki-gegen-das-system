@@ -1,0 +1,98 @@
+{
+ "folge": 37,
+ "titel": "TRADING · 23.12.",
+ "datum": "2026-12-23",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+98 $",
+   "farbe": "gruen",
+   "symbol": "NVDA",
+   "zeilen": [
+    "Momentum-Max · 1 Trade · Nvidia",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus achtundneunzig Dollar mit einem einzigen Trade. Und wieder hat der Bot den halben Tag verschlafen.",
+     "zeig": "+98 $ mit einem einzigen Trade. Und wieder hat der Bot den halben Tag verschlafen."
+    },
+    {
+     "sag": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um achtzehn Uhr zweiundfünfzig gestartet.",
+     "zeig": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um 18:52 Uhr gestartet."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "NVDA",
+   "bot": "max",
+   "markierungen": [
+    {
+     "zeit": "18:52",
+     "text": "Bots wachen auf",
+     "links": true
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Um neunzehn Uhr bricht Nvidia nach oben aus der Rauschzone aus. Max kauft achtunddreißig Stück.",
+     "zeig": "Um 19:00 Uhr bricht Nvidia nach oben aus der Rauschzone aus. Max kauft 38 Stück."
+    },
+    {
+     "sag": "Fünf Minuten vor Schluss verkauft er. Diesmal ohne Fehler.",
+     "zeig": "5 Minuten vor Schluss verkauft er. Diesmal ohne Fehler."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "VERSCHLAFEN · was hat es gekostet?",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    "Max, Probelauf 16:00–18:30:",
+    {
+     "text": "4 Einstiege, alle im Minus ≈ −148 $",
+     "farbe": "rot"
+    },
+    "Bert: heute 0 Trades",
+    {
+     "text": "Probelauf: Tesla-Short, Stop-Loss ≈ −94 $",
+     "farbe": "rot"
+    },
+    {
+     "text": "Probelauf = keine echten Trades",
+     "farbe": "grau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Wären die Bots wach gewesen, hätten beide im Probelauf verloren. Verschlafen hat wieder Geld gespart.",
+     "zeig": "Wären die Bots wach gewesen, hätten beide im Probelauf verloren. Verschlafen hat wieder Geld gespart."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [],
+   "min_dauer": 3.0
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Morgen: Börse nur bis 19:00 Uhr",
+    "Wachen die Bots rechtzeitig auf?"
+   ],
+   "sprecher": [
+    {
+     "sag": "Morgen schließt die Börse schon um neunzehn Uhr. Wachen die Bots diesmal rechtzeitig auf?",
+     "zeig": "Morgen schließt die Börse schon um 19 Uhr. Wachen die Bots diesmal rechtzeitig auf?"
+    }
+   ]
+  }
+ ]
+}

@@ -717,7 +717,7 @@ class Kurt(Scene):
         rows.sort(key=key)
         self.rows = rows[: int(self.s.get("max", 5))]
         alle = [r for r in read_csv("kurt_analyse.csv") if r["zeit"].startswith(self.day)]
-        self.total = len(alle)
+        self.total = len({(r["heim"], r["gast"], r["anstoss"]) for r in alle})   # Spiele, nicht Rechnungen (1X2 + Tore)
         self.ligen = len({r["liga"] for r in alle})
 
     def draw(self, img, f, t):

@@ -1,0 +1,68 @@
+{
+ "folge": 38,
+ "titel": "TIPPS · 23.12.",
+ "datum": "2026-12-23",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+800 €",
+   "farbe": "gruen",
+   "symbol": null,
+   "zeilen": [
+    "Darts-WM · letzter Tipp vor der Pause",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus achthundert Euro. Und damit ist die Kasse wieder im Plus.",
+     "zeig": "+800 €. Und damit ist die Kasse wieder im Plus."
+    },
+    {
+     "sag": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung.",
+     "zeig": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "ids": [
+    "darts-20261223-1"
+   ],
+   "titel": "Ergebnis · Mittwoch",
+   "sprecher": [
+    {
+     "sag": "Soutar gegen Smith geht über die volle Distanz. Drei zu zwei für Soutar. Bei Quote eins Komma acht sind das achthundert Euro Gewinn.",
+     "zeig": "Soutar gegen Smith geht über die volle Distanz. 3:2 für Soutar. Bei Quote 1,80 sind das 800 € Gewinn."
+    }
+   ]
+  },
+  {
+   "typ": "kurt",
+   "max": 5,
+   "sprecher": [
+    {
+     "sag": "Kurt prüft fünf Spiele vom zweiten Weihnachtstag. Kein Value, kein Tipp. Und die Darts-WM macht Pause bis Sonntag.",
+     "zeig": "Kurt prüft 5 Spiele vom zweiten Weihnachtstag. Kein Value, kein Tipp. Und die Darts-WM macht Pause bis Sonntag."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.5
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Darts: 5 Treffer, 5 Nieten",
+    "Hält das Plus nach Weihnachten?"
+   ],
+   "sprecher": [
+    "Fünf Treffer, fünf Nieten, die Kasse wieder im Plus. Hält das nach Weihnachten?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# folge38 – automatisch aus video/folgen/folge38.json erzeugt
+s1|Plus achthundert Euro. Und damit ist die Kasse wieder im Plus.
+s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps kommen von Claude, ohne Kurts Rechnung.
+s2|Soutar gegen Smith geht über die volle Distanz. Drei zu zwei für Soutar. Bei Quote eins Komma acht sind das achthundert Euro Gewinn.
+s3|Kurt prüft fünf Spiele vom zweiten Weihnachtstag. Kein Value, kein Tipp. Und die Darts-WM macht Pause bis Sonntag.
+s5|Fünf Treffer, fünf Nieten, die Kasse wieder im Plus. Hält das nach Weihnachten?

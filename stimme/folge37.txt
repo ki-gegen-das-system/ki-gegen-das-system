@@ -1,0 +1,7 @@
+# folge37 – automatisch aus video/folgen/folge37.json erzeugt
+s1|Plus achtundneunzig Dollar mit einem einzigen Trade. Und wieder hat der Bot den halben Tag verschlafen.
+s1|Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um achtzehn Uhr zweiundfünfzig gestartet.
+s2|Um neunzehn Uhr bricht Nvidia nach oben aus der Rauschzone aus. Max kauft achtunddreißig Stück.
+s2|Fünf Minuten vor Schluss verkauft er. Diesmal ohne Fehler.
+s3|Wären die Bots wach gewesen, hätten beide im Probelauf verloren. Verschlafen hat wieder Geld gespart.
+s5|Morgen schließt die Börse schon um neunzehn Uhr. Wachen die Bots diesmal rechtzeitig auf?
