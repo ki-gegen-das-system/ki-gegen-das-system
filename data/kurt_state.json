@@ -1,5 +1,5 @@
 {
-  "kasse": 8384.0,
+  "kasse": 10184.0,
   "gecheckt": [
     "cae480fb1195f0032554a268cb80eb44",
     "c24cf629b4eaf0ebc4ca2c5beb73747c",
@@ -479,28 +479,6 @@
     "7064340b123ba9c9621fc6e531258efa"
   ],
   "kandidaten": {
-    "a93e4f2c350026246c0a25c01fc0ee76": {
-      "liga": "Primeira Liga",
-      "liga_key": "soccer_portugal_primeira_liga",
-      "heim": "Braga",
-      "gast": "Académico de Viseu",
-      "anstoss": "2026-12-22T18:45:00Z",
-      "tipp": "Braga",
-      "quote": 1.4,
-      "fair": 0.702497385142147,
-      "value": 0.9834963391990057
-    },
-    "4f1841a9aef77583f8479fb1c91b014b": {
-      "liga": "Primeira Liga",
-      "liga_key": "soccer_portugal_primeira_liga",
-      "heim": "Sporting Lisbon",
-      "gast": "Estoril",
-      "anstoss": "2026-12-22T20:45:00Z",
-      "tipp": "Sporting Lisbon",
-      "quote": 1.18,
-      "fair": 0.8461173215598743,
-      "value": 0.9984184394406516
-    },
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
       "liga": "Premier League",
       "liga_key": "soccer_epl",
