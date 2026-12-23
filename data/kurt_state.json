@@ -466,7 +466,17 @@
     "70331a1e2004af674f62c3517c3839c5",
     "31348cffd76312794d62f735906f8617",
     "a93e4f2c350026246c0a25c01fc0ee76",
-    "4f1841a9aef77583f8479fb1c91b014b"
+    "4f1841a9aef77583f8479fb1c91b014b",
+    "9b2b8f1670af8c1e03edf1e9f5e2e2f7|tore",
+    "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+    "0b8ecdf8f5e3a8d2aed9fb8c890c0f25|tore",
+    "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+    "a9308d139486c3c9767c76add61aada4|tore",
+    "a9308d139486c3c9767c76add61aada4",
+    "e2a2fa09d2bd02cdc67c863c701b4d39|tore",
+    "e2a2fa09d2bd02cdc67c863c701b4d39",
+    "7064340b123ba9c9621fc6e531258efa|tore",
+    "7064340b123ba9c9621fc6e531258efa"
   ],
   "kandidaten": {
     "a93e4f2c350026246c0a25c01fc0ee76": {
@@ -490,6 +500,61 @@
       "quote": 1.18,
       "fair": 0.8461173215598743,
       "value": 0.9984184394406516
+    },
+    "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Aston Villa",
+      "gast": "Leeds United",
+      "anstoss": "2026-12-26T12:30:00Z",
+      "tipp": "Aston Villa",
+      "quote": 2.28,
+      "fair": 0.436818769226443,
+      "value": 0.99594679383629
+    },
+    "0b8ecdf8f5e3a8d2aed9fb8c890c0f25": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Tottenham Hotspur",
+      "gast": "Bournemouth",
+      "anstoss": "2026-12-26T15:00:00Z",
+      "tipp": "Draw",
+      "quote": 3.8,
+      "fair": 0.2634213378285308,
+      "value": 1.001001083748417
+    },
+    "a9308d139486c3c9767c76add61aada4": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Ipswich Town",
+      "gast": "Brentford",
+      "anstoss": "2026-12-26T15:00:00Z",
+      "tipp": "Brentford",
+      "quote": 1.73,
+      "fair": 0.5791945745975824,
+      "value": 1.0020066140538175
+    },
+    "e2a2fa09d2bd02cdc67c863c701b4d39": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Fulham",
+      "gast": "Brighton and Hove Albion",
+      "anstoss": "2026-12-26T15:00:00Z",
+      "tipp": "Brighton and Hove Albion",
+      "quote": 1.95,
+      "fair": 0.5095851739830992,
+      "value": 0.9936910892670434
+    },
+    "7064340b123ba9c9621fc6e531258efa": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Everton",
+      "gast": "Sunderland",
+      "anstoss": "2026-12-26T15:00:00Z",
+      "tipp": "Everton",
+      "quote": 1.9,
+      "fair": 0.5256922411728219,
+      "value": 0.9988152582283615
     }
   },
   "notfall_wochenenden": [
