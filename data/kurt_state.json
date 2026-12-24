@@ -1,5 +1,5 @@
 {
-  "kasse": 10184.0,
+  "kasse": 9184.0,
   "gecheckt": [
     "cae480fb1195f0032554a268cb80eb44",
     "c24cf629b4eaf0ebc4ca2c5beb73747c",
@@ -476,7 +476,12 @@
     "e2a2fa09d2bd02cdc67c863c701b4d39|tore",
     "e2a2fa09d2bd02cdc67c863c701b4d39",
     "7064340b123ba9c9621fc6e531258efa|tore",
-    "7064340b123ba9c9621fc6e531258efa"
+    "7064340b123ba9c9621fc6e531258efa",
+    "680ffa7384c1137e4ff2049506e55af2|tore",
+    "680ffa7384c1137e4ff2049506e55af2",
+    "ea74062cacb8d0c5b9267b578f2c63db",
+    "35e5fdddd98872b3c4efe4a58ce46563",
+    "054964c59ca26de663dc123ca3d6f0c5"
   ],
   "kandidaten": {
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
@@ -533,6 +538,39 @@
       "quote": 1.9,
       "fair": 0.5256922411728219,
       "value": 0.9988152582283615
+    },
+    "680ffa7384c1137e4ff2049506e55af2": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Hull City",
+      "gast": "Liverpool",
+      "anstoss": "2026-12-26T17:30:00Z",
+      "tipp": "Liverpool",
+      "quote": 1.57,
+      "fair": 0.6412842657565566,
+      "value": 1.0068162972377939
+    },
+    "ea74062cacb8d0c5b9267b578f2c63db": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Newcastle United",
+      "gast": "Manchester City",
+      "anstoss": "2026-12-26T20:00:00Z",
+      "tipp": "Manchester City",
+      "quote": 1.89,
+      "fair": 0.5234097419530918,
+      "value": 0.9892444122913434
+    },
+    "054964c59ca26de663dc123ca3d6f0c5": {
+      "liga": "Primeira Liga",
+      "liga_key": "soccer_portugal_primeira_liga",
+      "heim": "Santa Clara",
+      "gast": "CF Estrela",
+      "anstoss": "2026-12-27T15:30:00Z",
+      "tipp": "Santa Clara",
+      "quote": 2.01,
+      "fair": 0.48737740968279053,
+      "value": 0.9796285934624088
     }
   },
   "notfall_wochenenden": [
