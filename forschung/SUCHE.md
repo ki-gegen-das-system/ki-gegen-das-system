@@ -24,7 +24,7 @@ Deshalb:
 - `forschung/daten/tage.npz` – **Tageskerzen** ab 2016 für ~130 ETFs/Aktien + BTC/ETH (im Repo). Neu laden:
   Workflow „Forschung: Daten laden“ mit `teil=tage` (ca. 5 Min., schreibt die Datei ins Repo).
 - **5-Min-Kerzen** (48 Werte, 2018–2026) und **Scanner-Daten** (alle US-Aktien): als Artefakt der Läufe
-  45689545222 (kern) und 45691734348 (scanner), gültig bis ca. 25.12.2026. Holen: Workflow „Forschung: Daten
+  45689545222 (kern) und 45691734348 (scanner), gültig bis ca. 25.12.2026 (danach abgelaufen → neu laden). Holen: Workflow „Forschung: Daten
   übertragen“ (`run_id`, `teil`) → legt einen Zweig `forschung-daten-<teil>` an → `git fetch --depth 1 origin
   forschung-daten-<teil>` und `git archive FETCH_HEAD | tar -x -C /home/claude/fl/daten` (große Dateien als
   `*.teil-*` → mit `cat` zusammensetzen) → danach IMMER Workflow „Forschung: temporäre Datenzweige löschen“.
@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien).
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien), Umsatz-Schock (alle US-Aktien), Saisonalität im Querschnitt (alle US-Aktien, nur 1–7 Vorjahre).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -89,12 +89,25 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       statt Woche. Code-Gerüst: forschung/ruhig_scanner.py. Scanner-Artefakt läuft ca. 25.12. ab → spätestens 24.12.
       (Danach ohne neues Laden nur noch Ideen auf tage.npz – Rückschau-Liste, Ergebnisse skeptisch sehen.)
 
-- [ ] (neu 23.12.) Umsatz-Schock / „High-Volume Return Premium“ (Gervais/Kaniel/Mingelgrin 2001) auf den Scanner-Daten:
+- [x] (24.12. ✗, Sharpe 0,50 / 0,25 / −0,09 < SPY; Schock-Zehntel seit 2023 schlechter als der Schnitt) (neu 23.12.) Umsatz-Schock / „High-Volume Return Premium“ (Gervais/Kaniel/Mingelgrin 2001) auf den Scanner-Daten:
       am Monatsende alle liquiden Aktien (Filter wie Idee 14, ETF-ähnliche raus wie Idee 16, mind. 252 Tage Vorgeschichte)
       nach Umsatz-Schock sortieren = Ø Dollar-Umsatz der letzten 21 Tage / Ø der 231 Tage davor; das Zehntel mit dem
       größten Schock gleich gewichtet kaufen, 1 Monat halten. Teil B Zehntel-Gruppen. Nachbarn: 50 Werte; Umsatz 5 statt
       21 Tage; nur Werte mit Monatsrendite > 0 (Schock ohne Absturz). Code-Gerüst: forschung/umkehr_scanner.py.
       Scanner-Artefakt läuft ca. 25.12. ab → 24.12. ist der letzte Tag (Daten neu laden kostet ~75 Min. Workflow).
+
+- [x] (24.12. ✗, Sharpe 0,31 / 0,68 / −0,03 < SPY; Teil B Vorzeichen springt; nur 1–7 Vorjahre → schwacher Test) (neu 24.12.,
+      2. Idee am Tag, weil das Artefakt abläuft) Saisonalität im Querschnitt (Heston/Sadka 2008): Zehntel der Aktien mit der
+      besten Ø Rendite im kommenden Kalendermonat in früheren Jahren kaufen, 1 Monat halten. Code: forschung/saison_scanner.py
+
+- [ ] (neu 24.12.) „Sell in May“ / Halloween-Effekt (Bouman/Jacobsen 2002) auf tage.npz: jedes Jahr Schluss am letzten
+      Handelstag im Oktober kaufen, Schluss am letzten Handelstag im April verkaufen (Ausführung jeweils nächste Eröffnung);
+      Sommer in IEF (Anleihen) bzw. Variante Bargeld. Werte VORHER festgelegt: SPY, QQQ, IWM, DIA und die Sektor-ETFs aus
+      tage.npz (XL*), jeder einzeln + gleich gewichtet. Vergleich: derselbe Wert ganzjährig gehalten (Sharpe!). Teil B:
+      Ø Rendite Nov–Apr minus Mai–Okt je Wert und Jahr, t-Wert. Nachbarn: Wechsel Ende September/Ende Mai; Sommer Bargeld.
+      Achtung: wenige Wechsel pro Wert (2/Jahr) → Trades nur über viele Werte ≥ 100; Rückschau-Liste (tage.npz) ehrlich
+      erwähnen. Gut für den Kanal („Börsenweisheit im Faktencheck“).
+      (Scanner- und 5-Min-Artefakt sind ab 25.12. weg → Querschnitts-Ideen erst nach „Forschung: Daten laden“.)
 
 ## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
 1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
@@ -109,4 +122,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 23.12.2026: **321**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 24.12.2026: **335**. Weiter zählen im Abschnitt „Tägliche Suche“.

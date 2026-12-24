@@ -688,3 +688,82 @@ STATUS 2026-12-22: nichts Gutes gefunden (heute: Niedrige Schwankung auf allen U
   Versuche: Haupt + x2 + B + 3 Nachbarn + 1 Diagnose = 7 → Zähler 321. Code: forschung/umkehr_scanner.py
   (Daten: Scanner-Artefakt, nicht im Repo).
 STATUS 2026-12-23: nichts Gutes gefunden (heute: Kurzfristige Umkehr 1 Monat auf allen US-Aktien – Verlierer laufen eher weiter schlecht)
+
+### 24.12. – Idee 18: Umsatz-Schock / „High-Volume Return Premium“ (Gervais/Kaniel/Mingelgrin 2001) auf den Scanner-Daten (Regel VOR dem Rechnen festgelegt)
+- Idee: Aktien, deren Handelsumsatz plötzlich stark steigt, bekommen mehr Aufmerksamkeit → mehr Käufer, Kurs steigt in
+  den Folgewochen (Sichtbarkeits-Effekt). In der Studie (1963–1996, NYSE, Tage/Wochen) deutlich; bei heutigen Aktien unklar.
+- Hauptregel: Am letzten Handelstag jedes Monats (Schluss t) für jeden liquiden Wert (gleicher Filter wie Idee 13–17,
+  nur Vortage) mit mind. 252 Handelstagen Vorgeschichte: Umsatz-Schock = Ø Dollar-Umsatz (Schluss × Stückzahl) der
+  letzten 21 Handelstage (t−20 … t) / Ø der 231 Handelstage davor (t−251 … t−21). Das **Zehntel mit dem größten Schock**
+  gleich gewichtet kaufen, zur Eröffnung t+1; halten bis zur Eröffnung nach dem nächsten Monatsende. Gleichstand:
+  höherer Dollar-Umsatz zuerst. Nur lang. (Dollar-Umsatz ist von Splits kaum betroffen – keine Bereinigung nötig.)
+- Universum: nur Aktien – ETF-ähnliche raus (wie Idee 16/17, gleiche Vorbehalte).
+- Kosten, Verschwinden, Dividenden: wie Idee 13 (1 Cent + 2 bp je Seite für Wechsel; Test Kosten x2).
+- Teil B: jeden Monat liquide Aktien nach Umsatz-Schock in 10 Gruppen; Monatsrendite höchste/niedrigste Gruppe minus
+  alle liquiden gleich gewichtet; Ø, t-Wert je Zeitraum.
+- Nachbarn: 50 Werte mit größtem Schock; Schock über 5 Tage (t−4 … t) gegen die 231 Tage davor; nur Werte mit
+  Monatsrendite (Schluss t / t−21) > 0, davon das Zehntel mit größtem Schock (Schock ohne Absturz). Diagnose: mit ETF-ähnlichen.
+- Zeiträume: Entwicklung 2019–2022, Prüfung 2023–2024, Rest 2025–2026. Vergleich SPY halten UND alle liquiden gleich
+  gewichtet. Hürde wie immer (SUCHE.md Punkt 6, inkl. Sharpe besser als SPY). Kein Nachjustieren.
+- **Ergebnis Idee 18:** ✗ kein Kandidat. Daten wie Idee 13–17 (5.115 Werte, 02.01.2018 – 25.11.2026, 1.696 Splits
+  herausgerechnet), Kandidaten je Monatsende Median 928, davon Aktien 745; Schock-Wert Median 1,06. Vergleich: SPY halten
+  Sharpe 0,64 / 1,71 / 0,67; alle liquiden gleich gewichtet 0,45 / 0,83 / 0,44.
+  - Hauptregel (Zehntel mit größtem Umsatz-Schock, ~75 Aktien, monatlich): Sharpe **0,50 / 0,25 / −0,09**, Endwert +52 /
+    +6 / −15 %, Trades 2.390 / 1.233 / 1.493, Jahre 2019 +25, 2020 +43, 2021 −6, 2022 −9, 2023 −4, 2024 +11, 2025 −4,
+    2026 −12 % (3 von 8 im Plus); größter Einbruch −50 / −24 / −31 %. Kosten x2: 0,47 / 0,21 / −0,12.
+    Die Schock-Werte sind typisch Übernahme-Kandidaten, Biotech nach Studien-News, Aktien nach Absturz (z. B. MRNA,
+    SLN, GRML) – viel Nachricht, danach kein Rückenwind.
+  - Teil B (Zehntel-Gruppen der Aktien gegen alle liquiden, Monatsrendite, ohne Kosten): größter Schock Ø +0,13 / −0,80 /
+    −1,29 % pro Monat (t +0,2 / −1,5 / −1,6); kleinster Schock −0,94 / +0,36 / −0,46 %; oben−unten +1,07 / −1,16 /
+    −0,83 % (t +1,1 / −1,9 / −0,7). → In der Entwicklung leicht positiv, danach **umgekehrt**: Aktien mit Umsatz-Schock
+    liefen seit 2023 schlechter als der Schnitt. Kein stabiler Effekt.
+  - Nachbarn: 50 Werte 0,45 / 0,16 / −0,40; Schock 5 Tage 0,58 / 0,35 / 0,15; nur Monatsrendite > 0 0,25 / 0,20 / −0,60
+    (Einbruch −61 %). Kein Nachbar besteht.
+  - Diagnose mit ETF-ähnlichen: 0,45 / 0,43 / 0,21; Teil B oben−unten t < 1,2.
+  - Urteil: Durchgefallen (Sharpe Entw 0,50 < 0,8, Prüf 0,25, nur 38 % der Jahre im Plus, weit schlechter als SPY).
+    Der Aufmerksamkeits-Effekt aus der Studie (1963–1996) ist auf heutigen US-Aktien nicht mehr da – wer heute mit viel
+    Umsatz auffällt, ist oft schon „durch“.
+    Für den Kanal: „Kauf, worüber alle reden“ – 5 von 8 Jahren im Minus.
+  Merkposten für „Kombinationen“: kein Baustein.
+  Versuche: Haupt + x2 + B + 3 Nachbarn + 1 Diagnose = 7 → Zähler 328. Code: forschung/umsatz_scanner.py
+  (Daten: Scanner-Artefakt, nicht im Repo).
+
+### 24.12. (2. Idee, weil das Scanner-Artefakt morgen abläuft) – Idee 19: Saisonalität im Querschnitt (Heston/Sadka 2008) (Regel VOR dem Rechnen festgelegt)
+- Idee: Aktien, die in einem bestimmten Kalendermonat in früheren Jahren gut liefen, laufen im selben Monat wieder
+  besser (wiederkehrende Termine: Zahlen, Dividenden, Index-Umschichtungen, Steuer). In der Studie (1965–2002) robust
+  und unabhängig von Momentum/Umkehr. Hier nur 2018–2026 Daten → wenige Vorjahre (Vorbehalt, ehrlich).
+- Hauptregel: Am letzten Handelstag jedes Monats (Schluss t, Folgemonat M) für jeden liquiden Wert (Filter wie Idee 13–18,
+  nur Aktien – ETF-ähnliche raus wie Idee 16–18) mit mind. 252 Handelstagen Vorgeschichte: Saison-Wert = Durchschnitt
+  der Monatsrenditen dieses Werts im Kalendermonat M in **allen früheren Jahren** der Daten (Monatsrendite = Schluss
+  am letzten Handelstag des Monats / Schluss am letzten Handelstag des Vormonats − 1, split-bereinigt; mind. 1 Vorjahr).
+  Das **Zehntel mit dem höchsten Saison-Wert** gleich gewichtet kaufen, zur Eröffnung t+1; halten bis zur Eröffnung nach
+  dem nächsten Monatsende. Gleichstand: höherer Dollar-Umsatz zuerst. Nur lang.
+- Kosten, Verschwinden, Dividenden: wie Idee 13 (1 Cent + 2 bp je Seite für Wechsel; Test Kosten x2).
+- Teil B: Zehntel-Gruppen nach Saison-Wert, oberste/unterste Gruppe minus alle liquiden; Ø, t-Wert je Zeitraum.
+- Nachbarn: mind. 2 Vorjahre; 50 Werte; nur das letzte Jahr (gleicher Monat vor 12 Monaten). Diagnose: mit ETF-ähnlichen.
+- Zeiträume: Entwicklung 2019–2022 (nur 1–4 Vorjahre!), Prüfung 2023–2024, Rest 2025–2026. Vergleich SPY halten UND alle
+  liquiden gleich gewichtet. Hürde wie immer (SUCHE.md Punkt 6, inkl. Sharpe besser als SPY). Kein Nachjustieren.
+- **Ergebnis Idee 19:** ✗ kein Kandidat. Daten wie Idee 13–18; erste Auswahl Ende Januar 2019 (nur 1 Vorjahr), Kandidaten
+  je Monatsende Median 928, davon Aktien 745. Vergleich: SPY halten Sharpe 0,64 / 1,71 / 0,67; alle liquiden gleich
+  gewichtet 0,45 / 0,83 / 0,44.
+  - Hauptregel (Zehntel mit höchstem Saison-Wert, ~75 Aktien, monatlich): Sharpe **0,31 / 0,68 / −0,03**, Endwert +21 /
+    +31 / −11 %, Trades 2.840 / 1.396 / 1.791, Jahre 2019 +4, 2020 +72, 2021 +3, 2022 −34, 2023 +33, 2024 −1, 2025 +10,
+    2026 −19 % (5 von 8 im Plus); größter Einbruch **−55 / −20 / −32 %**. Kosten x2: 0,29 / 0,64 / −0,07.
+    Mit so wenigen Vorjahren wählt die Regel vor allem Aktien mit einem einmaligen Riesensprung im selben Monat
+    (z. B. HELP +672 %, SHLD +960 %) – das ist Zufall, keine Saison.
+  - Teil B (Zehntel-Gruppen der Aktien gegen alle liquiden, Monatsrendite, ohne Kosten): oberste Gruppe Ø +0,23 / +0,22 /
+    −1,09 % pro Monat (t +0,4 / +0,3 / −1,1); unterste +0,47 / −0,18 / +0,24 %; oben−unten −0,24 / +0,40 / −1,34 %
+    (t −0,3 / +0,5 / −1,0). → Kein Saison-Effekt messbar (Vorzeichen springt).
+  - Nachbarn: mind. 2 Vorjahre 0,37 / 0,66 / −0,07; 50 Werte 0,34 / 0,57 / −0,10; nur Vorjahr 0,42 / 0,42 / 0,09.
+    Kein Nachbar besteht.
+  - Diagnose mit ETF-ähnlichen: 0,24 / 0,83 / −0,06; Teil B oben−unten t < 1,2, Vorzeichen springt.
+  - Urteil: Durchgefallen (Sharpe Entw 0,31 < 0,8, Rest negativ, weit schlechter als SPY). Ehrlicher Vorbehalt: Heston/
+    Sadka nutzen bis zu 20 Vorjahre – mit 1–7 Jahren ist der Test schwach. Ein fairer Test bräuchte längere Daten
+    (Scanner-Daten gibt es nur ab 2018). Nicht wiederholen, solange keine längeren Daten da sind.
+    Für den Kanal: „Kauf, was letztes Jahr im Dezember gut lief“ – 2022 −34 %.
+  Merkposten für „Kombinationen“: kein Baustein.
+  Versuche: Haupt + x2 + B + 3 Nachbarn + 1 Diagnose = 7 → Zähler 335. Code: forschung/saison_scanner.py
+  (Daten: Scanner-Artefakt, nicht im Repo).
+  Hinweis Daten: Scanner- und 5-Min-Artefakt laufen am 25.12. ab. Weitere Querschnitts-Ideen brauchen danach „Forschung:
+  Daten laden“ (teil=scanner bzw. kern, je ca. 75 Min.) – am besten zu Beginn einer Sitzung starten und am Folgetag nutzen.
+STATUS 2026-12-24: nichts Gutes gefunden (heute: Umsatz-Schock und Saisonalität auf allen US-Aktien – beide weit unter SPY)
