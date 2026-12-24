@@ -1,0 +1,91 @@
+{
+ "folge": 39,
+ "titel": "TRADING · 24.12.",
+ "datum": "2026-12-24",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "0 $",
+   "farbe": "gelb",
+   "symbol": "SPY",
+   "zeilen": [
+    "Bert + Max · nur 19 Minuten wach",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Null Dollar. Zwei Trading-Bots, und beide verschlafen Heiligabend.",
+     "zeig": "0 $. Zwei Trading-Bots, und beide verschlafen Heiligabend."
+    },
+    "Bert und Max sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld."
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "SPY",
+   "markierungen": [
+    {
+     "zeit": "18:41",
+     "text": "Bots wachen auf",
+     "links": true
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Heute schließt die Börse schon um neunzehn Uhr. GitHub weckt die Bots erst um achtzehn Uhr einundvierzig.",
+     "zeig": "Heute schließt die Börse schon um 19 Uhr. GitHub weckt die Bots erst um 18:41 Uhr."
+    },
+    {
+     "sag": "Neunzehn Minuten wach, null Trades. Bert zum vierten Mal in Folge, Max zum fünften Mal.",
+     "zeig": "19 Minuten wach, 0 Trades. Bert zum 4. Mal in Folge, Max zum 5. Mal."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "VERSCHLAFEN · was hat es gekostet?",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    "Max, Probelauf 16:00–18:00:",
+    {
+     "text": "6 Einstiege, 5 im Minus ≈ −52 $",
+     "farbe": "rot"
+    },
+    "Bert, Probelauf:",
+    {
+     "text": "0 Trades · 16× nur 4 von 5",
+     "farbe": "blau"
+    },
+    {
+     "text": "Probelauf = keine echten Trades",
+     "farbe": "grau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Wach hätte Max im Probelauf zweiundfünfzig Dollar verloren. Bert hätte gar nicht gehandelt.",
+     "zeig": "Wach hätte Max im Probelauf 52 $ verloren. Bert hätte gar nicht gehandelt."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.0
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Freitag: Börse zu",
+    "Wachen die Bots am Montag pünktlich auf?"
+   ],
+   "sprecher": [
+    "Freitag ist die Börse zu. Wachen die Bots am Montag endlich pünktlich auf?"
+   ]
+  }
+ ]
+}

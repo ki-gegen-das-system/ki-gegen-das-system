@@ -1,0 +1,7 @@
+# folge40 – automatisch aus video/folgen/folge40.json erzeugt
+s1|Tausend Euro auf ein einziges Spiel. Zum ersten Mal seit drei Wochen findet Kurt wieder einen echten Tipp.
+s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld.
+s2|Kurt prüft vier Spiele. Bei Coventry gegen Chelsea bietet die Quote eins Komma sieben zwei. Fair wäre eins Komma sechs acht.
+s3|Quote besser als fair, das heißt Value. Das zahlt sich aber nur im Schnitt aus, einzelne Tipps gehen verloren.
+s4|Dazu ein Darts-Tipp von Claude, ohne Kurts Rechnung: Schindler gegen Ratajski. Ihr letztes Duell hat Schindler gewonnen.
+s6|Zweitausend Euro Spielgeld am Sonntag. Gehen beide Tipps durch?

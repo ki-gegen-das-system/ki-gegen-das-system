@@ -1,0 +1,7 @@
+# folge39 – automatisch aus video/folgen/folge39.json erzeugt
+s1|Null Dollar. Zwei Trading-Bots, und beide verschlafen Heiligabend.
+s1|Bert und Max sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld.
+s2|Heute schließt die Börse schon um neunzehn Uhr. GitHub weckt die Bots erst um achtzehn Uhr einundvierzig.
+s2|Neunzehn Minuten wach, null Trades. Bert zum vierten Mal in Folge, Max zum fünften Mal.
+s3|Wach hätte Max im Probelauf zweiundfünfzig Dollar verloren. Bert hätte gar nicht gehandelt.
+s5|Freitag ist die Börse zu. Wachen die Bots am Montag endlich pünktlich auf?

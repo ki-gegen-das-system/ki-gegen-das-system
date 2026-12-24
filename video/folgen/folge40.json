@@ -1,0 +1,70 @@
+{
+ "folge": 40,
+ "titel": "TIPPS · 24.12.",
+ "datum": "2026-12-24",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "1.000 €",
+   "farbe": "gelb",
+   "symbol": null,
+   "zeilen": [
+    "Kurts erster Value-Tipp seit 3 Wochen",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Tausend Euro auf ein einziges Spiel. Zum ersten Mal seit drei Wochen findet Kurt wieder einen echten Tipp.",
+     "zeig": "1.000 € auf ein einziges Spiel. Zum ersten Mal seit 3 Wochen findet Kurt wieder einen echten Tipp."
+    },
+    "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld."
+   ]
+  },
+  {
+   "typ": "kurt",
+   "max": 5,
+   "sprecher": [
+    {
+     "sag": "Kurt prüft vier Spiele. Bei Coventry gegen Chelsea bietet die Quote eins Komma sieben zwei. Fair wäre eins Komma sechs acht.",
+     "zeig": "Kurt prüft 4 Spiele. Bei Coventry gegen Chelsea bietet die Quote 1,72. Fair wäre 1,68."
+    }
+   ]
+  },
+  {
+   "typ": "value",
+   "min_dauer": 4,
+   "sprecher": [
+    "Quote besser als fair, das heißt Value. Das zahlt sich aber nur im Schnitt aus, einzelne Tipps gehen verloren."
+   ]
+  },
+  {
+   "typ": "tipps",
+   "ids": [
+    "35e5fdddd98872b3c4efe4a58ce46563",
+    "darts-20261227-1"
+   ],
+   "titel": "Offen · Sonntag 27.12.",
+   "sprecher": [
+    "Dazu ein Darts-Tipp von Claude, ohne Kurts Rechnung: Schindler gegen Ratajski. Ihr letztes Duell hat Schindler gewonnen."
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.5
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Sonntag: 2 Tipps, 2.000 € Spielgeld",
+    "Gehen beide durch?"
+   ],
+   "sprecher": [
+    "Zweitausend Euro Spielgeld am Sonntag. Gehen beide Tipps durch?"
+   ]
+  }
+ ]
+}
