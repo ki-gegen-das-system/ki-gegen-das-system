@@ -1,0 +1,375 @@
+{
+ "stimme": "chatterbox",
+ "clips": [
+  {
+   "szene": "s1",
+   "datei": "01.wav",
+   "dauer": 5.7,
+   "text": "Zehn Darts-Tipps, fünf davon richtig. Und trotzdem minus sechshundertneunzig Euro.",
+   "hash": "bb240be614b02e9e542a54588f6f13e6b1161524",
+   "pruefung": 0.98,
+   "woerter": [
+    [
+     "Zehn",
+     0.0,
+     0.36
+    ],
+    [
+     "Darztipps,",
+     0.36,
+     1.26
+    ],
+    [
+     "fünf",
+     1.32,
+     1.6
+    ],
+    [
+     "davon",
+     1.6,
+     2.02
+    ],
+    [
+     "richtig",
+     2.02,
+     2.42
+    ],
+    [
+     "und",
+     2.42,
+     3.0
+    ],
+    [
+     "trotzdem",
+     3.0,
+     3.56
+    ],
+    [
+     "minus",
+     3.56,
+     4.04
+    ],
+    [
+     "690",
+     4.04,
+     5.12
+    ],
+    [
+     "€.",
+     5.12,
+     5.48
+    ]
+   ]
+  },
+  {
+   "szene": "s1",
+   "datei": "02.wav",
+   "dauer": 4.465,
+   "text": "Die Tipps sind von Claude, mit Spielgeld, ohne Kurts Rechnung.",
+   "hash": "2b233fa367fa9b56bde54b57d29866e8b85051f7",
+   "pruefung": 0.94,
+   "woerter": [
+    [
+     "Die",
+     0.0,
+     0.14
+    ],
+    [
+     "Tipps",
+     0.14,
+     0.74
+    ],
+    [
+     "sind",
+     0.74,
+     0.96
+    ],
+    [
+     "von",
+     0.96,
+     1.2
+    ],
+    [
+     "Cloud",
+     1.2,
+     1.6
+    ],
+    [
+     "mit",
+     1.6,
+     2.28
+    ],
+    [
+     "Spielgeld",
+     2.28,
+     2.98
+    ],
+    [
+     "ohne",
+     2.98,
+     3.5
+    ],
+    [
+     "Kurzrechnung.",
+     3.5,
+     4.34
+    ]
+   ]
+  },
+  {
+   "szene": "s2",
+   "datei": "03.wav",
+   "dauer": 6.0,
+   "text": "Im Schnitt bringt ein Treffer nur achthundertzweiundsechzig Euro. Eine Niete kostet immer tausend.",
+   "hash": "cbe0e2a4a37aa0a11379e6f94f3a21c959fbd8b7",
+   "pruefung": 0.96,
+   "woerter": [
+    [
+     "Im",
+     0.0,
+     0.14
+    ],
+    [
+     "Schnitt",
+     0.14,
+     0.52
+    ],
+    [
+     "bringt",
+     0.52,
+     0.92
+    ],
+    [
+     "ein",
+     0.92,
+     1.16
+    ],
+    [
+     "Treffer",
+     1.16,
+     1.6
+    ],
+    [
+     "nur",
+     1.6,
+     1.92
+    ],
+    [
+     "862",
+     1.92,
+     3.44
+    ],
+    [
+     "Euro.",
+     3.44,
+     3.76
+    ],
+    [
+     "Eine",
+     4.44,
+     4.68
+    ],
+    [
+     "Niete",
+     4.68,
+     5.04
+    ],
+    [
+     "kostet",
+     5.04,
+     5.6
+    ],
+    [
+     "immer",
+     5.6,
+     5.78
+    ]
+   ]
+  },
+  {
+   "szene": "s2",
+   "datei": "04.wav",
+   "dauer": 2.296,
+   "text": "Halbe-halbe ist darum zu wenig.",
+   "hash": "1dceafc282b9e044027b82b6d3f823ee1a15a0d5",
+   "pruefung": 1.0,
+   "woerter": [
+    [
+     "halbe",
+     0.0,
+     0.34
+    ],
+    [
+     "halbe",
+     0.34,
+     0.82
+    ],
+    [
+     "ist",
+     0.82,
+     1.1
+    ],
+    [
+     "darum",
+     1.1,
+     1.54
+    ],
+    [
+     "zu",
+     1.54,
+     1.84
+    ],
+    [
+     "wenig.",
+     1.84,
+     2.1
+    ]
+   ]
+  },
+  {
+   "szene": "s3",
+   "datei": "05.wav",
+   "dauer": 7.46,
+   "text": "Nach der Weihnachtspause geht es am Sonntag weiter: Schindler gegen Ratajski. Dazu Kurts Fußball-Tipp auf Chelsea.",
+   "hash": "68b8b5970cb34c2ffd593b3595007f984f35187c",
+   "pruefung": 0.94,
+   "woerter": [
+    [
+     "Nach",
+     0.0,
+     0.24
+    ],
+    [
+     "der",
+     0.24,
+     0.48
+    ],
+    [
+     "Weihnachtspause",
+     0.48,
+     1.34
+    ],
+    [
+     "geht",
+     1.34,
+     1.8
+    ],
+    [
+     "es",
+     1.8,
+     2.0
+    ],
+    [
+     "am",
+     2.0,
+     2.16
+    ],
+    [
+     "Sonntagreiter",
+     2.16,
+     3.12
+    ],
+    [
+     "Schindler",
+     3.12,
+     3.88
+    ],
+    [
+     "gegen",
+     3.88,
+     4.08
+    ],
+    [
+     "Lateiski.",
+     4.08,
+     4.84
+    ],
+    [
+     "Dazu",
+     5.1,
+     5.58
+    ],
+    [
+     "kurz",
+     5.58,
+     6.02
+    ],
+    [
+     "Fußball",
+     6.02,
+     6.34
+    ],
+    [
+     "-Tipp",
+     6.34,
+     6.76
+    ],
+    [
+     "auf",
+     6.76,
+     6.98
+    ],
+    [
+     "Chelsea.",
+     6.98,
+     7.24
+    ]
+   ]
+  },
+  {
+   "szene": "s5",
+   "datei": "06.wav",
+   "dauer": 4.856,
+   "text": "Zweitausend Euro Spielgeld am Sonntag. Holt Darts das Minus zurück?",
+   "hash": "54858d035a709bdaa7da45853e59ace8655c9b6e",
+   "pruefung": 0.95,
+   "woerter": [
+    [
+     "2000",
+     0.0,
+     0.66
+    ],
+    [
+     "Euro",
+     0.66,
+     1.1
+    ],
+    [
+     "Spielgeld",
+     1.1,
+     1.82
+    ],
+    [
+     "am",
+     1.82,
+     2.1
+    ],
+    [
+     "Sonntag,",
+     2.1,
+     2.66
+    ],
+    [
+     "holt",
+     2.98,
+     3.34
+    ],
+    [
+     "das",
+     3.34,
+     3.58
+    ],
+    [
+     "minus",
+     3.58,
+     4.3
+    ],
+    [
+     "zurück.",
+     4.3,
+     4.7
+    ]
+   ]
+  }
+ ]
+}
