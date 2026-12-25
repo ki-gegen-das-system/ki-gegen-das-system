@@ -1,0 +1,96 @@
+{
+ "folge": 41,
+ "titel": "TRADING · 25.12.",
+ "datum": "2026-12-25",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+66 $",
+   "farbe": "gruen",
+   "symbol": null,
+   "zeilen": [
+    "Bert: 1 Trade in der ganzen Weihnachtswoche",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus sechsundsechzig Dollar. Ein einziger Trade in der ganzen Weihnachtswoche.",
+     "zeig": "+66 $. Ein einziger Trade in der ganzen Weihnachtswoche."
+    },
+    "Bert und Max sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld. Heute ist die Börse zu."
+   ]
+  },
+  {
+   "typ": "woche",
+   "symbol": "SPY",
+   "von": "2026-12-21",
+   "bis": "2026-12-24",
+   "sprecher": [
+    {
+     "sag": "Der Markt steigt in vier Tagen gut ein Prozent. Bert macht damit einen Trade, Max zwei.",
+     "zeig": "Der Markt steigt in 4 Tagen gut 1 %. Bert macht damit 1 Trade, Max 2."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "WANN SIND DIE BOTS AUFGEWACHT?",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    {
+     "text": "Börse öffnet: 15:30 Uhr",
+     "farbe": "grau"
+    },
+    {
+     "text": "Mo 21.12. · wach ab 21:11",
+     "farbe": "rot"
+    },
+    {
+     "text": "Di 22.12. · wach ab 18:56",
+     "farbe": "rot"
+    },
+    {
+     "text": "Mi 23.12. · wach ab 18:52",
+     "farbe": "rot"
+    },
+    {
+     "text": "Do 24.12. · wach ab 18:41",
+     "farbe": "rot"
+    },
+    {
+     "text": "Bert +66 $ · Max −34 $ und +98 $",
+     "farbe": "gruen"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Der Grund: GitHub weckt die Bots jeden Tag erst am Abend. Vier Tage, vier Mal verschlafen.",
+     "zeig": "Der Grund: GitHub weckt die Bots jeden Tag erst am Abend. 4 Tage, 4× verschlafen."
+    },
+    {
+     "sag": "Sogar heute, am Feiertag, kamen sie erst um achtzehn Uhr vierzig.",
+     "zeig": "Sogar heute, am Feiertag, kamen sie erst um 18:40 Uhr."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.5
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Montag 15:30 Uhr: Börse wieder offen",
+    "Sind die Bots diesmal wach?"
+   ],
+   "sprecher": [
+    "Montag öffnet die Börse wieder. Sind die Bots diesmal wach?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "folge": 42,
+ "titel": "TIPPS · 25.12.",
+ "datum": "2026-12-25",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "−690 €",
+   "farbe": "rot",
+   "symbol": null,
+   "zeilen": [
+    "10 Darts-Tipps · 5 Treffer · trotzdem Minus",
+    "Spielgeld · 1.000 € pro Tipp"
+   ],
+   "sprecher": [
+    {
+     "sag": "Zehn Darts-Tipps, fünf davon richtig. Und trotzdem minus sechshundertneunzig Euro.",
+     "zeig": "10 Darts-Tipps, 5 davon richtig. Und trotzdem −690 €."
+    },
+    "Die Tipps sind von Claude, mit Spielgeld, ohne Kurts Rechnung."
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "DARTS-WM BIS WEIHNACHTEN",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    {
+     "text": "5 Treffer · Quoten 1,73 bis 2,10",
+     "farbe": "gruen"
+    },
+    {
+     "text": "zusammen +4.310 €",
+     "farbe": "gruen"
+    },
+    {
+     "text": "5 Nieten · je −1.000 €",
+     "farbe": "rot"
+    },
+    {
+     "text": "zusammen −5.000 €",
+     "farbe": "rot"
+    },
+    {
+     "text": "Im Schnitt pro Treffer nur +862 €",
+     "farbe": "grau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Im Schnitt bringt ein Treffer nur achthundertzweiundsechzig Euro. Eine Niete kostet immer tausend.",
+     "zeig": "Im Schnitt bringt ein Treffer nur 862 €. Eine Niete kostet immer 1.000 €."
+    },
+    "Halbe-halbe ist darum zu wenig."
+   ]
+  },
+  {
+   "typ": "tipps",
+   "ids": [
+    "35e5fdddd98872b3c4efe4a58ce46563",
+    "darts-20261227-1"
+   ],
+   "titel": "Offen · Sonntag 27.12.",
+   "sprecher": [
+    {
+     "sag": "Nach der Weihnachtspause geht es am Sonntag weiter: Schindler gegen Ratajski. Dazu Kurts Fußball-Tipp auf Chelsea.",
+     "zeig": "Nach der Weihnachtspause geht es am Sonntag weiter: Schindler gegen Ratajski. Dazu Kurts Fußball-Tipp auf Chelsea."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.5
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Sonntag: 2 Tipps, 2.000 € Spielgeld",
+    "Holt Darts das Minus zurück?"
+   ],
+   "sprecher": [
+    "Zweitausend Euro Spielgeld am Sonntag. Holt Darts das Minus zurück?"
+   ]
+  }
+ ]
+}

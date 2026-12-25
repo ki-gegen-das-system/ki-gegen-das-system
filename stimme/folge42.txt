@@ -1,0 +1,7 @@
+# folge42 – automatisch aus video/folgen/folge42.json erzeugt
+s1|Zehn Darts-Tipps, fünf davon richtig. Und trotzdem minus sechshundertneunzig Euro.
+s1|Die Tipps sind von Claude, mit Spielgeld, ohne Kurts Rechnung.
+s2|Im Schnitt bringt ein Treffer nur achthundertzweiundsechzig Euro. Eine Niete kostet immer tausend.
+s2|Halbe-halbe ist darum zu wenig.
+s3|Nach der Weihnachtspause geht es am Sonntag weiter: Schindler gegen Ratajski. Dazu Kurts Fußball-Tipp auf Chelsea.
+s5|Zweitausend Euro Spielgeld am Sonntag. Holt Darts das Minus zurück?

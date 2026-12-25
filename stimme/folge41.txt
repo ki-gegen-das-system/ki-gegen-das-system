@@ -1,0 +1,7 @@
+# folge41 – automatisch aus video/folgen/folge41.json erzeugt
+s1|Plus sechsundsechzig Dollar. Ein einziger Trade in der ganzen Weihnachtswoche.
+s1|Bert und Max sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld. Heute ist die Börse zu.
+s2|Der Markt steigt in vier Tagen gut ein Prozent. Bert macht damit einen Trade, Max zwei.
+s3|Der Grund: GitHub weckt die Bots jeden Tag erst am Abend. Vier Tage, vier Mal verschlafen.
+s3|Sogar heute, am Feiertag, kamen sie erst um achtzehn Uhr vierzig.
+s5|Montag öffnet die Börse wieder. Sind die Bots diesmal wach?
