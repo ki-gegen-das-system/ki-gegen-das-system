@@ -767,3 +767,42 @@ STATUS 2026-12-23: nichts Gutes gefunden (heute: Kurzfristige Umkehr 1 Monat auf
   Hinweis Daten: Scanner- und 5-Min-Artefakt laufen am 25.12. ab. Weitere Querschnitts-Ideen brauchen danach „Forschung:
   Daten laden“ (teil=scanner bzw. kern, je ca. 75 Min.) – am besten zu Beginn einer Sitzung starten und am Folgetag nutzen.
 STATUS 2026-12-24: nichts Gutes gefunden (heute: Umsatz-Schock und Saisonalität auf allen US-Aktien – beide weit unter SPY)
+
+### 25.12. – Idee 20: „Sell in May“ / Halloween-Effekt (Bouman/Jacobsen 2002) auf tage.npz (Regel VOR dem Rechnen festgelegt)
+- Idee: Aktien bringen von November bis April deutlich mehr als von Mai bis Oktober („Sell in May and go away“). In der
+  Studie in 36 von 37 Ländern, oft bis 1694 zurück. Hier nur 2016–2026 und eine Rückschau-Liste (tage.npz) → Vorbehalt.
+- Werte (fest, vorher gewählt): SPY, QQQ, IWM, DIA + alle 11 Sektor-ETFs aus tage.npz (XLB, XLC, XLE, XLF, XLI, XLK, XLP,
+  XLRE, XLU, XLV, XLY) = 15 Werte, gleich gewichtet (XLC erst ab 2018 → solange nicht da, Anteil der anderen).
+- Hauptregel: Signal am Schluss des letzten Handelstags im Oktober → Kauf zur nächsten Eröffnung; Signal am Schluss des
+  letzten Handelstags im April → Verkauf zur nächsten Eröffnung. Sommer (Mai–Okt) in IEF (Anleihen). Kalender vorher
+  bekannt → keine Zukunftsinfo. Tagesrendite: Einstiegstag Eröffnung→Schluss, Ausstiegstag Schluss Vortag→Eröffnung.
+- Kosten ETFs 1 bp je Seite (auch für IEF-Wechsel), Test mit 2 bp. Kurse unbereinigt: Dividenden fehlen überall (IEF-
+  Zins fehlt im Sommer → benachteiligt die IEF-Variante um ~1–2 %/Jahr; wird erwähnt, nicht herausgerechnet).
+- Vergleich: dieselben 15 Werte ganzjährig gleich gewichtet halten, und SPY halten (Sharpe). Hürde SUCHE.md Punkt 6.
+  Trades = je Wert ein Hin und Zurück pro Jahr (+ IEF) → nur ~15 pro Jahr, ~160 gesamt; im Prüfzeitraum wenige (ehrlich).
+- Teil B: je Wert und Jahr Rendite Winter (Nov Y–Apr Y+1) minus Sommer (Mai–Okt Y), ohne Kosten; Ø und t-Wert je
+  Zeitraum (Zuordnung nach Jahr Y+1: Entw 2017–2022, Prüf 2023–2024, Rest 2025–2026).
+- Nachbarn: Wechsel Ende September / Ende Mai (Okt–Mai drin); Sommer Bargeld statt IEF; nur SPY.
+- Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Kein Nachjustieren.
+- **Ergebnis Idee 20:** ✗ kein Kandidat. Vergleich: SPY halten Sharpe 0,59 / 1,73 / 0,70; dieselben 15 Werte ganzjährig
+  gleich gewichtet 0,55 / 1,33 / 0,85 (Jahre 2016–2026 alle außer 2018 und 2022 im Plus).
+  - Hauptregel (Nov–Apr 15 Werte, Mai–Okt IEF): Sharpe **0,32 / 0,72 / 0,10**, Endwert +31 / +15 / +1 %, Trades
+    (Einstiege) 124 / 32 / 32, Jahre 2016 +10, 2017 +9, 2018 −10, 2019 +30, 2020 −3, 2021 +17, 2022 −17, 2023 +8, 2024 +6,
+    2025 −1, 2026 +2 %; größter Einbruch −36 % (Corona-Crash März 2020 fällt in den „guten“ Winter). Kosten x2: praktisch
+    gleich (0,32 / 0,72 / 0,10) – Kosten spielen bei 2 Wechseln im Jahr keine Rolle, der Effekt fehlt einfach.
+  - Teil B (Winter minus Sommer je Wert und Jahr, ohne Kosten): Entw Ø +1,0 % (t über Jahre +0,2; Jahre +10 / −5 / +7 /
+    −11 / +20 / −14 %), Prüf **+15,3 %** (t +4,2, nur 2 Jahre), Rest **−10,4 %** (t −2,8; 2025 −14, 2026 −7 %).
+    → Das Vorzeichen springt von Jahr zu Jahr. 2023/24 sah es nach „Sell in May“ aus, 2025/26 lief der Sommer viel besser.
+  - Nachbarn: Okt–Mai drin 0,46 / 0,91 / 0,46; Sommer Bargeld 0,37 / 1,21 / 0,22; nur SPY 0,31 / 1,06 / −0,17.
+    Kein Nachbar besteht (alle Entw < 0,8, alle schlechter als ganzjährig halten).
+  - Diagnose IEF nur im Sommer: −0,12 / −0,62 / −0,36 (Zinsanstieg 2022, Zins fehlt in den Kursen) – Anleihen haben im
+    Sommer eher gekostet, aber auch mit Bargeld bleibt die Regel klar unter „halten“.
+  - Urteil: Durchgefallen (Entw 0,32 < 0,8; Rest 0,10; in jedem Zeitraum schlechter als ganzjährig halten und als SPY).
+    Vorbehalt: nur 10 Winter – zu wenig, um den Effekt endgültig zu widerlegen; die Studie nutzt Jahrhunderte. Für einen
+    Trader mit 2026er Daten aber ohne Nutzen: Wer im Sommer raus ist, verpasst im Schnitt genauso viel, wie er spart.
+    Für den Kanal: „Sell in May“ – 2025 hätte es 14 % gekostet.
+  Merkposten für „Kombinationen“: kein Baustein.
+  Versuche: Haupt + x2 + B + 3 Nachbarn + 1 Diagnose = 7 → Zähler 342. Code: forschung/halloween.py (Daten: tage.npz).
+  Hinweis Daten: Scanner- und 5-Min-Artefakt sind ab heute abgelaufen. Querschnitts-Ideen brauchen „Forschung: Daten laden“
+  (teil=scanner bzw. kern, je ca. 75 Min.). Nächste Idee (21, Fed-Tage) läuft noch auf tage.npz.
+STATUS 2026-12-25: nichts Gutes gefunden (heute: „Sell in May“ / Halloween-Effekt auf SPY, QQQ, IWM, DIA + 11 Sektor-ETFs – schlechter als ganzjährig halten)

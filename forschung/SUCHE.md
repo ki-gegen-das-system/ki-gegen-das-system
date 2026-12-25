@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien), Umsatz-Schock (alle US-Aktien), Saisonalität im Querschnitt (alle US-Aktien, nur 1–7 Vorjahre).
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien), Umsatz-Schock (alle US-Aktien), Saisonalität im Querschnitt (alle US-Aktien, nur 1–7 Vorjahre), „Sell in May“ / Halloween-Effekt (ETFs).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -100,7 +100,7 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       2. Idee am Tag, weil das Artefakt abläuft) Saisonalität im Querschnitt (Heston/Sadka 2008): Zehntel der Aktien mit der
       besten Ø Rendite im kommenden Kalendermonat in früheren Jahren kaufen, 1 Monat halten. Code: forschung/saison_scanner.py
 
-- [ ] (neu 24.12.) „Sell in May“ / Halloween-Effekt (Bouman/Jacobsen 2002) auf tage.npz: jedes Jahr Schluss am letzten
+- [x] (25.12. ✗, Sharpe 0,32 / 0,72 / 0,10 < ganzjährig halten 0,55 / 1,33 / 0,85; Winter−Sommer springt: +15 % 2023/24, −10 % 2025/26) (neu 24.12.) „Sell in May“ / Halloween-Effekt (Bouman/Jacobsen 2002) auf tage.npz: jedes Jahr Schluss am letzten
       Handelstag im Oktober kaufen, Schluss am letzten Handelstag im April verkaufen (Ausführung jeweils nächste Eröffnung);
       Sommer in IEF (Anleihen) bzw. Variante Bargeld. Werte VORHER festgelegt: SPY, QQQ, IWM, DIA und die Sektor-ETFs aus
       tage.npz (XL*), jeder einzeln + gleich gewichtet. Vergleich: derselbe Wert ganzjährig gehalten (Sharpe!). Teil B:
@@ -108,6 +108,15 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       Achtung: wenige Wechsel pro Wert (2/Jahr) → Trades nur über viele Werte ≥ 100; Rückschau-Liste (tage.npz) ehrlich
       erwähnen. Gut für den Kanal („Börsenweisheit im Faktencheck“).
       (Scanner- und 5-Min-Artefakt sind ab 25.12. weg → Querschnitts-Ideen erst nach „Forschung: Daten laden“.)
+
+- [ ] (neu 25.12.) Drift vor Fed-Entscheidungen („Pre-FOMC Drift“, Lucca/Moench 2015) auf tage.npz: SPY, QQQ, IWM, DIA
+      (fest) nur am Tag der Fed-Zinsentscheidung halten: Kauf zum Schluss des Vortags, Verkauf zum Schluss des Entscheidungstags
+      (Entscheidung 14:00 New York, also im Tag). Termine 2016–2026 (8 je Jahr, ~88) VORHER aus der offiziellen Liste der Fed
+      (federalreserve.gov, „FOMC meeting calendars“, per Websuche/Abruf) übernehmen – nicht aus dem Gedächtnis. Kosten 1 bp je
+      Seite, x2. Vergleich: an gleich vielen zufälligen Tagen halten (Ø Tagesrendite) und SPY halten (Sharpe – Achtung: nur
+      ~3 % der Tage investiert, darum zusätzlich Ø Rendite je Fed-Tag vs. normale Tage mit t-Wert). Nachbarn: auch Vortag
+      halten (2 Tage); nur Eröffnung→Schluss; nur Tage mit Pressekonferenz. Literatur sagt: nach 2015 schwächer → ehrlich testen.
+      Trades 4 × ~88 ≈ 350. Gut für den Kanal („Fed-Tag“).
 
 ## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
 1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
@@ -122,4 +131,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 24.12.2026: **335**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 25.12.2026: **342**. Weiter zählen im Abschnitt „Tägliche Suche“.
