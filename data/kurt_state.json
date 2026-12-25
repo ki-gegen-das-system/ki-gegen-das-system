@@ -481,7 +481,11 @@
     "680ffa7384c1137e4ff2049506e55af2",
     "ea74062cacb8d0c5b9267b578f2c63db",
     "35e5fdddd98872b3c4efe4a58ce46563",
-    "054964c59ca26de663dc123ca3d6f0c5"
+    "054964c59ca26de663dc123ca3d6f0c5",
+    "5b74cd66d034e40568553b0e702b69f1|tore",
+    "5b74cd66d034e40568553b0e702b69f1",
+    "66cb0f1b125af7ca4659af3183762b24|tore",
+    "66cb0f1b125af7ca4659af3183762b24"
   ],
   "kandidaten": {
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
@@ -571,6 +575,28 @@
       "quote": 2.01,
       "fair": 0.48737740968279053,
       "value": 0.9796285934624088
+    },
+    "5b74cd66d034e40568553b0e702b69f1": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Manchester United",
+      "gast": "Nottingham Forest",
+      "anstoss": "2026-12-27T16:30:00Z",
+      "tipp": "Manchester United",
+      "quote": 2.12,
+      "fair": 0.4720304939504426,
+      "value": 1.0007046471749383
+    },
+    "66cb0f1b125af7ca4659af3183762b24": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Crystal Palace",
+      "gast": "Arsenal",
+      "anstoss": "2026-12-27T19:00:00Z",
+      "tipp": "Arsenal",
+      "quote": 1.46,
+      "fair": 0.6931952386381244,
+      "value": 1.0120650484116616
     }
   },
   "notfall_wochenenden": [
@@ -578,6 +604,7 @@
     "2026-11-27",
     "2026-12-04",
     "2026-12-11",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-25"
   ]
 }
