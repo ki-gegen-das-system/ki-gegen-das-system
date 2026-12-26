@@ -485,7 +485,10 @@
     "5b74cd66d034e40568553b0e702b69f1|tore",
     "5b74cd66d034e40568553b0e702b69f1",
     "66cb0f1b125af7ca4659af3183762b24|tore",
-    "66cb0f1b125af7ca4659af3183762b24"
+    "66cb0f1b125af7ca4659af3183762b24",
+    "85f79b3f855635cf843b25a46139b0d8",
+    "c8d41176481689263151f32863984f04",
+    "fdb2a62776da25e9c6cfea171b08cec0"
   ],
   "kandidaten": {
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
@@ -597,6 +600,39 @@
       "quote": 1.46,
       "fair": 0.6931952386381244,
       "value": 1.0120650484116616
+    },
+    "85f79b3f855635cf843b25a46139b0d8": {
+      "liga": "Primeira Liga",
+      "liga_key": "soccer_portugal_primeira_liga",
+      "heim": "CS Maritimo",
+      "gast": "Braga",
+      "anstoss": "2026-12-28T18:00:00Z",
+      "tipp": "Braga",
+      "quote": 1.65,
+      "fair": 0.5936708215607612,
+      "value": 0.979556855575256
+    },
+    "c8d41176481689263151f32863984f04": {
+      "liga": "Primeira Liga",
+      "liga_key": "soccer_portugal_primeira_liga",
+      "heim": "Gil Vicente",
+      "gast": "Arouca",
+      "anstoss": "2026-12-28T18:45:00Z",
+      "tipp": "Gil Vicente",
+      "quote": 2.08,
+      "fair": 0.4696512253120387,
+      "value": 0.9768745486490404
+    },
+    "fdb2a62776da25e9c6cfea171b08cec0": {
+      "liga": "Primeira Liga",
+      "liga_key": "soccer_portugal_primeira_liga",
+      "heim": "FC Porto",
+      "gast": "Nacional",
+      "anstoss": "2026-12-28T20:45:00Z",
+      "tipp": "FC Porto",
+      "quote": 1.1,
+      "fair": 0.918020910044794,
+      "value": 1.0098230010492735
     }
   },
   "notfall_wochenenden": [
