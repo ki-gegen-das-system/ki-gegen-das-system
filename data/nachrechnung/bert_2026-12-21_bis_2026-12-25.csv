@@ -1,0 +1,9 @@
+tag,symbol,kauf_zeit,kauf_preis_usd,stueck,verkauf_zeit,verkauf_preis_usd,gewinn_usd,gewinn_prozent,verkaufsgrund
+2026-12-21,QQQ,19:45,676.51,3,21:30,676.70,0.57,0.03,Börsenschluss naht
+2026-12-22,META,16:00,726.74,3,21:30,731.30,13.68,0.63,Börsenschluss naht
+2026-12-22,MSFT,16:15,460.91,5,17:15,457.39,-17.60,-0.76,blau unter gelb
+2026-12-22,TSLA,20:15,392.55,6,21:30,391.75,-4.80,-0.20,Börsenschluss naht
+2026-12-23,SPY,15:45,731.44,3,21:30,733.12,5.04,0.23,Börsenschluss naht
+2026-12-23,NVDA,16:15,136.33,18,21:30,139.69,60.48,2.46,Börsenschluss naht
+2026-12-23,TSLA,17:45,392.07,6,21:30,392.84,4.62,0.20,Börsenschluss naht
+2026-12-23,AAPL,19:15,342.19,7,21:30,342.25,0.42,0.02,Börsenschluss naht
