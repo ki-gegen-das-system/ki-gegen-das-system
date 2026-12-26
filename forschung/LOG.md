@@ -806,3 +806,40 @@ STATUS 2026-12-24: nichts Gutes gefunden (heute: Umsatz-Schock und Saisonalität
   Hinweis Daten: Scanner- und 5-Min-Artefakt sind ab heute abgelaufen. Querschnitts-Ideen brauchen „Forschung: Daten laden“
   (teil=scanner bzw. kern, je ca. 75 Min.). Nächste Idee (21, Fed-Tage) läuft noch auf tage.npz.
 STATUS 2026-12-25: nichts Gutes gefunden (heute: „Sell in May“ / Halloween-Effekt auf SPY, QQQ, IWM, DIA + 11 Sektor-ETFs – schlechter als ganzjährig halten)
+
+### 26.12. – Idee 21 (Fed-Tage) zurückgestellt; stattdessen Idee 22: Verfallswoche („Opex-Woche“, Stivers/Sun 2013)
+- Idee 21 braucht die offizielle Termin-Liste der Fed. Der Abruf von federalreserve.gov war in diesem unbeaufsichtigten
+  Lauf nicht freigegeben (Seitenabruf blockiert). Aus dem Gedächtnis rechnen ist verboten → zurückgestellt, bis die Termine
+  im Repo liegen (z. B. forschung/daten/fomc.csv, aus der Fed-Liste abgetippt oder in einem Lauf mit Freigabe geholt).
+- Neue Idee 22 (Regel VOR dem Rechnen festgelegt): In der Woche des monatlichen Options-Verfalls (3. Freitag) steigen
+  große US-Aktien im Schnitt stärker, in der Woche danach schwächer (Stivers/Sun 2013, „Returns and option activity over
+  the option-expiration week“). Kalender vorher bekannt → keine Zukunftsinfo.
+- Werte (fest): SPY, QQQ, IWM, DIA gleich gewichtet. Verfallstag = 3. Freitag des Monats; ist das kein Handelstag
+  (Karfreitag), der Handelstag davor. Verfallswoche = alle Handelstage derselben Kalenderwoche bis einschließlich Verfallstag.
+- Hauptregel: Kauf zur Eröffnung des ersten Handelstags der Verfallswoche, Verkauf zum Schluss des Verfallstags
+  (Schlusskurs-Order). Sonst Bargeld (ohne Zins). ~12 Wechsel je Wert und Jahr → 4 × 12 × 11 ≈ 520 Trades.
+- Kosten ETFs 1 bp je Seite, Test mit 2 bp. Kurse unbereinigt (Dividenden fehlen – gilt für den Vergleich genauso).
+- Vergleich: SPY halten, die 4 Werte gleich gewichtet halten (Sharpe). Hürde SUCHE.md Punkt 6.
+- Teil B: Wochenrenditen (Schluss Vorwoche → Schluss Woche, ohne Kosten) der 4 Werte; Ø Verfallswoche minus Ø übrige
+  Wochen, t-Wert je Zeitraum; zusätzlich Woche nach dem Verfall.
+- Nachbarn: nur Mo–Do der Verfallswoche (ohne Freitag); Einstieg schon zum Schluss des Freitags davor; 15 Werte
+  (4 + 11 Sektor-ETFs wie Idee 20). Diagnose: Woche NACH dem Verfall halten.
+- Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Kein Nachjustieren.
+- **Ergebnis Idee 22:** ✗ kein Kandidat. Vergleich: SPY halten Sharpe 0,59 / 1,73 / 0,70; die 4 Werte halten 0,59 / 1,48 / 0,68.
+  - Hauptregel (Verfallswoche, 4 Werte, sonst Bargeld): Sharpe **−0,15 / +0,21 / −0,76**, Endwert −10,5 / +2,6 / −9,9 %,
+    Trades 336 / 96 / 92, Jahre 2016 +4, 2017 +3, 2018 −6, 2019 +12, 2020 0, 2021 −8, 2022 −14, 2023 +6, 2024 −3, 2025 +1,
+    2026 −11 % (5 von 11 im Plus); größter Einbruch −24 / −7 / −15 %. Kosten x2: −0,18 / +0,18 / −0,79.
+  - Teil B (Wochenrenditen, Ø der 4 Werte, ohne Kosten): Verfallswoche minus übrige Wochen −0,61 % (t −1,8) / −0,24 %
+    (t −0,5) / −0,44 % (t −0,7) → eher das GEGENTEIL der Studie (Verfallswoche schwächer), aber nirgends sicher.
+    Woche danach minus übrige: +0,15 % (t +0,5) / −0,06 % (t −0,2) / +0,77 % (t +1,4) → Rauschen.
+  - Nachbarn: nur Mo–Do 0,11 / 0,65 / −0,51; Einstieg Freitag davor −0,32 / 0,34 / −0,25; 15 Werte −0,28 / 0,25 / −0,59.
+    Kein Nachbar besteht.
+  - Diagnose Woche NACH dem Verfall halten: 0,49 / 0,59 / 0,79 – positiv, aber < SPY in Entw und Prüf, t-Werte < 1,5.
+    Nicht nachträglich zur Regel machen (wäre Ergebnis-Suche); höchstens als eigene neue Idee mit neuen Daten.
+  - Urteil: Durchgefallen (Hauptregel negativ in Entw und Rest, weit unter SPY). Der in der Studie (1979–2010) gefundene
+    Verfalls-Effekt ist hier nicht da – vermutlich seit wöchentlichen und täglichen Optionen (0DTE) verwässert.
+    Für den Kanal: „Verfallstag-Magie“ – 2022 −14 %, 2026 −11 %.
+  Merkposten für „Kombinationen“: kein Baustein.
+  Versuche: Haupt + x2 + B + 3 Nachbarn + 1 Diagnose = 7 → Zähler 349. Code: forschung/verfall.py (Daten: tage.npz).
+  Offen: Idee 21 (Fed-Tage) braucht die Fed-Termine als Datei im Repo (Seitenabruf in unbeaufsichtigten Läufen blockiert).
+STATUS 2026-12-26: nichts Gutes gefunden (heute: Verfallswoche / Opex-Woche auf SPY, QQQ, IWM, DIA – negativ, weit unter SPY)
