@@ -488,64 +488,17 @@
     "66cb0f1b125af7ca4659af3183762b24",
     "85f79b3f855635cf843b25a46139b0d8",
     "c8d41176481689263151f32863984f04",
-    "fdb2a62776da25e9c6cfea171b08cec0"
+    "fdb2a62776da25e9c6cfea171b08cec0",
+    "7b8e9fbe2e01f6d226912da50200056b|tore",
+    "7b8e9fbe2e01f6d226912da50200056b",
+    "11f8dde7b5944d106be79aee8c88f4db|tore",
+    "11f8dde7b5944d106be79aee8c88f4db",
+    "bcbe960e6a5b39536305f784e72be6c9|tore",
+    "bcbe960e6a5b39536305f784e72be6c9",
+    "56324234c01b12331f7df6a9a8afcca7",
+    "f5387f42bf1e682bd490c4fd05c42f4b"
   ],
   "kandidaten": {
-    "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Aston Villa",
-      "gast": "Leeds United",
-      "anstoss": "2026-12-26T12:30:00Z",
-      "tipp": "Aston Villa",
-      "quote": 2.28,
-      "fair": 0.436818769226443,
-      "value": 0.99594679383629
-    },
-    "0b8ecdf8f5e3a8d2aed9fb8c890c0f25": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Tottenham Hotspur",
-      "gast": "Bournemouth",
-      "anstoss": "2026-12-26T15:00:00Z",
-      "tipp": "Draw",
-      "quote": 3.8,
-      "fair": 0.2634213378285308,
-      "value": 1.001001083748417
-    },
-    "a9308d139486c3c9767c76add61aada4": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Ipswich Town",
-      "gast": "Brentford",
-      "anstoss": "2026-12-26T15:00:00Z",
-      "tipp": "Brentford",
-      "quote": 1.73,
-      "fair": 0.5791945745975824,
-      "value": 1.0020066140538175
-    },
-    "e2a2fa09d2bd02cdc67c863c701b4d39": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Fulham",
-      "gast": "Brighton and Hove Albion",
-      "anstoss": "2026-12-26T15:00:00Z",
-      "tipp": "Brighton and Hove Albion",
-      "quote": 1.95,
-      "fair": 0.5095851739830992,
-      "value": 0.9936910892670434
-    },
-    "7064340b123ba9c9621fc6e531258efa": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Everton",
-      "gast": "Sunderland",
-      "anstoss": "2026-12-26T15:00:00Z",
-      "tipp": "Everton",
-      "quote": 1.9,
-      "fair": 0.5256922411728219,
-      "value": 0.9988152582283615
-    },
     "680ffa7384c1137e4ff2049506e55af2": {
       "liga": "Premier League",
       "liga_key": "soccer_epl",
@@ -633,6 +586,61 @@
       "quote": 1.1,
       "fair": 0.918020910044794,
       "value": 1.0098230010492735
+    },
+    "7b8e9fbe2e01f6d226912da50200056b": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Tottenham Hotspur",
+      "gast": "Brighton and Hove Albion",
+      "anstoss": "2026-12-29T19:30:00Z",
+      "tipp": "Tottenham Hotspur",
+      "quote": 2.82,
+      "fair": 0.3492456650562091,
+      "value": 0.9848727754585095
+    },
+    "11f8dde7b5944d106be79aee8c88f4db": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Hull City",
+      "gast": "Leeds United",
+      "anstoss": "2026-12-29T19:30:00Z",
+      "tipp": "Leeds United",
+      "quote": 1.81,
+      "fair": 0.5441538778703651,
+      "value": 0.9849185189453608
+    },
+    "bcbe960e6a5b39536305f784e72be6c9": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Everton",
+      "gast": "Manchester City",
+      "anstoss": "2026-12-29T20:15:00Z",
+      "tipp": "Manchester City",
+      "quote": 1.68,
+      "fair": 0.5883667425101293,
+      "value": 0.9884561274170173
+    },
+    "56324234c01b12331f7df6a9a8afcca7": {
+      "liga": "Primeira Liga",
+      "liga_key": "soccer_portugal_primeira_liga",
+      "heim": "Casa Pia",
+      "gast": "Famalicão",
+      "anstoss": "2026-12-29T18:45:00Z",
+      "tipp": "Famalicão",
+      "quote": 2.38,
+      "fair": 0.4126147701089422,
+      "value": 0.9820231528592824
+    },
+    "f5387f42bf1e682bd490c4fd05c42f4b": {
+      "liga": "Primeira Liga",
+      "liga_key": "soccer_portugal_primeira_liga",
+      "heim": "Benfica",
+      "gast": "Sporting Lisbon",
+      "anstoss": "2026-12-29T20:45:00Z",
+      "tipp": "Benfica",
+      "quote": 1.68,
+      "fair": 0.5771679784056021,
+      "value": 0.9696422037214114
     }
   },
   "notfall_wochenenden": [
