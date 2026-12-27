@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien), Umsatz-Schock (alle US-Aktien), Saisonalität im Querschnitt (alle US-Aktien, nur 1–7 Vorjahre), „Sell in May“ / Halloween-Effekt (ETFs), Verfallswoche / Opex-Woche (ETFs).
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien), Umsatz-Schock (alle US-Aktien), Saisonalität im Querschnitt (alle US-Aktien, nur 1–7 Vorjahre), „Sell in May“ / Halloween-Effekt (ETFs), Verfallswoche / Opex-Woche (ETFs), IBS-Umkehr (Index-ETFs).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -124,6 +124,9 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       Verfallswoche („Opex-Woche“, Stivers/Sun 2013): SPY, QQQ, IWM, DIA nur in der Woche des 3. Freitags halten
       (Eröffnung Mo → Schluss Verfallstag). Code: forschung/verfall.py
 
+- [x] (27.12. ✗, Sharpe 0,46 / −0,53 / 0,47 < SPY; Diagnose Schluss-Kauf 0,74 / 0,60 / 0,97 → Effekt steckt in der Nacht) (neu 27.12.)
+      IBS-Umkehr (Pagonidis 2013): IBS < 0,2 am Schluss → Eröffnung bis Schluss am Folgetag, SPY/QQQ/IWM/DIA. Code: forschung/ibs.py
+
 ## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
 1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
 2. Nächste offene Idee nehmen (oder eine bessere neue), Regel VORHER ins Protokoll schreiben, rechnen.
@@ -137,4 +140,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 26.12.2026: **349**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 27.12.2026: **358**. Weiter zählen im Abschnitt „Tägliche Suche“.

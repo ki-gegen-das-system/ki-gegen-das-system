@@ -863,3 +863,24 @@ STATUS 2026-12-26: nichts Gutes gefunden (heute: Verfallswoche / Opex-Woche auf 
 - Diagnose (NICHT zulässig, nur zum Verstehen): Kauf schon zum Schluss t (bräuchte den Schlusskurs vorher), Verkauf
   Schluss t+1 → zeigt, wie viel vom Effekt in der Nacht steckt.
 - Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Kein Nachjustieren.
+- **Ergebnis Idee 23:** ✗ kein Kandidat. Vergleich: SPY halten Sharpe 0,59 / 1,73 / 0,70; die 4 Werte halten 0,59 / 1,48 / 0,68.
+  - Hauptregel (IBS < 0,2 → Eröffnung t+1 bis Schluss t+1, 4 Werte): Sharpe **+0,46 / −0,53 / +0,47**, Endwert +22 / −5 / +6 %,
+    Trades 1281 / 405 / 326, Jahre 2016 +8, 2017 +2, 2018 −6, 2019 0, 2020 +8, 2021 +2, 2022 +7, 2023 −2, 2024 −3, 2025 +12,
+    2026 −6 % (6 von 11 im Plus); größter Einbruch −11 / −8 / −7 %. Kosten x2: 0,32 / −0,75 / 0,34.
+  - Teil B (Ø Eröffnung→Schluss am Folgetag, Tag als Einheit, ohne Kosten): nach IBS < 0,2 minus übrige Tage +0,07 % (t +1,3) /
+    −0,11 % (t −1,6) / +0,12 % (t +1,0) → Vorzeichen springt, nirgends sicher. Nach IBS > 0,8: −0,04 (t −1,1) / +0,11 (t +1,7)
+    / −0,02 % (t −0,2) → Rauschen.
+  - Nachbarn: Schwelle 0,1 0,70 / 0,26 / 0,08; Schwelle 0,3 0,58 / −0,49 / 0,72; 15 Werte 0,38 / −0,26 / 0,24;
+    halten bis IBS > 0,8 (max. 10 Tage) **1,04 / 0,09 / 0,71** (Kosten x2 0,99 / 0,02 / 0,67; Jahre 2018 −12, 2020 +43, 2024 −5 %;
+    ~47 % der Tage investiert). Bester Nachbar, aber Prüfzeitraum ≈ 0 → besteht nicht. Entw lebt stark von 2020 (+43 %).
+  - Diagnose (nicht zulässig, Kauf schon zum Schluss t): 0,74 / 0,60 / 0,97, Endwert +54 / +7 / +17 %, 10 von 11 Jahren im Plus.
+    → Der IBS-Effekt ist da, steckt aber vor allem in der NACHT nach dem schwachen Schluss. Wer erst zur Eröffnung kaufen
+    darf, verliert den größten Teil. Selbst mit Schlusskurs-Kauf wäre er unter SPY (Prüf 0,60 < 1,73; Entw 0,74 < 0,8).
+  - Urteil: Durchgefallen (Prüf negativ, nur 6/11 Jahre im Plus, unter SPY). Ähnlich wie Idee 2 (RSI 2): kurzfristige Umkehr
+    bei Index-ETFs gibt es, aber zu schwach und zu unzuverlässig für eine eigene Strategie nach Kosten.
+    Für den Kanal: „Kauf nach rotem Tag – die Rendite kommt über Nacht, wenn der Bot noch schläft.“
+  Merkposten für „Kombinationen“: kein Baustein (höchstens „halten bis Stärke“ als Beobachtung, nicht nachträglich zur Regel).
+  Versuche: Haupt + x2 + B + 4 Nachbarn + 1 Diagnose + 1 Nachbar-x2 = 9 → Zähler 358. Code: forschung/ibs.py (Daten: tage.npz).
+  Offen: Idee 21 (Fed-Tage) braucht weiter forschung/daten/fomc.csv. Ideen auf tage.npz werden knapp – Querschnitts-Ideen
+  brauchen „Forschung: Daten laden“ (teil=scanner, ca. 75 Min.).
+STATUS 2026-12-27: nichts Gutes gefunden (heute: IBS-Umkehr auf SPY, QQQ, IWM, DIA – Effekt steckt in der Nacht, nach Eröffnungs-Kauf zu schwach)
