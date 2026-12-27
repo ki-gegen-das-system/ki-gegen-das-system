@@ -843,3 +843,23 @@ STATUS 2026-12-25: nichts Gutes gefunden (heute: „Sell in May“ / Halloween-E
   Versuche: Haupt + x2 + B + 3 Nachbarn + 1 Diagnose = 7 → Zähler 349. Code: forschung/verfall.py (Daten: tage.npz).
   Offen: Idee 21 (Fed-Tage) braucht die Fed-Termine als Datei im Repo (Seitenabruf in unbeaufsichtigten Läufen blockiert).
 STATUS 2026-12-26: nichts Gutes gefunden (heute: Verfallswoche / Opex-Woche auf SPY, QQQ, IWM, DIA – negativ, weit unter SPY)
+
+### 27.12. – Idee 21 (Fed-Tage) weiter zurückgestellt (fomc.csv fehlt); stattdessen Idee 23: IBS-Umkehr (Regel VOR dem Rechnen festgelegt)
+- Idee: „Internal Bar Strength“ IBS = (Schluss − Tief) / (Hoch − Tief). Schließt ein Index-ETF nahe am Tagestief
+  (IBS < 0,2), steigt er am nächsten Tag im Schnitt (Pagonidis 2013, „The IBS Effect: Mean Reversion in Equity ETFs“,
+  NAAIM). Verwandt mit Idee 2 (RSI 2, durchgefallen), aber anderes Signal (Lage im Tagesbereich statt Mehrtages-Verlust).
+  Ehrlich vorweg: Der Effekt steckt laut Literatur zu großen Teilen in der Nacht – unsere Regel darf erst zur nächsten
+  Eröffnung kaufen. Darum Erwartung niedrig.
+- Werte (fest): SPY, QQQ, IWM, DIA, je 1/4 des Geldes (eigener Topf je Wert, sonst Bargeld ohne Zins).
+- Hauptregel: IBS am Schluss von Tag t < 0,2 → Kauf zur Eröffnung t+1, Verkauf zum Schluss t+1 (Schlusskurs-Order).
+  Tage mit Hoch = Tief zählen nicht. Jeder Tag ein eigener Trade.
+- Kosten ETFs 1 bp je Seite, Test mit 2 bp. Kurse unbereinigt (Dividenden fehlen, spielt bei 1 Tag kaum eine Rolle).
+- Vergleich: SPY halten, die 4 Werte halten (Sharpe). Hürde SUCHE.md Punkt 6 (≥ 100 Trades, Sharpe ≥ 0,8 Entw + Prüf,
+  ≥ 70 % Jahre im Plus, Kosten x2 im Plus, Nachbarn im Plus, besser als SPY).
+- Teil B: Ø Rendite Eröffnung→Schluss t+1 nach IBS < 0,2 minus Ø Eröffnung→Schluss an allen übrigen Tagen, t-Wert je
+  Zeitraum (ohne Kosten); dazu dasselbe für IBS > 0,8.
+- Nachbarn: Schwelle 0,1 und 0,3; halten bis zum ersten Schluss mit IBS > 0,8 (Verkauf zur nächsten Eröffnung, max. 10
+  Tage); 15 Werte (4 + 11 Sektor-ETFs wie Idee 20).
+- Diagnose (NICHT zulässig, nur zum Verstehen): Kauf schon zum Schluss t (bräuchte den Schlusskurs vorher), Verkauf
+  Schluss t+1 → zeigt, wie viel vom Effekt in der Nacht steckt.
+- Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Kein Nachjustieren.
