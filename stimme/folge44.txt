@@ -1,0 +1,7 @@
+# folge44 – automatisch aus video/folgen/folge44.json erzeugt
+s1|Zwei Tipps am Sonntag, beide richtig. Plus dreizehnhundertneunzig Euro.
+s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps sind von Claude.
+s2|Chelsea gewinnt in Coventry drei zu eins. Schindler schlägt Ratajski vier zu zwei, mit einem perfekten Leg aus neun Darts.
+s3|Neu für Dienstag: Crabtree gegen Leung und Max Hopp gegen Chisnall. Hopp spielte zuletzt fast hundert Punkte im Schnitt.
+s4|Kurt prüft acht Fußballspiele für Mittwoch. Kein Value, kein Tipp.
+s6|Darts steht jetzt bei minus zwanzig Euro. Geht es am Dienstag ins Plus?

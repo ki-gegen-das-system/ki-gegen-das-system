@@ -1,0 +1,85 @@
+{
+ "folge": 43,
+ "titel": "TRADING · 28.12.",
+ "datum": "2026-12-28",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "0 $",
+   "farbe": "gelb",
+   "symbol": "SPY",
+   "zeilen": [
+    "Bert + Max · heute kein einziger Start",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Null Dollar. Ein ganzer Börsentag, und beide Trading-Bots schlafen komplett durch.",
+     "zeig": "0 $. Ein ganzer Börsentag, und beide Trading-Bots schlafen komplett durch."
+    },
+    "Bert und Max sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld."
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "SPY",
+   "pfeile": false,
+   "sprecher": [
+    {
+     "sag": "Diesmal hat GitHub die Bots gar nicht gestartet. Kein Fehler, einfach kein einziger Lauf.",
+     "zeig": "Diesmal hat GitHub die Bots gar nicht gestartet. Kein Fehler, einfach kein einziger Lauf."
+    },
+    {
+     "sag": "Bert verschläft zum fünften Mal in Folge, Max zum sechsten Mal.",
+     "zeig": "Bert verschläft zum 5. Mal in Folge, Max zum 6. Mal."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "VERSCHLAFEN · was hat es gekostet?",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    "Max, Probelauf:",
+    {
+     "text": "4 Einstiege, 3 im Minus ≈ −97 $",
+     "farbe": "rot"
+    },
+    "Bert, Probelauf:",
+    {
+     "text": "0 Trades · 22× nur 4 von 5",
+     "farbe": "blau"
+    },
+    {
+     "text": "Probelauf = keine echten Trades",
+     "farbe": "grau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Wach hätte Max im Probelauf siebenundneunzig Dollar verloren. Bert hätte nicht gehandelt.",
+     "zeig": "Wach hätte Max im Probelauf 97 $ verloren. Bert hätte nicht gehandelt."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.0
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Heute gar nicht gestartet",
+    "Wachen die Bots morgen wieder auf?"
+   ],
+   "sprecher": [
+    "Heute gar nicht gestartet. Wachen die Bots morgen überhaupt wieder auf?"
+   ]
+  }
+ ]
+}

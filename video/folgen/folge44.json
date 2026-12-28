@@ -1,0 +1,81 @@
+{
+ "folge": 44,
+ "titel": "TIPPS · 28.12.",
+ "datum": "2026-12-28",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+1.390 €",
+   "farbe": "gruen",
+   "symbol": null,
+   "zeilen": [
+    "Sonntag: 2 Tipps · 2 Treffer",
+    "Spielgeld · 1.000 € pro Tipp"
+   ],
+   "sprecher": [
+    {
+     "sag": "Zwei Tipps am Sonntag, beide richtig. Plus dreizehnhundertneunzig Euro.",
+     "zeig": "2 Tipps am Sonntag, beide richtig. +1.390 €."
+    },
+    "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps sind von Claude."
+   ]
+  },
+  {
+   "typ": "tipps",
+   "ids": [
+    "35e5fdddd98872b3c4efe4a58ce46563",
+    "darts-20261227-1"
+   ],
+   "titel": "Sonntag 27.12.",
+   "sprecher": [
+    {
+     "sag": "Chelsea gewinnt in Coventry drei zu eins. Schindler schlägt Ratajski vier zu zwei, mit einem perfekten Leg aus neun Darts.",
+     "zeig": "Chelsea gewinnt in Coventry 3:1. Schindler schlägt Ratajski 4:2, mit einem perfekten Leg aus 9 Darts."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "ids": [
+    "darts-20261229-1",
+    "darts-20261229-2"
+   ],
+   "titel": "Neu · Dienstag 29.12.",
+   "sprecher": [
+    {
+     "sag": "Neu für Dienstag: Crabtree gegen Leung und Max Hopp gegen Chisnall. Hopp spielte zuletzt fast hundert Punkte im Schnitt.",
+     "zeig": "Neu für Dienstag: Crabtree gegen Leung und Max Hopp gegen Chisnall. Hopp spielte zuletzt fast 100 Punkte im Schnitt."
+    }
+   ]
+  },
+  {
+   "typ": "kurt",
+   "datum": "2026-12-28",
+   "max": 4,
+   "sprecher": [
+    {
+     "sag": "Kurt prüft acht Fußballspiele für Mittwoch. Kein Value, kein Tipp.",
+     "zeig": "Kurt prüft 8 Fußballspiele für Mittwoch. Kein Value, kein Tipp."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.5
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Darts: 6 Treffer, 5 Nieten · −20 €",
+    "Dienstag wieder ins Plus?"
+   ],
+   "sprecher": [
+    "Darts steht jetzt bei minus zwanzig Euro. Geht es am Dienstag ins Plus?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# folge43 – automatisch aus video/folgen/folge43.json erzeugt
+s1|Null Dollar. Ein ganzer Börsentag, und beide Trading-Bots schlafen komplett durch.
+s1|Bert und Max sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld.
+s2|Diesmal hat GitHub die Bots gar nicht gestartet. Kein Fehler, einfach kein einziger Lauf.
+s2|Bert verschläft zum fünften Mal in Folge, Max zum sechsten Mal.
+s3|Wach hätte Max im Probelauf siebenundneunzig Dollar verloren. Bert hätte nicht gehandelt.
+s5|Heute gar nicht gestartet. Wachen die Bots morgen überhaupt wieder auf?
