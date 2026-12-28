@@ -1,0 +1,420 @@
+{
+ "stimme": "chatterbox",
+ "clips": [
+  {
+   "szene": "s1",
+   "datei": "01.wav",
+   "dauer": 5.389,
+   "text": "Null Dollar. Ein ganzer Börsentag, und beide Trading-Bots schlafen komplett durch.",
+   "hash": "0e69faa737f7fa8da3a03a0bd87d102c34f5cd14",
+   "pruefung": 0.91,
+   "woerter": [
+    [
+     "Ein",
+     0.0,
+     1.14
+    ],
+    [
+     "ganzer",
+     1.14,
+     1.68
+    ],
+    [
+     "Börsentag",
+     1.68,
+     2.4
+    ],
+    [
+     "und",
+     2.4,
+     2.74
+    ],
+    [
+     "beide",
+     2.74,
+     3.02
+    ],
+    [
+     "Tradingboots",
+     3.02,
+     3.84
+    ],
+    [
+     "schlafen",
+     3.84,
+     4.36
+    ],
+    [
+     "komplett",
+     4.36,
+     4.78
+    ],
+    [
+     "durch.",
+     4.78,
+     5.14
+    ]
+   ]
+  },
+  {
+   "szene": "s1",
+   "datei": "02.wav",
+   "dauer": 5.416,
+   "text": "Bert und Max sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld.",
+   "hash": "ea14885ef91d95fce5a827088e5687a805d74835",
+   "pruefung": 0.98,
+   "woerter": [
+    [
+     "Bert",
+     0.0,
+     0.26
+    ],
+    [
+     "und",
+     0.26,
+     0.54
+    ],
+    [
+     "Max",
+     0.54,
+     0.96
+    ],
+    [
+     "sind",
+     0.96,
+     1.48
+    ],
+    [
+     "mit",
+     1.48,
+     1.76
+    ],
+    [
+     "Kie",
+     1.76,
+     2.04
+    ],
+    [
+     "gebaute",
+     2.04,
+     2.5
+    ],
+    [
+     "Boots,",
+     2.5,
+     3.0
+    ],
+    [
+     "sie",
+     3.2,
+     3.46
+    ],
+    [
+     "handeln",
+     3.46,
+     4.0
+    ],
+    [
+     "Aktien",
+     4.0,
+     4.54
+    ],
+    [
+     "mit",
+     4.54,
+     4.74
+    ],
+    [
+     "Spielgeld.",
+     4.74,
+     5.2
+    ]
+   ]
+  },
+  {
+   "szene": "s2",
+   "datei": "03.wav",
+   "dauer": 6.496,
+   "text": "Diesmal hat GitHub die Bots gar nicht gestartet. Kein Fehler, einfach kein einziger Lauf.",
+   "hash": "00a85c52078eebc772bf35bd679a1175a6427b8f",
+   "pruefung": 0.99,
+   "woerter": [
+    [
+     "Diesmal",
+     0.0,
+     0.58
+    ],
+    [
+     "hat",
+     0.58,
+     0.86
+    ],
+    [
+     "GitHub",
+     0.86,
+     1.28
+    ],
+    [
+     "die",
+     1.28,
+     1.66
+    ],
+    [
+     "Boots",
+     1.66,
+     2.08
+    ],
+    [
+     "gar",
+     2.08,
+     2.34
+    ],
+    [
+     "nicht",
+     2.34,
+     2.56
+    ],
+    [
+     "gestartet.",
+     2.56,
+     3.18
+    ],
+    [
+     "Kein",
+     3.72,
+     4.04
+    ],
+    [
+     "Fehler,",
+     4.04,
+     4.32
+    ],
+    [
+     "einfach",
+     4.8,
+     5.24
+    ],
+    [
+     "kein",
+     5.24,
+     5.58
+    ],
+    [
+     "einziger",
+     5.58,
+     6.12
+    ],
+    [
+     "Lauf.",
+     6.12,
+     6.38
+    ]
+   ]
+  },
+  {
+   "szene": "s2",
+   "datei": "04.wav",
+   "dauer": 4.7,
+   "text": "Bert verschläft zum fünften Mal in Folge, Max zum sechsten Mal.",
+   "hash": "1b23259952faf4ae1b0db5d18b54430173febcd7",
+   "pruefung": 1.0,
+   "woerter": [
+    [
+     "Bert",
+     0.0,
+     0.34
+    ],
+    [
+     "verschläft",
+     0.34,
+     1.06
+    ],
+    [
+     "zum",
+     1.06,
+     1.32
+    ],
+    [
+     "fünften",
+     1.32,
+     1.84
+    ],
+    [
+     "Mal",
+     1.84,
+     2.14
+    ],
+    [
+     "in",
+     2.14,
+     2.34
+    ],
+    [
+     "Folge,",
+     2.34,
+     2.66
+    ],
+    [
+     "Max",
+     3.16,
+     3.46
+    ],
+    [
+     "zum",
+     3.46,
+     3.76
+    ],
+    [
+     "sechsten",
+     3.76,
+     4.2
+    ],
+    [
+     "Mal.",
+     4.2,
+     4.48
+    ]
+   ]
+  },
+  {
+   "szene": "s3",
+   "datei": "05.wav",
+   "dauer": 5.94,
+   "text": "Wach hätte Max im Probelauf siebenundneunzig Dollar verloren. Bert hätte nicht gehandelt.",
+   "hash": "eba39c47750a463b7eedf997557588074072448f",
+   "pruefung": 0.99,
+   "woerter": [
+    [
+     "Bach",
+     0.0,
+     0.22
+    ],
+    [
+     "hätte",
+     0.22,
+     0.48
+    ],
+    [
+     "Max",
+     0.48,
+     0.8
+    ],
+    [
+     "im",
+     0.8,
+     1.08
+    ],
+    [
+     "Probel",
+     1.08,
+     1.52
+    ],
+    [
+     "auf",
+     1.52,
+     1.76
+    ],
+    [
+     "97",
+     1.76,
+     2.72
+    ],
+    [
+     "Dollar",
+     2.72,
+     3.3
+    ],
+    [
+     "verloren,",
+     3.3,
+     3.88
+    ],
+    [
+     "Bert",
+     4.52,
+     4.76
+    ],
+    [
+     "hätte",
+     4.76,
+     5.08
+    ],
+    [
+     "nicht",
+     5.08,
+     5.3
+    ],
+    [
+     "gehandelt.",
+     5.3,
+     5.84
+    ]
+   ]
+  },
+  {
+   "szene": "s5",
+   "datei": "06.wav",
+   "dauer": 4.53,
+   "text": "Heute gar nicht gestartet. Wachen die Bots morgen überhaupt wieder auf?",
+   "hash": "cbbb5ef5d68a783a6a4b442ebd4131c5d0dfe7f0",
+   "pruefung": 0.99,
+   "woerter": [
+    [
+     "Heute",
+     0.0,
+     0.32
+    ],
+    [
+     "gar",
+     0.32,
+     0.62
+    ],
+    [
+     "nicht",
+     0.62,
+     0.82
+    ],
+    [
+     "gestartet.",
+     0.82,
+     1.44
+    ],
+    [
+     "Wachen",
+     1.98,
+     2.34
+    ],
+    [
+     "die",
+     2.34,
+     2.52
+    ],
+    [
+     "Boots",
+     2.52,
+     2.94
+    ],
+    [
+     "morgen",
+     2.94,
+     3.22
+    ],
+    [
+     "überhaupt",
+     3.22,
+     3.74
+    ],
+    [
+     "wieder",
+     3.74,
+     4.08
+    ],
+    [
+     "auf?",
+     4.08,
+     4.4
+    ]
+   ]
+  }
+ ]
+}
