@@ -884,3 +884,20 @@ STATUS 2026-12-26: nichts Gutes gefunden (heute: Verfallswoche / Opex-Woche auf 
   Offen: Idee 21 (Fed-Tage) braucht weiter forschung/daten/fomc.csv. Ideen auf tage.npz werden knapp – Querschnitts-Ideen
   brauchen „Forschung: Daten laden“ (teil=scanner, ca. 75 Min.).
 STATUS 2026-12-27: nichts Gutes gefunden (heute: IBS-Umkehr auf SPY, QQQ, IWM, DIA – Effekt steckt in der Nacht, nach Eröffnungs-Kauf zu schwach)
+
+### 28.12. – Idee 21 (Fed-Tage) weiter zurückgestellt (fomc.csv fehlt); stattdessen Idee 24: Risikoparität über Anlageklassen (Regel VOR dem Rechnen festgelegt)
+- Idee: Geld nicht nach Betrag, sondern nach RISIKO verteilen: ruhige Anlagen bekommen mehr, wilde weniger („Risikoparität“,
+  bekannt durch „All-Weather“-Portfolios). Kein Vorhersage-Effekt, sondern Streuung – kann SPY nur nach Sharpe schlagen,
+  wenn Anleihen/Gold/Rohstoffe Aktien-Einbrüche abfedern. Ehrlich vorweg: 2022 fielen Aktien UND Anleihen → Erwartung niedrig.
+  Unterschied zu Idee 4/9 (Trendfolge, Doppel-Momentum): kein Signal, immer voll investiert, nur Gewichte.
+- Werte (fest): SPY (Aktien), TLT (lange US-Anleihen), GLD (Gold), DBC (Rohstoffe).
+- Hauptregel: am Schluss des letzten Handelstags jedes Monats Schwankung σ = Standardabweichung der Schluss→Schluss-Renditen der
+  letzten 63 Handelstage; Gewicht = (1/σ) / Summe(1/σ), Summe 100 %, kein Hebel, kein Bargeld. Umschichtung zur Eröffnung des
+  ersten Handelstags im neuen Monat; dazwischen treiben die Gewichte mit den Kursen.
+- Kosten 1 bp je Seite auf den umgeschichteten Anteil, Test mit 2 bp. „Trades“ = Umschichtungen je Wert (Monate × 4).
+- Vergleich: SPY halten; 60/40 SPY/TLT monatlich umgeschichtet; die 4 Werte gleich gewichtet monatlich. Hürde SUCHE.md Punkt 6.
+- Teil B: Korrelation der Tagesrenditen SPY/TLT je Zeitraum (erklärt, wann die Streuung hilft).
+- Nachbarn: Fenster 21 und 126 Tage; IEF statt TLT; ohne DBC (3 Werte).
+- Gegenprobe (kein Kandidat möglich): geschätzte Ausschüttungen dazurechnen (Kurse unbereinigt!): SPY 1,6 %, TLT 2,8 %,
+  IEF 2,3 %, GLD 0 %, DBC 1,5 % pro Jahr, auch beim SPY-Vergleich.
+- Zeiträume: Entwicklung 2016–2022 (nach 63 Tagen Anlauf), Prüfung 2023–2024, Rest 2025–2026. Kein Nachjustieren.
