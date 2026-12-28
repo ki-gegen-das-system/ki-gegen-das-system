@@ -901,3 +901,22 @@ STATUS 2026-12-27: nichts Gutes gefunden (heute: IBS-Umkehr auf SPY, QQQ, IWM, D
 - Gegenprobe (kein Kandidat möglich): geschätzte Ausschüttungen dazurechnen (Kurse unbereinigt!): SPY 1,6 %, TLT 2,8 %,
   IEF 2,3 %, GLD 0 %, DBC 1,5 % pro Jahr, auch beim SPY-Vergleich.
 - Zeiträume: Entwicklung 2016–2022 (nach 63 Tagen Anlauf), Prüfung 2023–2024, Rest 2025–2026. Kein Nachjustieren.
+- **Ergebnis Idee 24:** ✗ kein Kandidat. Vergleich (je ab April 2016): SPY halten Sharpe 0,58 / 1,73 / 0,70; 60/40 SPY/TLT
+  0,47 / 1,04 / 0,49; die 4 Werte gleich gewichtet 0,62 / 0,82 / 1,11.
+  - Hauptregel (inverse Schwankung 63 Tage, SPY/TLT/GLD/DBC): Sharpe **0,58 / 0,89 / 1,04**, Endwert +38 / +16 / +20 %,
+    größter Einbruch −21 / −8 / −9 % (SPY −34 / −10 / −19 %), 128 Umschichtungen × 4 Werte. Jahre 2016 −1, 2017 +12, 2018 −4,
+    2019 +16, 2020 +12, 2021 +13, 2022 −11, 2023 +7, 2024 +9, 2025 +16, 2026 +3 % (8 von 11 im Plus). Kosten x2: 0,57 / 0,89 / 1,04
+    (Kosten spielen kaum eine Rolle). Ø Zielgewichte SPY 26 / TLT 27 / GLD 25 / DBC 21 % → fast gleich gewichtet.
+  - Teil B: Korrelation SPY/TLT −0,25 / +0,10 / +0,12 → seit 2023 federn Anleihen Aktien-Verluste NICHT mehr ab (2022: beide fielen).
+  - Nachbarn: Fenster 21 0,62 / 0,98 / 0,93; Fenster 126 0,52 / 0,92 / 1,09; IEF statt TLT 0,44 / 0,95 / 1,08; ohne DBC
+    0,48 / 1,34 / 0,78 (Prüf lebt vom Gold-Boom 2024). Keiner erreicht 0,8 in der Entwicklung.
+  - Gegenprobe mit geschätzten Ausschüttungen: Haupt 0,73 / 1,04 / 1,22 vs. SPY 0,67 / 1,85 / 0,79 → Urteil bleibt.
+  - Urteil: Durchgefallen (Entw 0,58 < 0,8, Prüf 0,89 weit unter SPY 1,73). Risikoparität halbiert die Einbrüche, kostet aber
+    Rendite und ist nicht besser als stumpf „alle 4 gleich gewichtet“ – die Gewichts-Regel bringt also nichts Eigenes.
+    Nur im Rest 2025–26 vor SPY (wegen Gold), dieser Zeitraum ist aber schon benutzt und allein kein Beweis.
+    Für den Kanal: „Alles-Wetter-Depot im Faktencheck – halber Absturz, halbe Rendite.“
+  Merkposten für „Kombinationen“: kein Baustein (Streuung senkt Risiko, liefert aber keinen Vorsprung).
+  Versuche: Haupt + x2 + B + 4 Nachbarn + 1 Gegenprobe = 8 → Zähler 366. Code: forschung/risikoparitaet.py (Daten: tage.npz).
+  Offen: Idee 21 (Fed-Tage) braucht weiter forschung/daten/fomc.csv. Ideen auf tage.npz werden knapp – Querschnitts-Ideen
+  brauchen „Forschung: Daten laden“ (teil=scanner, ca. 75 Min.).
+STATUS 2026-12-28: nichts Gutes gefunden (heute: Risikoparität SPY/TLT/GLD/DBC – halbe Einbrüche, aber Sharpe unter SPY und nicht besser als gleich gewichtet)
