@@ -1,5 +1,5 @@
 {
-  "kasse": 8184.0,
+  "kasse": 9904.0,
   "gecheckt": [
     "cae480fb1195f0032554a268cb80eb44",
     "c24cf629b4eaf0ebc4ca2c5beb73747c",
@@ -496,64 +496,23 @@
     "bcbe960e6a5b39536305f784e72be6c9|tore",
     "bcbe960e6a5b39536305f784e72be6c9",
     "56324234c01b12331f7df6a9a8afcca7",
-    "f5387f42bf1e682bd490c4fd05c42f4b"
+    "f5387f42bf1e682bd490c4fd05c42f4b",
+    "dd26c58d8d16d61459d2f466db206ed5|tore",
+    "dd26c58d8d16d61459d2f466db206ed5",
+    "614e16c3fea8e90c03ccb61f5f66eea7|tore",
+    "614e16c3fea8e90c03ccb61f5f66eea7",
+    "59173e89b34c91bdb63264dfe7bc8d44|tore",
+    "59173e89b34c91bdb63264dfe7bc8d44",
+    "f75d58e41afc77de7f5e1fbf892a579d|tore",
+    "f75d58e41afc77de7f5e1fbf892a579d",
+    "7173e037440dfe4d2677523af25d7a9c|tore",
+    "7173e037440dfe4d2677523af25d7a9c",
+    "3a22512dccf13c475e6592e80fc898e3",
+    "9c2249676e25040a6e28e430b8067ed3|tore",
+    "9c2249676e25040a6e28e430b8067ed3",
+    "9d9180226dc7290c9f2031a598678ed0"
   ],
   "kandidaten": {
-    "680ffa7384c1137e4ff2049506e55af2": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Hull City",
-      "gast": "Liverpool",
-      "anstoss": "2026-12-26T17:30:00Z",
-      "tipp": "Liverpool",
-      "quote": 1.57,
-      "fair": 0.6412842657565566,
-      "value": 1.0068162972377939
-    },
-    "ea74062cacb8d0c5b9267b578f2c63db": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Newcastle United",
-      "gast": "Manchester City",
-      "anstoss": "2026-12-26T20:00:00Z",
-      "tipp": "Manchester City",
-      "quote": 1.89,
-      "fair": 0.5234097419530918,
-      "value": 0.9892444122913434
-    },
-    "054964c59ca26de663dc123ca3d6f0c5": {
-      "liga": "Primeira Liga",
-      "liga_key": "soccer_portugal_primeira_liga",
-      "heim": "Santa Clara",
-      "gast": "CF Estrela",
-      "anstoss": "2026-12-27T15:30:00Z",
-      "tipp": "Santa Clara",
-      "quote": 2.01,
-      "fair": 0.48737740968279053,
-      "value": 0.9796285934624088
-    },
-    "5b74cd66d034e40568553b0e702b69f1": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Manchester United",
-      "gast": "Nottingham Forest",
-      "anstoss": "2026-12-27T16:30:00Z",
-      "tipp": "Manchester United",
-      "quote": 2.12,
-      "fair": 0.4720304939504426,
-      "value": 1.0007046471749383
-    },
-    "66cb0f1b125af7ca4659af3183762b24": {
-      "liga": "Premier League",
-      "liga_key": "soccer_epl",
-      "heim": "Crystal Palace",
-      "gast": "Arsenal",
-      "anstoss": "2026-12-27T19:00:00Z",
-      "tipp": "Arsenal",
-      "quote": 1.46,
-      "fair": 0.6931952386381244,
-      "value": 1.0120650484116616
-    },
     "85f79b3f855635cf843b25a46139b0d8": {
       "liga": "Primeira Liga",
       "liga_key": "soccer_portugal_primeira_liga",
@@ -641,6 +600,94 @@
       "quote": 1.68,
       "fair": 0.5771679784056021,
       "value": 0.9696422037214114
+    },
+    "dd26c58d8d16d61459d2f466db206ed5": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Fulham",
+      "gast": "Arsenal",
+      "anstoss": "2026-12-30T19:30:00Z",
+      "tipp": "Arsenal",
+      "quote": 1.51,
+      "fair": 0.6599831434184884,
+      "value": 0.9965745465619175
+    },
+    "614e16c3fea8e90c03ccb61f5f66eea7": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Crystal Palace",
+      "gast": "Bournemouth",
+      "anstoss": "2026-12-30T19:30:00Z",
+      "tipp": "Bournemouth",
+      "quote": 2.1,
+      "fair": 0.4731996923897499,
+      "value": 0.9937193540184749
+    },
+    "59173e89b34c91bdb63264dfe7bc8d44": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Coventry City",
+      "gast": "Brentford",
+      "anstoss": "2026-12-30T19:30:00Z",
+      "tipp": "Brentford",
+      "quote": 1.83,
+      "fair": 0.5500163470079212,
+      "value": 1.006529915024496
+    },
+    "f75d58e41afc77de7f5e1fbf892a579d": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Manchester United",
+      "gast": "Sunderland",
+      "anstoss": "2026-12-30T19:30:00Z",
+      "tipp": "Manchester United",
+      "quote": 1.6,
+      "fair": 0.627065277502515,
+      "value": 1.003304444004024
+    },
+    "7173e037440dfe4d2677523af25d7a9c": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Newcastle United",
+      "gast": "Nottingham Forest",
+      "anstoss": "2026-12-30T19:30:00Z",
+      "tipp": "Newcastle United",
+      "quote": 2.18,
+      "fair": 0.4555158429195053,
+      "value": 0.9930245375645217
+    },
+    "3a22512dccf13c475e6592e80fc898e3": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Aston Villa",
+      "gast": "Liverpool",
+      "anstoss": "2026-12-30T20:15:00Z",
+      "tipp": "Liverpool",
+      "quote": 2.55,
+      "fair": 0.38666445259057974,
+      "value": 0.9859943541059782
+    },
+    "9c2249676e25040a6e28e430b8067ed3": {
+      "liga": "Premier League",
+      "liga_key": "soccer_epl",
+      "heim": "Ipswich Town",
+      "gast": "Chelsea",
+      "anstoss": "2026-12-30T20:15:00Z",
+      "tipp": "Ipswich Town",
+      "quote": 5.8,
+      "fair": 0.17550649975510618,
+      "value": 1.0179376985796158
+    },
+    "9d9180226dc7290c9f2031a598678ed0": {
+      "liga": "Primeira Liga",
+      "liga_key": "soccer_portugal_primeira_liga",
+      "heim": "Estoril",
+      "gast": "Alverca",
+      "anstoss": "2026-12-30T20:15:00Z",
+      "tipp": "Alverca",
+      "quote": 2.77,
+      "fair": 0.35161672359314894,
+      "value": 0.9739783243530226
     }
   },
   "notfall_wochenenden": [
