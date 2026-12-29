@@ -920,3 +920,49 @@ STATUS 2026-12-27: nichts Gutes gefunden (heute: IBS-Umkehr auf SPY, QQQ, IWM, D
   Offen: Idee 21 (Fed-Tage) braucht weiter forschung/daten/fomc.csv. Ideen auf tage.npz werden knapp – Querschnitts-Ideen
   brauchen „Forschung: Daten laden“ (teil=scanner, ca. 75 Min.).
 STATUS 2026-12-28: nichts Gutes gefunden (heute: Risikoparität SPY/TLT/GLD/DBC – halbe Einbrüche, aber Sharpe unter SPY und nicht besser als gleich gewichtet)
+
+### 29.12. – Idee 21 (Fed-Tage) weiter zurückgestellt (fomc.csv fehlt); stattdessen Idee 25: Monatsende-Effekt bei US-Staatsanleihen (Regel VOR dem Rechnen festgelegt)
+- Idee: Am Monatsende verlängern die großen Anleihe-Indizes ihre Laufzeit (neue Anleihen kommen rein) → Indexfonds und
+  Pensionskassen müssen lange Anleihen nachkaufen. Hartley/Schwarz („Predictable End-of-Month Treasury Returns“, 2019)
+  finden steigende Kurse langer US-Staatsanleihen in den letzten Tagen des Monats. Unterschied zu Idee 3 (Monatswechsel
+  bei AKTIEN, durchgefallen): andere Anlageklasse, anderer Grund (mechanische Index-Käufe statt Gehaltszahlungen).
+  Ehrlich vorweg: bekannter Effekt, kann längst wegarbitriert sein; nur ~14 % der Tage investiert → gegen SPY schwer.
+- Werte (fest): TLT und IEF, je halbes Geld (eigener Topf je Wert, sonst Bargeld ohne Zins).
+- Hauptregel: Kauf zum Schluss des 4.-letzten Handelstags im Monat (Kalender vorher bekannt → Schlusskurs-Order zulässig,
+  keine Zukunftsinfo), Verkauf zum Schluss des letzten Handelstags → 3 Tage investiert. Unvollständiger letzter Monat
+  (Daten enden 07.12.2026) zählt nicht.
+- Kosten ETFs 1 bp je Seite, Test mit 2 bp. Kurse unbereinigt; Ausschüttungs-Tag der Anleihe-ETFs ist meist der erste
+  Handelstag im Monat → liegt NICHT im Haltefenster (kein künstlicher Kursabschlag).
+- Vergleich: SPY halten; TLT/IEF je halb halten (Sharpe). Hürde SUCHE.md Punkt 6 (≥ 100 Trades, Sharpe ≥ 0,8 Entw + Prüf,
+  ≥ 70 % Jahre im Plus, Kosten x2 im Plus, Nachbarn im Plus, besser als SPY).
+- Teil B: Ø Tagesrendite (Schluss→Schluss) an den letzten 3 Handelstagen minus Ø an allen übrigen Tagen, t-Wert je Zeitraum
+  und Wert (ohne Kosten).
+- Nachbarn: nur der letzte Handelstag; die letzten 5 Tage; letzte 3 Tage + erster Tag im neuen Monat (dabei geschätzte
+  Ausschüttung TLT 2,8 % / IEF 2,3 % / LQD 4 % / TIP 3 % pro Jahr ÷ 12 am ersten Handelstag dazurechnen); 4 Anleihe-ETFs
+  TLT/IEF/LQD/TIP je 1/4.
+- Diagnose (nur zum Vergleich): dieselbe Regel auf SPY.
+- Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Kein Nachjustieren.
+- **Ergebnis Idee 25:** ✗ kein Kandidat. Vergleich: SPY halten Sharpe 0,59 / 1,73 / 0,75; TLT/IEF je halb halten −0,14 / −0,28 / −0,20.
+  - Hauptregel (letzte 3 Handelstage, TLT/IEF je halb): Sharpe **+1,03 / +0,74 / +0,13**, Endwert +28 / +5,6 / +0,7 %,
+    größter Einbruch −4,8 / −2,3 / −5,5 %, Trades 168 / 48 / 46 (262). Jahre 2016 +4,7, 2017 +1,7, 2018 +4,8, 2019 +5,4, 2020 +3,2,
+    2021 +2,1, 2022 +3,2, 2023 +1,7, 2024 +3,9, 2025 +3,5, 2026 −2,8 % (10 von 11 im Plus – auch 2022, als Anleihen −28 % fielen).
+    Kosten x2: 0,96 / 0,67 / 0,05. Einzeln: TLT 0,90 / 0,68 / −0,19; IEF 1,24 / 0,82 / 0,83.
+  - Teil B (Ø Schluss→Schluss letzte 3 Tage minus übrige Tage): TLT +0,16 %/Tag (t +2,8) / +0,15 (t +1,3) / −0,00 (t −0,0);
+    IEF +0,10 (t +4,1) / +0,08 (t +1,5) / +0,06 (t +1,4); LQD +0,10 (t +3,4) / +0,08 (t +1,3) / −0,00; TIP +0,09 (t +3,5) /
+    +0,06 (t +1,4) / +0,06 (t +2,0). → Der Effekt ist ECHT messbar (in der Entwicklung bei allen 4 deutlich, im Prüfzeitraum
+    gleiches Vorzeichen, aber schwächer und nicht mehr sicher). Bei SPY nichts (t −0,0 / +0,5 / +0,1) → passt zur Erklärung
+    „Index-Käufe bei Anleihen“.
+  - Nachbarn: nur letzter Tag 0,45 / 0,66 / −0,43; letzte 5 Tage 0,80 / 0,59 / 1,33; letzte 3 + erster Tag (Ausschüttung
+    geschätzt) 1,01 / 0,53 / −0,35; 4 Anleihe-ETFs 1,15 / 0,80 / 0,22 (Trades 524). Alle Nachbarn in Entw + Prüf im Plus.
+  - Diagnose SPY gleiche Regel: 0,19 / 0,96 / 0,36 (kein Effekt, Prüf lebt von 2023).
+  - Urteil: Durchgefallen nach Punkt 6 – Prüfzeitraum Sharpe 0,74 < 0,8 und weit unter SPY halten (1,73); Rest 2025–26 fast null.
+    Kein Nachjustieren (IEF allein oder 5 Tage sähen besser aus – das wäre genau das Herauspicken, das die Regeln verbieten).
+    ABER: erster Test seit Wochen mit einem echten, erklärbaren Effekt, der in 10 von 11 Jahren positiv war. Problem ist die
+    Größe: nur ~3 % Gewinn pro Jahr bei ~14 % der Tage investiert – allein schlägt das SPY nie.
+    Für den Kanal: „Die Anleihe-Uhr: Am Monatsende kaufen die Großen – und der Bot sitzt daneben. Echt, aber Taschengeld.“
+  Merkposten für „Kombinationen“: **erster Baustein-Anwärter** (eigener Vorsprung t +2,8 bis +4,1 in der Entwicklung, im Prüf-
+  zeitraum gleiches Vorzeichen, kaum mit Aktien verbunden). Kombi-Idee bleibt zurückgestellt, bis ein 2. Baustein da ist.
+  Versuche: Haupt + x2 + 2 einzeln + B + 4 Nachbarn + 1 Diagnose = 10 → Zähler 376. Code: forschung/anleihen_monatsende.py (Daten: tage.npz).
+  Offen: Idee 21 (Fed-Tage) braucht weiter forschung/daten/fomc.csv. Querschnitts-Ideen brauchen „Forschung: Daten laden“
+  (teil=scanner, ca. 75 Min.).
+STATUS 2026-12-29: nichts Gutes gefunden (heute: Monatsende-Effekt bei Anleihen TLT/IEF – Effekt echt messbar, aber Prüfzeitraum Sharpe 0,74 < 0,8 und weit unter SPY)
