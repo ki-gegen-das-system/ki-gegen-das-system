@@ -1,0 +1,540 @@
+{
+ "stimme": "chatterbox",
+ "clips": [
+  {
+   "szene": "s1",
+   "datei": "01.wav",
+   "dauer": 4.795,
+   "text": "Minus zweihundertsiebzig Euro. Ein Tipp richtig, einer falsch.",
+   "hash": "5b56e127af35a04e877ede6d0155f5ca6697bdb6",
+   "pruefung": 0.99,
+   "woerter": [
+    [
+     "minus",
+     0.0,
+     0.42
+    ],
+    [
+     "270",
+     0.42,
+     1.6
+    ],
+    [
+     "Euro.",
+     1.6,
+     2.22
+    ],
+    [
+     "Ein",
+     2.78,
+     3.0
+    ],
+    [
+     "Tipp",
+     3.0,
+     3.22
+    ],
+    [
+     "richtig",
+     3.22,
+     3.64
+    ],
+    [
+     "einer",
+     3.64,
+     4.26
+    ],
+    [
+     "Falsche.",
+     4.26,
+     4.76
+    ]
+   ]
+  },
+  {
+   "szene": "s1",
+   "datei": "02.wav",
+   "dauer": 6.679,
+   "text": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps sind von Claude.",
+   "hash": "1deb7429622f317e7a169bb002b4fc1c429684d3",
+   "pruefung": 0.94,
+   "woerter": [
+    [
+     "Turt",
+     0.0,
+     0.4
+    ],
+    [
+     "ist",
+     0.4,
+     0.54
+    ],
+    [
+     "ein",
+     0.54,
+     0.9
+    ],
+    [
+     "mit",
+     0.9,
+     1.14
+    ],
+    [
+     "Kieh",
+     1.14,
+     1.58
+    ],
+    [
+     "gebauter",
+     1.58,
+     2.06
+    ],
+    [
+     "Boot,",
+     2.06,
+     2.32
+    ],
+    [
+     "er",
+     2.62,
+     2.74
+    ],
+    [
+     "tippt",
+     2.74,
+     3.14
+    ],
+    [
+     "Fußball",
+     3.14,
+     3.58
+    ],
+    [
+     "mit",
+     3.58,
+     3.88
+    ],
+    [
+     "Spielgeld.",
+     3.88,
+     4.4
+    ],
+    [
+     "Die",
+     4.78,
+     5.0
+    ],
+    [
+     "Darztipps",
+     5.0,
+     5.74
+    ],
+    [
+     "sind",
+     5.74,
+     5.94
+    ],
+    [
+     "von",
+     5.94,
+     6.14
+    ],
+    [
+     "Klaude.",
+     6.14,
+     6.64
+    ]
+   ]
+  },
+  {
+   "szene": "s2",
+   "datei": "03.wav",
+   "dauer": 4.94,
+   "text": "Crabtree schlägt Leung vier zu zwei, plus siebenhundertdreißig Euro.",
+   "hash": "9c8843d238ac565feb263af5ee377fadb0bba6ce",
+   "pruefung": 0.89,
+   "woerter": [
+    [
+     "Strap",
+     0.0,
+     0.3
+    ],
+    [
+     "Tree",
+     0.3,
+     0.64
+    ],
+    [
+     "schlägt",
+     0.64,
+     1.26
+    ],
+    [
+     "Loink",
+     1.26,
+     1.64
+    ],
+    [
+     "4",
+     1.64,
+     1.9
+    ],
+    [
+     "zu",
+     1.9,
+     2.1
+    ],
+    [
+     "2",
+     2.1,
+     2.52
+    ],
+    [
+     "plus",
+     2.52,
+     3.0
+    ],
+    [
+     "730",
+     3.0,
+     4.32
+    ],
+    [
+     "€.",
+     4.32,
+     4.72
+    ]
+   ]
+  },
+  {
+   "szene": "s2",
+   "datei": "04.wav",
+   "dauer": 4.781,
+   "text": "Max Hopp verliert zwei zu vier gegen Chisnall. Die tausend Euro sind weg.",
+   "hash": "2c57bf3d6228a435af03360c1dd1601cef2a0076",
+   "pruefung": 0.95,
+   "woerter": [
+    [
+     "MaxHop",
+     0.0,
+     0.56
+    ],
+    [
+     "verliert",
+     0.56,
+     1.16
+    ],
+    [
+     "2",
+     1.16,
+     1.46
+    ],
+    [
+     "zu",
+     1.46,
+     1.72
+    ],
+    [
+     "4",
+     1.72,
+     2.06
+    ],
+    [
+     "gegen",
+     2.06,
+     2.3
+    ],
+    [
+     "Schissnall.",
+     2.3,
+     2.94
+    ],
+    [
+     "Die",
+     3.28,
+     3.42
+    ],
+    [
+     "1000",
+     3.42,
+     3.78
+    ],
+    [
+     "Euro",
+     3.78,
+     4.12
+    ],
+    [
+     "sind",
+     4.12,
+     4.42
+    ],
+    [
+     "weg.",
+     4.42,
+     4.64
+    ]
+   ]
+  },
+  {
+   "szene": "s3",
+   "datei": "05.wav",
+   "dauer": 8.287,
+   "text": "Neu fürs Achtelfinale am Mittwoch: Soutar gegen Crabtree. Soutar spielte zuletzt über neunundneunzig Punkte im Schnitt.",
+   "hash": "90a4f53248f427f27df5b8e4440d7ce435cac31f",
+   "pruefung": 0.99,
+   "woerter": [
+    [
+     "neu",
+     0.0,
+     0.3
+    ],
+    [
+     "fürs",
+     0.3,
+     0.6
+    ],
+    [
+     "Achtelfinale",
+     0.6,
+     1.68
+    ],
+    [
+     "am",
+     1.68,
+     1.9
+    ],
+    [
+     "Mittwoch",
+     1.9,
+     2.62
+    ],
+    [
+     "Souta",
+     2.62,
+     3.26
+    ],
+    [
+     "gegen",
+     3.26,
+     3.54
+    ],
+    [
+     "Crabtree.",
+     3.54,
+     4.26
+    ],
+    [
+     "Souta",
+     4.7,
+     5.2
+    ],
+    [
+     "spielte",
+     5.2,
+     5.7
+    ],
+    [
+     "zuletzt",
+     5.7,
+     6.1
+    ],
+    [
+     "über",
+     6.1,
+     6.34
+    ],
+    [
+     "99",
+     6.34,
+     7.06
+    ],
+    [
+     "Punkte",
+     7.06,
+     7.6
+    ],
+    [
+     "im",
+     7.6,
+     7.9
+    ],
+    [
+     "Schnitt.",
+     7.9,
+     8.14
+    ]
+   ]
+  },
+  {
+   "szene": "s3",
+   "datei": "06.wav",
+   "dauer": 5.124,
+   "text": "Nur ein Tipp. Bei den anderen Spielen war die Quote zu niedrig oder zu hoch.",
+   "hash": "f9894f338c5be467607c1437914c7f62ee5b8d58",
+   "pruefung": 1.0,
+   "woerter": [
+    [
+     "Nur",
+     0.0,
+     0.22
+    ],
+    [
+     "ein",
+     0.22,
+     0.5
+    ],
+    [
+     "Tipp",
+     0.5,
+     0.76
+    ],
+    [
+     "–",
+     0.76,
+     1.1
+    ],
+    [
+     "bei",
+     1.1,
+     1.22
+    ],
+    [
+     "den",
+     1.22,
+     1.36
+    ],
+    [
+     "anderen",
+     1.36,
+     1.74
+    ],
+    [
+     "Spielen",
+     1.74,
+     2.3
+    ],
+    [
+     "war",
+     2.3,
+     2.78
+    ],
+    [
+     "die",
+     2.78,
+     2.94
+    ],
+    [
+     "Quote",
+     2.94,
+     3.32
+    ],
+    [
+     "zu",
+     3.32,
+     3.56
+    ],
+    [
+     "niedrig",
+     3.56,
+     4.18
+    ],
+    [
+     "oder",
+     4.18,
+     4.48
+    ],
+    [
+     "zu",
+     4.48,
+     4.7
+    ],
+    [
+     "hoch.",
+     4.7,
+     4.96
+    ]
+   ]
+  },
+  {
+   "szene": "s5",
+   "datei": "07.wav",
+   "dauer": 5.98,
+   "text": "Darts steht jetzt bei minus zweihundertneunzig Euro. Holt Soutar das am Mittwoch zurück?",
+   "hash": "60360b0ab29efc33948035c467d2e5ad4d0e68c9",
+   "pruefung": 0.94,
+   "woerter": [
+    [
+     "Der",
+     0.0,
+     0.0
+    ],
+    [
+     "Bars",
+     0.0,
+     0.36
+    ],
+    [
+     "steht",
+     0.36,
+     0.64
+    ],
+    [
+     "jetzt",
+     0.64,
+     0.96
+    ],
+    [
+     "bei",
+     0.96,
+     1.26
+    ],
+    [
+     "minus",
+     1.26,
+     1.62
+    ],
+    [
+     "290",
+     1.62,
+     2.92
+    ],
+    [
+     "Euro.",
+     2.92,
+     3.46
+    ],
+    [
+     "Holt",
+     3.92,
+     4.2
+    ],
+    [
+     "Zutat",
+     4.2,
+     4.72
+    ],
+    [
+     "das",
+     4.72,
+     4.92
+    ],
+    [
+     "am",
+     4.92,
+     5.1
+    ],
+    [
+     "Mittwoch",
+     5.1,
+     5.54
+    ],
+    [
+     "zurück.",
+     5.54,
+     5.78
+    ]
+   ]
+  }
+ ]
+}
