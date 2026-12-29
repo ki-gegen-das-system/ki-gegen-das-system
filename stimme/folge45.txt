@@ -1,0 +1,8 @@
+# folge45 – automatisch aus video/folgen/folge45.json erzeugt
+s1|Null Dollar. Die Trading-Bots wachen vier Stunden zu spät auf.
+s1|Bert und Max sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld.
+s2|Die Börse öffnet um halb vier. GitHub startet die Bots erst um neunzehn Uhr fünfundvierzig.
+s2|Bert verschläft zum sechsten Mal in Folge, Max zum siebten Mal.
+s3|Diesmal war es egal. Im Probelauf hätten beide den ganzen Tag nichts gehandelt.
+s3|Bei Bert fehlte meistens das Volumen.
+s5|Schon wieder zu spät. Wachen die Bots morgen pünktlich auf?

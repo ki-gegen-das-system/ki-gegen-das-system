@@ -1,0 +1,80 @@
+{
+ "folge": 46,
+ "titel": "TIPPS · 29.12.",
+ "datum": "2026-12-29",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "−270 €",
+   "farbe": "rot",
+   "symbol": null,
+   "zeilen": [
+    "Darts-WM · 2 Tipps · 1 Treffer",
+    "Spielgeld · 1.000 € pro Tipp"
+   ],
+   "sprecher": [
+    {
+     "sag": "Minus zweihundertsiebzig Euro. Ein Tipp richtig, einer falsch.",
+     "zeig": "−270 €. Ein Tipp richtig, einer falsch."
+    },
+    "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps sind von Claude."
+   ]
+  },
+  {
+   "typ": "tipps",
+   "ids": [
+    "darts-20261229-1",
+    "darts-20261229-2"
+   ],
+   "titel": "Dienstag 29.12.",
+   "sprecher": [
+    {
+     "sag": "Crabtree schlägt Leung vier zu zwei, plus siebenhundertdreißig Euro.",
+     "zeig": "Crabtree schlägt Leung 4:2, +730 €."
+    },
+    {
+     "sag": "Max Hopp verliert zwei zu vier gegen Chisnall. Die tausend Euro sind weg.",
+     "zeig": "Max Hopp verliert 2:4 gegen Chisnall. Die 1.000 € sind weg."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "ids": [
+    "darts-20261230-1"
+   ],
+   "titel": "Neu · Mittwoch 30.12.",
+   "sprecher": [
+    {
+     "sag": "Neu fürs Achtelfinale am Mittwoch: Soutar gegen Crabtree. Soutar spielte zuletzt über neunundneunzig Punkte im Schnitt.",
+     "zeig": "Neu fürs Achtelfinale am Mittwoch: Soutar gegen Crabtree. Soutar spielte zuletzt über 99 Punkte im Schnitt."
+    },
+    {
+     "sag": "Nur ein Tipp. Bei den anderen Spielen war die Quote zu niedrig oder zu hoch.",
+     "zeig": "Nur 1 Tipp. Bei den anderen Spielen war die Quote zu niedrig oder zu hoch."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.5
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Darts: 7 Treffer, 6 Nieten · −290 €",
+    "Holt Soutar das Minus zurück?"
+   ],
+   "sprecher": [
+    {
+     "sag": "Darts steht jetzt bei minus zweihundertneunzig Euro. Holt Soutar das am Mittwoch zurück?",
+     "zeig": "Darts steht jetzt bei −290 €. Holt Soutar das am Mittwoch zurück?"
+    }
+   ]
+  }
+ ]
+}

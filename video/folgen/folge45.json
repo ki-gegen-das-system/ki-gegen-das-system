@@ -1,0 +1,96 @@
+{
+ "folge": 45,
+ "titel": "TRADING · 29.12.",
+ "datum": "2026-12-29",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "0 $",
+   "farbe": "gelb",
+   "symbol": "SPY",
+   "zeilen": [
+    "Bert + Max · erst um 19:45 wach",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Null Dollar. Die Trading-Bots wachen vier Stunden zu spät auf.",
+     "zeig": "0 $. Die Trading-Bots wachen 4 Stunden zu spät auf."
+    },
+    "Bert und Max sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld."
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "SPY",
+   "pfeile": false,
+   "markierungen": [
+    {
+     "zeit": "19:45",
+     "text": "Bots wachen auf",
+     "links": true
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Die Börse öffnet um halb vier. GitHub startet die Bots erst um neunzehn Uhr fünfundvierzig.",
+     "zeig": "Die Börse öffnet um 15:30 Uhr. GitHub startet die Bots erst um 19:45 Uhr."
+    },
+    {
+     "sag": "Bert verschläft zum sechsten Mal in Folge, Max zum siebten Mal.",
+     "zeig": "Bert verschläft zum 6. Mal in Folge, Max zum 7. Mal."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "VERSCHLAFEN · was hat es gekostet?",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    "Bert, Probelauf:",
+    {
+     "text": "0 Trades · 31× nur 4 von 5",
+     "farbe": "blau"
+    },
+    "Max, Probelauf:",
+    {
+     "text": "0 Einstiege · alles in der Rauschzone",
+     "farbe": "orange"
+    },
+    {
+     "text": "Probelauf = keine echten Trades",
+     "farbe": "grau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Diesmal war es egal. Im Probelauf hätten beide den ganzen Tag nichts gehandelt.",
+     "zeig": "Diesmal war es egal. Im Probelauf hätten beide den ganzen Tag nichts gehandelt."
+    },
+    {
+     "sag": "Bei Bert fehlte meistens das Volumen.",
+     "zeig": "Bei Bert fehlte meistens das Volumen."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.0
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Bert 6×, Max 7× in Folge zu spät",
+    "Wachen die Bots morgen pünktlich auf?"
+   ],
+   "sprecher": [
+    "Schon wieder zu spät. Wachen die Bots morgen pünktlich auf?"
+   ]
+  }
+ ]
+}
