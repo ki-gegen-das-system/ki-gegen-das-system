@@ -4,5 +4,4 @@ s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-
 s2|Crabtree schlägt Leung vier zu zwei, plus siebenhundertdreißig Euro.
 s2|Max Hopp verliert zwei zu vier gegen Chisnall. Die tausend Euro sind weg.
 s3|Neu fürs Achtelfinale am Mittwoch: Soutar gegen Crabtree. Soutar spielte zuletzt über neunundneunzig Punkte im Schnitt.
-s3|Nur ein Tipp. Bei den anderen Spielen war die Quote zu niedrig oder zu hoch.
 s5|Darts steht jetzt bei minus zweihundertneunzig Euro. Holt Soutar das am Mittwoch zurück?
