@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Risikoparität SPY/TLT/GLD/DBC, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien), Umsatz-Schock (alle US-Aktien), Saisonalität im Querschnitt (alle US-Aktien, nur 1–7 Vorjahre), „Sell in May“ / Halloween-Effekt (ETFs), Verfallswoche / Opex-Woche (ETFs), IBS-Umkehr (Index-ETFs), Monatsende bei Anleihen (TLT/IEF/LQD/TIP).
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Risikoparität SPY/TLT/GLD/DBC, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien), Umsatz-Schock (alle US-Aktien), Saisonalität im Querschnitt (alle US-Aktien, nur 1–7 Vorjahre), „Sell in May“ / Halloween-Effekt (ETFs), Verfallswoche / Opex-Woche (ETFs), IBS-Umkehr (Index-ETFs), Monatsende bei Anleihen (TLT/IEF/LQD/TIP), Umschichtungs-Druck Aktien/Anleihen am Monatsende.
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -52,6 +52,8 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 - [x] (14.12. ✗, Sharpe 0,79/1,28/0,39 – nur 48 Trades, schlechter als SPY) Gehebelte ETFs mit Trendfilter (TQQQ/UPRO nur über 200-Tage-Linie) – Risiko ehrlich zeigen
 - [ ] Kombinationen von Kandidaten (Portfolio aus unkorrelierten schwachen Effekten)
       (15.12. zurückgestellt: noch kein Kandidat, nur Risikobremsen – erst angehen, wenn ≥ 2 Bausteine mit eigenem Vorsprung da sind)
+      (30.12.: jetzt 2 Anwärter – Idee 25 Anleihen-Monatsende + Idee 26 Umschichtungs-Druck. Regel VORHER festlegen, z. B. je halbes
+       Geld, keine Gewichts-Suche. Achtung: beide 2025–26 ≈ null, Daten bis 2026 schon benutzt → zählt nur mit Vorwärtstest.)
 - [x] (15.12. ✗, Sharpe 0,32/1,33/0,63 – jede Variante schlechter als SPY, nur 22 Wechsel) Doppel-Momentum nach Antonacci (SPY vs. EFA vs. IEF, monatlich, 12 Monate) – Unterschied zu Idee 4:
       Wechsel in Anleihen statt Bargeld, nur 1 Wert gleichzeitig
 - [x] (16.12. ✗, Sharpe 0,68/1,79/0,69 < alle gleich gewichtet 0,88/1,90/0,86; lang/leer 0,15/0,26 = kein Effekt) (neu 14.12.) Wochen-Umkehr im Querschnitt der ~90 großen Aktien (Verlierer der Woche kaufen, 1 Woche halten) –
@@ -134,6 +136,10 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       Monatsende-Effekt bei US-Staatsanleihen (Hartley/Schwarz 2019): TLT/IEF nur die letzten 3 Handelstage im Monat halten.
       Code: forschung/anleihen_monatsende.py. → **Baustein-Anwärter 1** für „Kombinationen“.
 
+- [x] (30.12. ✗, Sharpe 0,64 / 0,94 / −0,18 < SPY; Effekt t −2,5 / −4,5 in Entw + Prüf, 2025–26 weg) (neu 30.12.)
+      Umschichtungs-Druck am Monatsende (Harvey/Mazzoleni/Melone 2025): letzte 5 Tage gegen den Monats-Gewinner SPY vs. TLT.
+      Code: forschung/umschichtung.py. → **Baustein-Anwärter 2** für „Kombinationen“.
+
 ## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
 1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
 2. Nächste offene Idee nehmen (oder eine bessere neue), Regel VORHER ins Protokoll schreiben, rechnen.
@@ -147,4 +153,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 29.12.2026: **376**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 30.12.2026: **389**. Weiter zählen im Abschnitt „Tägliche Suche“.

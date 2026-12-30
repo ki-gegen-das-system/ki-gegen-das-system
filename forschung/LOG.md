@@ -966,3 +966,52 @@ STATUS 2026-12-28: nichts Gutes gefunden (heute: Risikoparität SPY/TLT/GLD/DBC 
   Offen: Idee 21 (Fed-Tage) braucht weiter forschung/daten/fomc.csv. Querschnitts-Ideen brauchen „Forschung: Daten laden“
   (teil=scanner, ca. 75 Min.).
 STATUS 2026-12-29: nichts Gutes gefunden (heute: Monatsende-Effekt bei Anleihen TLT/IEF – Effekt echt messbar, aber Prüfzeitraum Sharpe 0,74 < 0,8 und weit unter SPY)
+
+### 30.12. – Idee 21 (Fed-Tage) weiter zurückgestellt (fomc.csv fehlt); stattdessen Idee 26: Umschichtungs-Druck am Monatsende Aktien vs. Anleihen (Regel VOR dem Rechnen festgelegt)
+- Idee: Pensionskassen und Mischfonds halten feste Quoten (z. B. 60/40). Sind Aktien im laufenden Monat deutlich besser
+  gelaufen als Anleihen, müssen sie zum Monatsende Aktien verkaufen und Anleihen kaufen – und umgekehrt. Harvey/Mazzoleni/
+  Melone („The Unintended Consequences of Rebalancing“, 2025) finden genau diesen Druck um das Monatsende. Mechanischer
+  Geldfluss wie bei Idee 25 (Baustein-Anwärter 1) → möglicher 2. Baustein. Ehrlich vorweg: Studie ist neu (Effekt evtl.
+  schon gehandelt), nur ~25 % der Tage investiert, Gegenposition mit Leerverkauf → gegen SPY nach Sharpe schwer.
+  Die genaue Signal-Konstruktion der Studie habe ich nicht nachgelesen – unsere Regel ist eine einfache eigene Fassung.
+- Werte (fest): SPY (Aktien) und TLT (lange Anleihen).
+- Signal: am Schluss des 6.-letzten Handelstags im Monat R = Rendite SPY − Rendite TLT seit Schluss des letzten Handelstags
+  im Vormonat (Monat bis heute).
+- Hauptregel: R > 0 → für die letzten 5 Handelstage (Schluss 6.-letzter → Schluss letzter Tag) 50 % TLT kaufen + 50 % SPY
+  leer; R < 0 → 50 % SPY kaufen + 50 % TLT leer. Schlusskurs-Order am Signaltag (Signal steht erst am Schluss → leichte
+  Ungenauigkeit, als Nachbar auch Einstieg erst zur nächsten Eröffnung). Unvollständiger Dezember 2026 zählt nicht.
+- Kosten ETFs 1 bp je Seite und Bein, Test mit 2 bp. Leerverkauf: 0,5 %/Jahr Leihgebühr auf das leere Bein.
+  Kurse unbereinigt; SPY-Ausschüttung (3. Freitag) und TLT-Ausschüttung (Monatsanfang) liegen nicht im Fenster.
+- Vergleich: SPY halten (Sharpe). Hürde SUCHE.md Punkt 6 (≥ 100 Trades, Sharpe ≥ 0,8 Entw + Prüf, ≥ 70 % Jahre im Plus,
+  Kosten x2 im Plus, Nachbarn im Plus, besser als SPY).
+- Teil B: Steigung (Regression) der Rendite SPY − TLT in den letzten 5 Tagen auf R, t-Wert je Zeitraum (Studie erwartet negativ).
+- Nachbarn: letzte 3 Tage; letzte 5 + erste 2 Handelstage im neuen Monat; nur Monate mit |R| > Median von |R| (Entw); nur
+  Quartalsende-Monate (3/6/9/12); Einstieg zur Eröffnung nach dem Signaltag; nur lang (die gekaufte Seite, ohne Leerverkauf).
+- Diagnose: Korrelation der Tagesrenditen mit Idee 25 (Anleihen-Monatsende) – taugt es als 2. Baustein?
+- Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Kein Nachjustieren.
+- **Ergebnis Idee 26:** ✗ kein Kandidat. Vergleich: SPY halten Sharpe 0,59 / 1,73 / 0,75.
+  - Hauptregel (letzte 5 Tage, Gegenposition 50 % SPY / 50 % TLT gegen den Monats-Gewinner): Sharpe **+0,64 / +0,94 / −0,18**,
+    Endwert +28 / +8 / −1,5 %, größter Einbruch −8 / −6 / −6 %, Trades (Beine) 166 / 48 / 46 (260). Jahre 2016 +0,8, 2017 +5,1,
+    2018 +8,1, 2019 −1,6, 2020 +4,5, 2021 +1,6, 2022 +7,7, 2023 +0,5, 2024 +7,3, 2025 +0,8, 2026 −2,2 % (9 von 11 im Plus).
+    Kosten x2: 0,60 / 0,89 / −0,25.
+  - Teil B (Steigung SPY−TLT letzte 5 Tage auf R): −0,15 (t −2,5, n 83) / −0,36 (t −4,5, n 24) / −0,10 (t −0,9, n 23);
+    Richtung getroffen 60 / 67 / 48 % → Der Umschichtungs-Druck ist in Entw UND Prüfung deutlich messbar (Vorzeichen wie in
+    der Studie), im Rest 2025–26 aber nicht mehr.
+  - Nachbarn: letzte 3 Tage 0,59 / 1,23 / −0,59; letzte 5 + erste 2 im neuen Monat 0,28 / −0,65 / −0,75 (Druck endet mit dem
+    Monat); nur |R| > Median (3,6 %) 0,52 / 1,72 / 0,67 (nur 82 / 22 / 16 Beine); nur Quartalsende 0,28 / 0,57 / −0,53;
+    Einstieg zur Eröffnung 0,72 / 1,17 / −0,94; nur lang (gekaufte Seite 100 %) **0,99 / 1,33 / 1,01**, 11 von 11 Jahren im Plus.
+  - Diagnosen: immer SPY+TLT je halb in den letzten 5 Tagen 0,76 / 0,96 / 1,52 → „nur lang“ lebt zu einem guten Teil davon, dass
+    Monatsende-Tage allgemein gut sind (vgl. Idee 25), nicht nur vom Signal. Gegenteil (Monats-Gewinner kaufen) −0,04 / 0,08 /
+    1,37 → das Signal trennt in Entw + Prüf klar, 2025–26 hat es sich UMGEDREHT. Korrelation mit Idee 25: +0,14 / +0,22 / −0,14.
+    Kombi 50/50 Idee 25 + 26 (nur Info, keine Regel): 1,02 / 1,08 / −0,08, 10 von 11 Jahren im Plus.
+  - Urteil: Durchgefallen nach Punkt 6 (Entw 0,64 < 0,8, Rest negativ, weit unter SPY). „Nur lang“ und „|R| > Median“ sehen
+    besser aus, sind aber Nachbarn – nicht nachträglich zur Regel machen; „nur lang“ wäre im Prüfzeitraum auch unter SPY (1,33 < 1,73).
+    Zweiter echter, erklärbarer Effekt in Folge (t −2,5 / −4,5), aber wie Idee 25 im Rest 2025–26 verschwunden.
+    Für den Kanal: „Pensionskassen müssen am Monatsende umschichten – der Bot läuft dagegen. 2016–2024 klappte es, 2025 nicht mehr.“
+  Merkposten für „Kombinationen“: **Baustein-Anwärter 2** (eigener Vorsprung in Entw + Prüf, kaum mit Idee 25 verbunden).
+  Damit sind 2 Anwärter da → Kombi-Idee kann als neue Idee mit VORHER festgelegter Regel angegangen werden. Warnung: beide sind
+  im Rest 2025–26 ≈ null; ein Kombi-Test auf schon benutzten Daten beweist wenig → nur mit Vorwärtstest ernst nehmen.
+  Versuche: Haupt + x2 + B + 6 Nachbarn + 3 Diagnosen + 1 Kombi-Info = 13 → Zähler 389. Code: forschung/umschichtung.py (Daten: tage.npz).
+  Offen: Idee 21 (Fed-Tage) braucht weiter forschung/daten/fomc.csv. Querschnitts-Ideen brauchen „Forschung: Daten laden“
+  (teil=scanner, ca. 75 Min.).
+STATUS 2026-12-30: nichts Gutes gefunden (heute: Umschichtungs-Druck am Monatsende SPY vs. TLT – Effekt in Entw + Prüfung messbar, 2025–26 weg, Sharpe unter SPY)
