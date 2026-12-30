@@ -1,0 +1,7 @@
+# folge47 – automatisch aus video/folgen/folge47.json erzeugt
+s1|Minus zweiundneunzig Dollar. Und wieder haben die Bots den halben Tag verschlafen.
+s1|Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um neunzehn Uhr vierundzwanzig gestartet.
+s2|Meta fällt schon am Vormittag. Als Max aufwacht, ist der Fall fast vorbei. Er shortet trotzdem.
+s2|Kurz vor Schluss steigt Meta wieder. Minus dreiunddreißig Dollar.
+s3|Diesmal hätten beide im Probelauf gewonnen. Verschlafen hat heute Geld gekostet.
+s5|Morgen ist der letzte Börsentag des Jahres. Wachen die Bots wenigstens da pünktlich auf?

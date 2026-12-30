@@ -1,0 +1,69 @@
+{
+ "folge": 48,
+ "titel": "TIPPS · 30.12.",
+ "datum": "2026-12-30",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+730 €",
+   "farbe": "gruen",
+   "symbol": null,
+   "zeilen": [
+    "Darts-WM · Achtelfinale · 1 Tipp",
+    "Spielgeld · 1.000 € pro Tipp"
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus siebenhundertdreißig Euro. Und das nach einem Rückstand von eins zu drei.",
+     "zeig": "+730 €. Und das nach einem Rückstand von 1:3."
+    },
+    "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps sind von Claude."
+   ]
+  },
+  {
+   "typ": "tipps",
+   "ids": [
+    "darts-20261230-1"
+   ],
+   "titel": "Mittwoch 30.12.",
+   "sprecher": [
+    {
+     "sag": "Soutar liegt gegen Crabtree eins zu drei hinten. Dann gewinnt er drei Sätze in Folge. Vier zu drei.",
+     "zeig": "Soutar liegt gegen Crabtree 1:3 hinten. Dann gewinnt er 3 Sätze in Folge. 4:3."
+    }
+   ]
+  },
+  {
+   "typ": "kurt",
+   "datum": "2026-12-30",
+   "max": 4,
+   "sprecher": [
+    {
+     "sag": "Kurt prüft dreizehn Fußballspiele für Samstag. Kein Value, kein Tipp.",
+     "zeig": "Kurt prüft 13 Fußballspiele für Samstag. Kein Value, kein Tipp."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.5
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Darts: 8 Treffer, 6 Nieten · +440 €",
+    "Freitag Viertelfinale – gibt es einen Tipp?"
+   ],
+   "sprecher": [
+    {
+     "sag": "Darts liegt jetzt bei plus vierhundertvierzig Euro. Fürs Viertelfinale am Freitag gibt es noch keine Quoten. Kommt morgen ein Tipp?",
+     "zeig": "Darts liegt jetzt bei +440 €. Fürs Viertelfinale am Freitag gibt es noch keine Quoten. Kommt morgen ein Tipp?"
+    }
+   ]
+  }
+ ]
+}

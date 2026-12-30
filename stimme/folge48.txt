@@ -1,0 +1,6 @@
+# folge48 – automatisch aus video/folgen/folge48.json erzeugt
+s1|Plus siebenhundertdreißig Euro. Und das nach einem Rückstand von eins zu drei.
+s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps sind von Claude.
+s2|Soutar liegt gegen Crabtree eins zu drei hinten. Dann gewinnt er drei Sätze in Folge. Vier zu drei.
+s3|Kurt prüft dreizehn Fußballspiele für Samstag. Kein Value, kein Tipp.
+s5|Darts liegt jetzt bei plus vierhundertvierzig Euro. Fürs Viertelfinale am Freitag gibt es noch keine Quoten. Kommt morgen ein Tipp?

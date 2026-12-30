@@ -1,0 +1,102 @@
+{
+ "folge": 47,
+ "titel": "TRADING · 30.12.",
+ "datum": "2026-12-30",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "−92 $",
+   "farbe": "rot",
+   "symbol": "META",
+   "zeilen": [
+    "Momentum-Max · 6 Shorts · 5 im Minus",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Minus zweiundneunzig Dollar. Und wieder haben die Bots den halben Tag verschlafen.",
+     "zeig": "−92 $. Und wieder haben die Bots den halben Tag verschlafen."
+    },
+    {
+     "sag": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um neunzehn Uhr vierundzwanzig gestartet.",
+     "zeig": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um 19:24 Uhr gestartet."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "META",
+   "bot": "max",
+   "markierungen": [
+    {
+     "zeit": "19:24",
+     "text": "Bots wachen auf",
+     "links": true
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Meta fällt schon am Vormittag. Als Max aufwacht, ist der Fall fast vorbei. Er shortet trotzdem.",
+     "zeig": "Meta fällt schon am Vormittag. Als Max aufwacht, ist der Fall fast vorbei. Er shortet trotzdem."
+    },
+    {
+     "sag": "Kurz vor Schluss steigt Meta wieder. Minus dreiunddreißig Dollar.",
+     "zeig": "Kurz vor Schluss steigt Meta wieder. −33 $."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "VERSCHLAFEN · was hat es gekostet?",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    "Max, Probelauf ab 16:00:",
+    {
+     "text": "9 Einstiege ≈ +76 $ (ohne Kosten)",
+     "farbe": "gruen"
+    },
+    {
+     "text": "echt ab 19:24: 6 Shorts −92 $",
+     "farbe": "rot"
+    },
+    "Bert: heute 0 Trades",
+    {
+     "text": "Probelauf: Meta-Short, Gewinnziel ≈ +124 $",
+     "farbe": "gruen"
+    },
+    {
+     "text": "Probelauf = keine echten Trades",
+     "farbe": "grau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Diesmal hätten beide im Probelauf gewonnen. Verschlafen hat heute Geld gekostet.",
+     "zeig": "Diesmal hätten beide im Probelauf gewonnen. Verschlafen hat heute Geld gekostet."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.0
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Bert 7×, Max 8× zu spät",
+    "Morgen letzter Börsentag 2026"
+   ],
+   "sprecher": [
+    {
+     "sag": "Morgen ist der letzte Börsentag des Jahres. Wachen die Bots wenigstens da pünktlich auf?",
+     "zeig": "Morgen ist der letzte Börsentag des Jahres. Wachen die Bots wenigstens da pünktlich auf?"
+    }
+   ]
+  }
+ ]
+}
