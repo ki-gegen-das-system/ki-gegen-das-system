@@ -241,3 +241,9 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-23 19:00,NVDA,KAUF,"Ausbruch nach oben aus der Rauschzone: Kurs 137,99, Grenze 137,33 · 38 Stück · Hebel 0.4x",137.99
 2026-12-23 21:40,NVDA,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,139.72
 2026-12-23 21:55,NVDA,VERKAUF,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),140.85
+2026-12-30 19:24,SPY,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 730,02, Grenze 731,28 · 25 Stück · Hebel 1.5x",730.02
+2026-12-30 19:24,AAPL,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 338,94, Grenze 339,42 · 54 Stück · Hebel 1.5x",338.94
+2026-12-30 19:24,NVDA,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 136,65, Grenze 137,55 · 43 Stück · Hebel 0.5x",136.65
+2026-12-30 19:24,META,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 704,08, Grenze 712,26 · 15 Stück · Hebel 0.8x",704.08
+2026-12-30 19:30,AMZN,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 271,11, Grenze 271,72 · 61 Stück · Hebel 1.3x",271.11
+2026-12-30 20:00,QQQ,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 668,01, Grenze 668,62 · 21 Stück · Hebel 1.1x",668.01
