@@ -247,3 +247,13 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-30 19:24,META,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 704,08, Grenze 712,26 · 15 Stück · Hebel 0.8x",704.08
 2026-12-30 19:30,AMZN,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 271,11, Grenze 271,72 · 61 Stück · Hebel 1.3x",271.11
 2026-12-30 20:00,QQQ,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 668,01, Grenze 668,62 · 21 Stück · Hebel 1.1x",668.01
+2026-12-30 21:30,QQQ,EINDECKEN,"zurück in der Rauschzone: Kurs 668,65 | Zone 668,55–682,55, Ø 670,91",668.65
+2026-12-30 21:30,AAPL,EINDECKEN,"zurück in der Rauschzone: Kurs 339,26 | Zone 339,02–346,80, Ø 340,06",339.26
+2026-12-30 21:40,AMZN,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,271.57
+2026-12-30 21:40,META,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,703.99
+2026-12-30 21:40,NVDA,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,136.50
+2026-12-30 21:40,SPY,SCHLUSS,Order zum Schlusskurs (22:00 Uhr) – nichts über Nacht,729.98
+2026-12-30 21:55,AMZN,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),271.75
+2026-12-30 21:55,META,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),705.28
+2026-12-30 21:55,NVDA,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),136.71
+2026-12-30 21:55,SPY,EINDECKEN,Not-Aus: 5 Min. vor Schluss noch offen – sofort raus (Schlusskurs-Order gestrichen),730.06

@@ -244,3 +244,9 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-30 19:24,META,Short,1,703.27,,
 2026-12-30 19:30,AMZN,Short,61,271.21,,
 2026-12-30 20:00,QQQ,Short,21,668.04,,
+2026-12-30 21:30,QQQ,Eindecken,21,668.55,-10.61,-0.08
+2026-12-30 21:30,AAPL,Eindecken,54,339.07,-16.74,-0.09
+2026-12-30 21:55,AMZN,Eindecken,61,271.78,-34.77,-0.21
+2026-12-30 21:56,META,Eindecken,15,705.45,-32.70,-0.31
+2026-12-30 21:56,NVDA,Eindecken,43,136.60,4.72,0.08
+2026-12-30 21:56,SPY,Eindecken,25,729.84,-1.91,-0.01
