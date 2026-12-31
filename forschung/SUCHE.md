@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Risikoparität SPY/TLT/GLD/DBC, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien), Umsatz-Schock (alle US-Aktien), Saisonalität im Querschnitt (alle US-Aktien, nur 1–7 Vorjahre), „Sell in May“ / Halloween-Effekt (ETFs), Verfallswoche / Opex-Woche (ETFs), IBS-Umkehr (Index-ETFs), Monatsende bei Anleihen (TLT/IEF/LQD/TIP), Umschichtungs-Druck Aktien/Anleihen am Monatsende.
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Risikoparität SPY/TLT/GLD/DBC, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien), Umsatz-Schock (alle US-Aktien), Saisonalität im Querschnitt (alle US-Aktien, nur 1–7 Vorjahre), „Sell in May“ / Halloween-Effekt (ETFs), Verfallswoche / Opex-Woche (ETFs), IBS-Umkehr (Index-ETFs), Monatsende bei Anleihen (TLT/IEF/LQD/TIP), Umschichtungs-Druck Aktien/Anleihen am Monatsende, Drift vor Fed-Entscheidungen (Pre-FOMC).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -54,6 +54,8 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       (15.12. zurückgestellt: noch kein Kandidat, nur Risikobremsen – erst angehen, wenn ≥ 2 Bausteine mit eigenem Vorsprung da sind)
       (30.12.: jetzt 2 Anwärter – Idee 25 Anleihen-Monatsende + Idee 26 Umschichtungs-Druck. Regel VORHER festlegen, z. B. je halbes
        Geld, keine Gewichts-Suche. Achtung: beide 2025–26 ≈ null, Daten bis 2026 schon benutzt → zählt nur mit Vorwärtstest.)
+      (31.12.: NICHT gerechnet – je halbes Geld 25 + 26 ist seit 30.12. bekannt (1,02 / 1,08 / −0,08), also kein echter Test und
+       schon so unter SPY. Offen lassen, bis ein 3. Baustein dazukommt.)
 - [x] (15.12. ✗, Sharpe 0,32/1,33/0,63 – jede Variante schlechter als SPY, nur 22 Wechsel) Doppel-Momentum nach Antonacci (SPY vs. EFA vs. IEF, monatlich, 12 Monate) – Unterschied zu Idee 4:
       Wechsel in Anleihen statt Bargeld, nur 1 Wert gleichzeitig
 - [x] (16.12. ✗, Sharpe 0,68/1,79/0,69 < alle gleich gewichtet 0,88/1,90/0,86; lang/leer 0,15/0,26 = kein Effekt) (neu 14.12.) Wochen-Umkehr im Querschnitt der ~90 großen Aktien (Verlierer der Woche kaufen, 1 Woche halten) –
@@ -111,7 +113,7 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       erwähnen. Gut für den Kanal („Börsenweisheit im Faktencheck“).
       (Scanner- und 5-Min-Artefakt sind ab 25.12. weg → Querschnitts-Ideen erst nach „Forschung: Daten laden“.)
 
-- [ ] (neu 25.12.) Drift vor Fed-Entscheidungen („Pre-FOMC Drift“, Lucca/Moench 2015) auf tage.npz: SPY, QQQ, IWM, DIA
+- [x] (31.12. ✗, Sharpe 0,30 / −0,13 / −0,65 < SPY; Fed-Tag minus übrige t +0,6 / −0,4 / −1,0 → kein Effekt mehr) (neu 25.12.) Drift vor Fed-Entscheidungen („Pre-FOMC Drift“, Lucca/Moench 2015) auf tage.npz: SPY, QQQ, IWM, DIA
       (fest) nur am Tag der Fed-Zinsentscheidung halten: Kauf zum Schluss des Vortags, Verkauf zum Schluss des Entscheidungstags
       (Entscheidung 14:00 New York, also im Tag). Termine 2016–2026 (8 je Jahr, ~88) VORHER aus der offiziellen Liste der Fed
       (federalreserve.gov, „FOMC meeting calendars“, per Websuche/Abruf) übernehmen – nicht aus dem Gedächtnis. Kosten 1 bp je
@@ -121,6 +123,7 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       Trades 4 × ~88 ≈ 350. Gut für den Kanal („Fed-Tag“).
       (26.12. zurückgestellt: Abruf von federalreserve.gov in unbeaufsichtigten Läufen blockiert. Erst rechnen, wenn die
       Termine als forschung/daten/fomc.csv im Repo liegen – Spalten datum, geplant/außerplanmäßig, pressekonferenz.)
+      (31.12.: fomc.csv angelegt, Abruf klappte. Code: forschung/fed_tage.py)
 
 - [x] (26.12. ✗, Sharpe −0,15 / +0,21 / −0,76 < SPY; Verfallswoche eher schwächer, t −1,8 / −0,5 / −0,7) (neu 26.12.)
       Verfallswoche („Opex-Woche“, Stivers/Sun 2013): SPY, QQQ, IWM, DIA nur in der Woche des 3. Freitags halten
@@ -140,6 +143,13 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       Umschichtungs-Druck am Monatsende (Harvey/Mazzoleni/Melone 2025): letzte 5 Tage gegen den Monats-Gewinner SPY vs. TLT.
       Code: forschung/umschichtung.py. → **Baustein-Anwärter 2** für „Kombinationen“.
 
+- [ ] (neu 31.12.) Vorlauf große → kleine Aktien („Lead-Lag“, Lo/MacKinlay 1990) auf tage.npz: Kleine Werte reagieren verzögert
+      auf Nachrichten. Regel: Ist SPY am Tag t (Schluss→Schluss) um mehr als +1 % gestiegen und IWM um weniger als SPY, IWM ab
+      Eröffnung t+1 bis Schluss t+1 kaufen; spiegelbildlich bei −1 % leer. Werte fest: SPY → IWM. Kosten 1 bp je Seite, x2,
+      Leihgebühr. Teil B: Steigung der IWM-Eröffnung→Schluss-Rendite (t+1) auf (SPY − IWM) am Tag t, t-Wert je Zeitraum.
+      Nachbarn: Schwelle 0,5 % / 1,5 %; nur lang; QQQ → IWM; DIA → IWM. Vorsicht: Effekt steckt evtl. nur in der Nacht
+      (Eröffnungs-Sprung) → dann nicht handelbar. Ehrlich: bekannte Studie von 1990, dürfte heute schwach sein.
+
 ## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
 1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
 2. Nächste offene Idee nehmen (oder eine bessere neue), Regel VORHER ins Protokoll schreiben, rechnen.
@@ -153,4 +163,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 30.12.2026: **389**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 31.12.2026: **397**. Weiter zählen im Abschnitt „Tägliche Suche“.

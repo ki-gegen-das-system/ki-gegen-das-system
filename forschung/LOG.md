@@ -1015,3 +1015,37 @@ STATUS 2026-12-29: nichts Gutes gefunden (heute: Monatsende-Effekt bei Anleihen 
   Offen: Idee 21 (Fed-Tage) braucht weiter forschung/daten/fomc.csv. Querschnitts-Ideen brauchen „Forschung: Daten laden“
   (teil=scanner, ca. 75 Min.).
 STATUS 2026-12-30: nichts Gutes gefunden (heute: Umschichtungs-Druck am Monatsende SPY vs. TLT – Effekt in Entw + Prüfung messbar, 2025–26 weg, Sharpe unter SPY)
+
+### 31.12. – Idee 21: Drift vor Fed-Entscheidungen („Pre-FOMC Drift“, Lucca/Moench 2015) (Regel VOR dem Rechnen festgelegt)
+- Vorab „Kombinationen“ (Idee 9) geprüft und NICHT gerechnet: Die naheliegende Regel (je halbes Geld Idee 25 + 26) wurde am
+  30.12. schon als Info gerechnet (Sharpe 1,02 / 1,08 / −0,08) → Ergebnis bekannt, ein „Test“ wäre keiner. Schon damit klar
+  durchgefallen (Prüf 1,08 < SPY 1,73, Rest negativ). Idee 9 bleibt offen für später, falls neue Bausteine dazukommen.
+- Termine: forschung/daten/fomc.csv, heute von den offiziellen Fed-Seiten übernommen (Abruf über Websuche/Abruf-Agent klappte):
+  2021–2026 fomccalendars.htm, 2017/2018/2019/2020 fomchistoricalJJJJ.htm, 2016 Jahresbericht 2016 („Minutes of FOMC
+  Meetings“). 87 geplante Sitzungen + 3 außerplanmäßige + 5 Notation Votes. Pressekonferenz 2016 unbekannt (Seite nennt sie nicht).
+- Werte (fest): SPY, QQQ, IWM, DIA, je 1/4.
+- Hauptregel: nur GEPLANTE Sitzungen; Kauf zum Schluss des Handelstags vor dem Entscheidungstag (Termin vorher bekannt →
+  keine Zukunftsinfo), Verkauf zum Schluss des Entscheidungstags (Entscheidung 14:00 New York). Daten enden 07.12.2026 → 86 Termine.
+- Kosten 1 bp je Seite, x2. Vergleich: SPY halten (Sharpe) + 4 Werte halten; Teil B: Ø Schluss→Schluss-Rendite an Fed-Tagen
+  minus Ø an allen übrigen Tagen, t-Wert je Zeitraum (4er-Mittel). Zufalls-Vergleich: Ø Tagesrendite aller Tage (= Teil B).
+- Nachbarn: 2 Tage (Kauf Schluss 2 Tage vorher); nur Eröffnung→Schluss am Entscheidungstag; nur Sitzungen mit Pressekonferenz
+  (ab 2017); außerplanmäßige Sitzungen/Votes mit drin (Handelstag = Datum oder nächster).
+- Zeiträume: Entwicklung 2016–2022, Prüfung 2023–2024, Rest 2025–2026. Kein Nachjustieren. Hürde SUCHE.md Punkt 6.
+  Ehrlich vorweg: nur ~3 % der Tage investiert → nach Sharpe gegen SPY fast unmöglich; Literatur sagt, nach 2015 schwächer.
+- **Ergebnis Idee 21:** ✗ kein Kandidat. Vergleich: SPY halten Sharpe 0,59 / 1,73 / 0,70; 4 Werte halten 0,59 / 1,48 / 0,68.
+  - Hauptregel (Schluss Vortag → Schluss Fed-Tag, 86 geplante Termine, 4 Werte): Sharpe **+0,30 / −0,13 / −0,65**, Endwert +7,0 /
+    −1,1 / −2,8 %, Trades 220 / 64 / 60 (344). Jahre 2016 −1,4, 2017 +0,8, 2018 −3,5, 2019 −0,1, 2020 +5,7, 2021 +1,5, 2022 +4,0,
+    2023 +0,6, 2024 −1,7, 2025 +2,0, 2026 −4,7 % (6 von 11 im Plus). Kosten x2: 0,26 / −0,17 / −0,71.
+  - Teil B (Ø Schluss→Schluss Fed-Tag minus übrige Tage, 4er-Mittel): +0,11 %/Tag (t +0,6, n 55) / −0,13 (t −0,4, n 16) /
+    −0,23 (t −1,0, n 15); Fed-Tag im Plus nur 49 / 50 / 40 % → kein messbarer Effekt seit 2016.
+  - Nachbarn: 2 Tage 0,46 / 0,36 / −1,13; nur Eröffnung→Schluss −0,25 / −0,45 / −1,06; nur mit Pressekonferenz (ab 2017)
+    0,44 / −0,13 / −0,65; alle inkl. außerplanmäßig/Votes −0,00 / −0,13 / −0,11 (Teil B t −0,1 / −0,4 / −0,3).
+  - Einschränkung: Lucca/Moench messen die 24 Std. BIS zur Verkündung (14:00). Mit Tageskerzen geht nur Schluss→Schluss, das
+    enthält die Reaktion nach 14:00. Dass „Eröffnung→Schluss“ schlechter ist als die Hauptregel, deutet an, dass der Teil über Nacht
+    besser läuft – das ist aber nur eine Beobachtung aus der Differenz, nicht nachgerechnet und nicht zur Regel gemacht.
+  - Urteil: Durchgefallen (Sharpe weit unter 0,8, Prüf + Rest negativ, nur 6 von 11 Jahren im Plus). Passt zur Literatur: der
+    Effekt war 1994–2011 stark und ist seitdem weitgehend verschwunden.
+    Für den Kanal: „Fed-Tag: Früher stiegen die Kurse vor jeder Zinsentscheidung – der Bot hat 86 Fed-Tage nachgerechnet: vorbei.“
+  Versuche: Haupt + x2 + B + 4 Nachbarn + B alle = 8 → Zähler 397. Code: forschung/fed_tage.py (Daten: tage.npz + daten/fomc.csv).
+  Offen: Querschnitts-Ideen brauchen „Forschung: Daten laden“ (teil=scanner, ca. 75 Min.). Neue Idee 28 (Lead-Lag) aufgeschrieben.
+STATUS 2026-12-31: nichts Gutes gefunden (heute: Drift vor Fed-Entscheidungen – 86 Fed-Tage 2016–2026, kein Effekt mehr, Sharpe 0,30 / −0,13 / −0,65)
