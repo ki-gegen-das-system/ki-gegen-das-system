@@ -1,0 +1,7 @@
+# folge49 – automatisch aus video/folgen/folge49.json erzeugt
+s1|Minus zweihundertsechzehn Dollar am letzten Börsentag des Jahres.
+s1|Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um neunzehn Uhr siebenunddreißig gestartet.
+s2|Der Markt fällt den ganzen Nachmittag. Max wacht fast am Tiefpunkt auf und shortet sofort fünf Aktien.
+s2|Dann steigen die Kurse wieder. Alle fünf Shorts enden im Minus.
+s3|Pünktlich wach hätte Max im Probelauf leicht im Plus gelegen. Bert hätte so oder so nichts gehandelt.
+s5|Das war das Börsenjahr. Wachen die Bots im neuen Jahr endlich pünktlich auf?

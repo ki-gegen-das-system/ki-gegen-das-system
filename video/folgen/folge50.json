@@ -1,0 +1,74 @@
+{
+ "folge": 50,
+ "titel": "TIPPS · 31.12.",
+ "datum": "2026-12-31",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "3.000 €",
+   "farbe": "gelb",
+   "symbol": null,
+   "zeilen": [
+    "3 neue Tipps · je 1.000 € Spielgeld",
+    "Fußball + Darts-WM Viertelfinale"
+   ],
+   "sprecher": [
+    {
+     "sag": "Dreitausend Euro Spielgeld auf drei neue Tipps.",
+     "zeig": "3.000 € Spielgeld auf 3 neue Tipps."
+    },
+    "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps sind von Claude."
+   ]
+  },
+  {
+   "typ": "kurt",
+   "max": 5,
+   "sprecher": [
+    {
+     "sag": "Kurt prüft zweiundzwanzig Spiele fürs Wochenende. Bei Chelsea gegen Newcastle bietet die Quote vier Komma sieben. Fair wäre vier Komma fünf.",
+     "zeig": "Kurt prüft 22 Spiele fürs Wochenende. Bei Chelsea gegen Newcastle bietet die Quote 4,70. Fair wäre 4,50."
+    },
+    {
+     "sag": "Also Tipp Newcastle. Ein Außenseiter, der nur in gut einem von fünf Fällen gewinnt.",
+     "zeig": "Also Tipp Newcastle. Ein Außenseiter, der nur in gut 1 von 5 Fällen gewinnt."
+    }
+   ]
+  },
+  {
+   "typ": "tipps",
+   "ids": [
+    "darts-20270101-2",
+    "darts-20270101-1",
+    "6776264263d5e568f589adf3611aea7b"
+   ],
+   "titel": "Offen · Fr 1.1. + So 3.1.",
+   "sprecher": [
+    {
+     "sag": "Dazu zwei Darts-Tipps fürs Viertelfinale an Neujahr. Joyce hat schon van Gerwen rausgeworfen. Anderson hat im ganzen Turnier erst einen Satz abgegeben.",
+     "zeig": "Dazu 2 Darts-Tipps fürs Viertelfinale an Neujahr. Joyce hat schon van Gerwen rausgeworfen. Anderson hat im ganzen Turnier erst 1 Satz abgegeben."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.5
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Darts: 8 Treffer, 6 Nieten · +440 €",
+    "3 Tipps offen – wie viele gehen durch?"
+   ],
+   "sprecher": [
+    {
+     "sag": "Kurt startet mit plus zwanzig Prozent ins neue Jahr. Wie viele der drei Tipps gehen durch?",
+     "zeig": "Kurt startet mit +20 % ins neue Jahr. Wie viele der 3 Tipps gehen durch?"
+    }
+   ]
+  }
+ ]
+}

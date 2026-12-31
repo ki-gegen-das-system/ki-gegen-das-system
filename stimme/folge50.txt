@@ -1,0 +1,7 @@
+# folge50 – automatisch aus video/folgen/folge50.json erzeugt
+s1|Dreitausend Euro Spielgeld auf drei neue Tipps.
+s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps sind von Claude.
+s2|Kurt prüft zweiundzwanzig Spiele fürs Wochenende. Bei Chelsea gegen Newcastle bietet die Quote vier Komma sieben. Fair wäre vier Komma fünf.
+s2|Also Tipp Newcastle. Ein Außenseiter, der nur in gut einem von fünf Fällen gewinnt.
+s3|Dazu zwei Darts-Tipps fürs Viertelfinale an Neujahr. Joyce hat schon van Gerwen rausgeworfen. Anderson hat im ganzen Turnier erst einen Satz abgegeben.
+s5|Kurt startet mit plus zwanzig Prozent ins neue Jahr. Wie viele der drei Tipps gehen durch?

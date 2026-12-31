@@ -1,0 +1,98 @@
+{
+ "folge": 49,
+ "titel": "TRADING · 31.12.",
+ "datum": "2026-12-31",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "−216 $",
+   "farbe": "rot",
+   "symbol": "SPY",
+   "zeilen": [
+    "Momentum-Max · 5 Shorts · 5 im Minus",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Minus zweihundertsechzehn Dollar am letzten Börsentag des Jahres.",
+     "zeig": "−216 $ am letzten Börsentag des Jahres."
+    },
+    {
+     "sag": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um neunzehn Uhr siebenunddreißig gestartet.",
+     "zeig": "Max ist ein mit KI gebauter Bot, er handelt Aktien mit Spielgeld. Heute hat GitHub ihn erst um 19:37 Uhr gestartet."
+    }
+   ]
+  },
+  {
+   "typ": "chart",
+   "symbol": "SPY",
+   "bot": "max",
+   "markierungen": [
+    {
+     "zeit": "19:37",
+     "text": "Bots wachen auf",
+     "links": true
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Der Markt fällt den ganzen Nachmittag. Max wacht fast am Tiefpunkt auf und shortet sofort fünf Aktien.",
+     "zeig": "Der Markt fällt den ganzen Nachmittag. Max wacht fast am Tiefpunkt auf und shortet sofort 5 Aktien."
+    },
+    {
+     "sag": "Dann steigen die Kurse wieder. Alle fünf Shorts enden im Minus.",
+     "zeig": "Dann steigen die Kurse wieder. Alle 5 Shorts enden im Minus."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "VERSCHLAFEN · was hat es gekostet?",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    "Max, Probelauf ab 16:30:",
+    {
+     "text": "7 Einstiege ≈ +30 $ (ohne Kosten)",
+     "farbe": "gruen"
+    },
+    {
+     "text": "echt ab 19:37: 5 Shorts −216 $",
+     "farbe": "rot"
+    },
+    "Bert: 0 Trades – im Probelauf auch 0",
+    {
+     "text": "Probelauf = keine echten Trades",
+     "farbe": "grau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Pünktlich wach hätte Max im Probelauf leicht im Plus gelegen. Bert hätte so oder so nichts gehandelt.",
+     "zeig": "Pünktlich wach hätte Max im Probelauf leicht im Plus gelegen. Bert hätte so oder so nichts gehandelt."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.0
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Bert 8×, Max 9× zu spät",
+    "Nächster Börsentag: Mo 4.1."
+   ],
+   "sprecher": [
+    {
+     "sag": "Das war das Börsenjahr. Wachen die Bots im neuen Jahr endlich pünktlich auf?",
+     "zeig": "Das war das Börsenjahr. Wachen die Bots im neuen Jahr endlich pünktlich auf?"
+    }
+   ]
+  }
+ ]
+}
