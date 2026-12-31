@@ -260,3 +260,7 @@ zeit,symbol,aktion,stueck,preis_usd,gewinn_usd,gewinn_prozent
 2026-12-31 19:38,MSFT,Short,16,455.07,,
 2026-12-31 19:38,AMZN,Short,3,268.70,,
 2026-12-31 20:30,AMZN,Eindecken,62,269.13,-25.79,-0.15
+2026-12-31 21:00,AAPL,Eindecken,54,336.87,-11.88,-0.07
+2026-12-31 21:30,SPY,Eindecken,25,723.07,-52.91,-0.29
+2026-12-31 21:30,QQQ,Eindecken,21,662.64,-65.43,-0.47
+2026-12-31 21:30,MSFT,Eindecken,29,457.13,-59.76,-0.45

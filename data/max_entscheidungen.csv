@@ -264,3 +264,6 @@ zeit,symbol,aktion,grund,preis_usd
 2026-12-31 19:37,AMZN,SHORT,"Ausbruch nach unten aus der Rauschzone: Kurs 268,43, Grenze 269,26 · 62 Stück · Hebel 1.3x",268.43
 2026-12-31 20:30,AMZN,EINDECKEN,"zurück in der Rauschzone: Kurs 269,37 | Zone 269,35–274,14, Ø 268,89",269.37
 2026-12-31 21:00,AAPL,EINDECKEN,"zurück in der Rauschzone: Kurs 336,80 | Zone 336,80–343,16, Ø 337,04",336.80
+2026-12-31 21:30,SPY,EINDECKEN,"zurück in der Rauschzone: Kurs 723,44 | Zone 722,40–735,53, Ø 722,39",723.44
+2026-12-31 21:30,QQQ,EINDECKEN,"zurück in der Rauschzone: Kurs 662,77 | Zone 661,88–676,07, Ø 661,38",662.77
+2026-12-31 21:30,MSFT,EINDECKEN,"zurück in der Rauschzone: Kurs 457,23 | Zone 456,54–467,03, Ø 456,13",457.23
