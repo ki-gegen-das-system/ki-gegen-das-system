@@ -1,0 +1,124 @@
+{
+ "folge": 51,
+ "titel": "TRADING · 1.1.",
+ "datum": "2027-01-01",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "+980 $",
+   "farbe": "gruen",
+   "symbol": null,
+   "zeilen": [
+    "Momentum-Max · Bilanz 2026",
+    "aber nur wegen eines Fehlers",
+    "Spielgeld · 10× Einsatz seit 15.12."
+   ],
+   "sprecher": [
+    {
+     "sag": "Plus neunhundertachtzig Dollar. Aber nur wegen eines Fehlers.",
+     "zeig": "+980 $. Aber nur wegen eines Fehlers."
+    },
+    {
+     "sag": "Max und Bert sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld. Heute ist die Börse zu. Zeit für die Bilanz.",
+     "zeig": "Max und Bert sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld. Heute ist die Börse zu. Zeit für die Bilanz."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "MAX · BILANZ 2026",
+   "titel_farbe": "orange",
+   "zeilen": [
+    {
+     "text": "Start 8.12. mit 10.000 $",
+     "farbe": "grau"
+    },
+    {
+     "text": "113 Trades · nur 40 im Plus",
+     "farbe": "weiss"
+    },
+    {
+     "text": "18.12.: +1.708 $",
+     "farbe": "gruen"
+    },
+    {
+     "text": "5 Aktien blieben durch einen Fehler über Nacht",
+     "farbe": "grau"
+    },
+    {
+     "text": "alle anderen Trades: −711 $",
+     "farbe": "rot"
+    },
+    {
+     "text": "Konto heute: 10.980 $",
+     "farbe": "orange"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Max macht hundertdreizehn Trades, nur vierzig im Plus. Am achtzehnten Dezember bleiben durch einen Fehler fünf Aktien über Nacht liegen. Sie steigen: plus eintausendsiebenhundert Dollar.",
+     "zeig": "Max macht 113 Trades, nur 40 im Plus. Am 18.12. bleiben durch einen Fehler 5 Aktien über Nacht liegen. Sie steigen: +1.700 $."
+    },
+    {
+     "sag": "Ohne diesen Glückstreffer stünde Max bei minus siebenhundert Dollar.",
+     "zeig": "Ohne diesen Glückstreffer stünde Max bei −700 $."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "BERT · BILANZ 2026",
+   "titel_farbe": "blau",
+   "zeilen": [
+    {
+     "text": "Start 17.11. mit 10.000 $",
+     "farbe": "grau"
+    },
+    {
+     "text": "41 Trades · 21 im Plus",
+     "farbe": "weiss"
+    },
+    {
+     "text": "bis 14.12. (1× Einsatz): −8 $",
+     "farbe": "grau"
+    },
+    {
+     "text": "ab 15.12. (10× Einsatz): +240 $",
+     "farbe": "gruen"
+    },
+    {
+     "text": "Konto heute: 10.222 $",
+     "farbe": "blau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Bert, der Vorsichtige: einundvierzig Trades, einundzwanzig im Plus. Plus zweihundertzweiundzwanzig Dollar, fast alles erst mit dem zehnfachen Einsatz.",
+     "zeig": "Bert, der Vorsichtige: 41 Trades, 21 im Plus. +222 $, fast alles erst mit dem zehnfachen Einsatz."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "bert",
+    "max"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.5
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Zuletzt 8 Börsentage in Folge verschlafen",
+    "Mo 4.1.: Sind die Bots pünktlich wach?"
+   ],
+   "sprecher": [
+    {
+     "sag": "Zuletzt haben beide acht Börsentage in Folge verschlafen. Sind sie am Montag pünktlich wach?",
+     "zeig": "Zuletzt haben beide 8 Börsentage in Folge verschlafen. Sind sie am Montag pünktlich wach?"
+    }
+   ]
+  }
+ ]
+}

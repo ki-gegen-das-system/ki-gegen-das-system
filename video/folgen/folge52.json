@@ -1,0 +1,102 @@
+{
+ "folge": 52,
+ "titel": "TIPPS · 1.1.",
+ "datum": "2027-01-01",
+ "szenen": [
+  {
+   "typ": "hook",
+   "gross": "−100 €",
+   "farbe": "rot",
+   "symbol": null,
+   "zeilen": [
+    "Darts-WM Viertelfinale · 1 Treffer, 1 Niete",
+    "Tipps von Claude · je 1.000 € Spielgeld"
+   ],
+   "sprecher": [
+    {
+     "sag": "Minus hundert Euro an Neujahr.",
+     "zeig": "−100 € an Neujahr."
+    },
+    "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps sind von Claude."
+   ]
+  },
+  {
+   "typ": "tipps",
+   "ids": [
+    "darts-20270101-2",
+    "darts-20270101-1"
+   ],
+   "titel": "Darts-WM · Viertelfinale 1.1.",
+   "sprecher": [
+    {
+     "sag": "Ross Smith zerlegt Gary Anderson fünf zu zwei, mit einem Schnitt von über hundertzwei Punkten. Minus tausend Euro.",
+     "zeig": "Ross Smith zerlegt Gary Anderson 5:2, mit einem Schnitt von über 102 Punkten. −1.000 €."
+    },
+    {
+     "sag": "Dafür schlägt Joyce Soutar fünf zu eins. Plus neunhundert Euro.",
+     "zeig": "Dafür schlägt Joyce Soutar 5:1. +900 €."
+    }
+   ]
+  },
+  {
+   "typ": "text",
+   "titel": "KEIN DARTS-TIPP FÜRS HALBFINALE",
+   "titel_farbe": "gelb",
+   "zeilen": [
+    {
+     "text": "Sa 2.1.: Smith – Joyce",
+     "farbe": "weiss"
+    },
+    {
+     "text": "Smith klarer Favorit · Quote zu niedrig",
+     "farbe": "grau"
+    },
+    {
+     "text": "2. Halbfinale: Paarung noch offen",
+     "farbe": "weiss"
+    },
+    {
+     "text": "Regel: nur Quoten 1,50–3,00",
+     "farbe": "grau"
+    }
+   ],
+   "sprecher": [
+    {
+     "sag": "Fürs Halbfinale gibt es keinen Darts-Tipp. Smith ist gegen Joyce zu klarer Favorit, und beim zweiten Halbfinale stand die Paarung noch nicht fest.",
+     "zeig": "Fürs Halbfinale gibt es keinen Darts-Tipp. Smith ist gegen Joyce zu klarer Favorit, und beim 2. Halbfinale stand die Paarung noch nicht fest."
+    }
+   ]
+  },
+  {
+   "typ": "kurt",
+   "max": 5,
+   "sprecher": [
+    {
+     "sag": "Kurt prüft sechs Fußballspiele für Sonntag. Kein Tipp, nirgends genug Value.",
+     "zeig": "Kurt prüft 6 Fußballspiele für Sonntag. Kein Tipp, nirgends genug Value."
+    }
+   ]
+  },
+  {
+   "typ": "stand",
+   "bots": [
+    "kurt"
+   ],
+   "sprecher": [],
+   "min_dauer": 2.5
+  },
+  {
+   "typ": "frage",
+   "zeilen": [
+    "Darts: 9 Treffer, 7 Nieten · +340 €",
+    "So 3.1.: Newcastle bei Chelsea – trifft Kurt?"
+   ],
+   "sprecher": [
+    {
+     "sag": "Offen ist noch Kurts Tipp auf Newcastle bei Chelsea am Sonntag. Trifft der Außenseiter?",
+     "zeig": "Offen ist noch Kurts Tipp auf Newcastle bei Chelsea am Sonntag. Trifft der Außenseiter?"
+    }
+   ]
+  }
+ ]
+}
