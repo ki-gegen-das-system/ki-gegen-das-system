@@ -37,7 +37,7 @@ Deshalb:
 ## Schon getestet (nicht wiederholen, siehe forschung/LOG.md)
 Rauschzonen-Momentum (Max), ORB (fest, QQQ-Regel, Stocks in Play), RSI(2) intraday, Gaps, Schlussstunde, Querschnitt
 seit Eröffnung, Krypto-Rauschzone 24/7, ML (Gradient Boosting 30 Min.), Bert 1.0/2.0 und Varianten,
-Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Risikoparität SPY/TLT/GLD/DBC, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien), Umsatz-Schock (alle US-Aktien), Saisonalität im Querschnitt (alle US-Aktien, nur 1–7 Vorjahre), „Sell in May“ / Halloween-Effekt (ETFs), Verfallswoche / Opex-Woche (ETFs), IBS-Umkehr (Index-ETFs), Monatsende bei Anleihen (TLT/IEF/LQD/TIP), Umschichtungs-Druck Aktien/Anleihen am Monatsende, Drift vor Fed-Entscheidungen (Pre-FOMC).
+Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rotation (Tagesbasis), Über Nacht/Wochenende, Volatilitäts-Regime (Steuerung, VIXY-Ampel), Krypto-Trendfolge Tagesbasis, Hebel-ETFs mit 200-Tage-Linie, Risikoparität SPY/TLT/GLD/DBC, Doppel-Momentum (Antonacci), Wochen-Umkehr im Querschnitt (große Aktien), VIXY leer (Volatilitäts-Prämie), Drift nach Sprung über Nacht (PEAD-Ersatz, auch auf allen US-Aktien), Nähe zum 52-Wochen-Hoch (alle US-Aktien), Querschnitts-Momentum 12−1 (alle US-Aktien), Niedrige Schwankung / Low-Vol (alle US-Aktien), Kurzfristige Umkehr 1 Monat (alle US-Aktien), Umsatz-Schock (alle US-Aktien), Saisonalität im Querschnitt (alle US-Aktien, nur 1–7 Vorjahre), „Sell in May“ / Halloween-Effekt (ETFs), Verfallswoche / Opex-Woche (ETFs), IBS-Umkehr (Index-ETFs), Monatsende bei Anleihen (TLT/IEF/LQD/TIP), Umschichtungs-Druck Aktien/Anleihen am Monatsende, Drift vor Fed-Entscheidungen (Pre-FOMC), Vorlauf große → kleine Aktien (SPY → IWM).
 
 ## Ideen-Liste (abarbeiten, Ergebnis hier abhaken, neue Ideen ergänzen)
 - [x] (08.12. ✗, Sharpe Entw +0,08 / Prüf −1,32) Pairs Trading (Abstand in Standardabweichungen, Rückkehr zur Mitte): KO/PEP, V/MA, XOM/CVX, HD/LOW, UPS/FDX,
@@ -143,12 +143,21 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
       Umschichtungs-Druck am Monatsende (Harvey/Mazzoleni/Melone 2025): letzte 5 Tage gegen den Monats-Gewinner SPY vs. TLT.
       Code: forschung/umschichtung.py. → **Baustein-Anwärter 2** für „Kombinationen“.
 
-- [ ] (neu 31.12.) Vorlauf große → kleine Aktien („Lead-Lag“, Lo/MacKinlay 1990) auf tage.npz: Kleine Werte reagieren verzögert
+- [x] (01.01. ✗, Sharpe −0,29 / +0,28 / −1,53 < SPY; Steigung t −0,4 / −0,0 / +0,4 → kein Nachziehen) (neu 31.12.) Vorlauf große → kleine Aktien („Lead-Lag“, Lo/MacKinlay 1990) auf tage.npz: Kleine Werte reagieren verzögert
       auf Nachrichten. Regel: Ist SPY am Tag t (Schluss→Schluss) um mehr als +1 % gestiegen und IWM um weniger als SPY, IWM ab
       Eröffnung t+1 bis Schluss t+1 kaufen; spiegelbildlich bei −1 % leer. Werte fest: SPY → IWM. Kosten 1 bp je Seite, x2,
       Leihgebühr. Teil B: Steigung der IWM-Eröffnung→Schluss-Rendite (t+1) auf (SPY − IWM) am Tag t, t-Wert je Zeitraum.
       Nachbarn: Schwelle 0,5 % / 1,5 %; nur lang; QQQ → IWM; DIA → IWM. Vorsicht: Effekt steckt evtl. nur in der Nacht
       (Eröffnungs-Sprung) → dann nicht handelbar. Ehrlich: bekannte Studie von 1990, dürfte heute schwach sein.
+      Code: forschung/leadlag.py
+
+- [ ] (neu 01.01.) Kredit-Signal („Anleihen führen Aktien“, vgl. Kwan 1996 / Gilchrist-Zakrajšek 2012) auf tage.npz: Ist am
+      Wochenschluss (letzter Handelstag der Woche) die 20-Tage-Rendite von HYG (Hochzins-Anleihen) größer als die von IEF
+      (Staatsanleihen), in der Folgewoche SPY halten, sonst IEF. Wechsel zur nächsten Eröffnung. Werte fest: HYG, IEF, SPY.
+      Kosten 1 bp je Seite, x2. Vergleich: SPY halten (Sharpe!) und 60/40 SPY/IEF. Teil B: Ø SPY-Wochenrendite nach
+      Signal „an“ minus „aus“, t-Wert je Zeitraum. Nachbarn: 10 / 40 Tage; Bargeld statt IEF; LQD statt HYG. Unterschied zu
+      Idee 4 (Trendfolge): Signal kommt aus dem Kreditmarkt, nicht aus dem eigenen Kurs. Ehrlich: wenige Wechsel möglich →
+      Trades prüfen (≥ 100 über alles); Gefahr, dass es nur eine verkappte Trendfolge ist (Korrelation mit SPY-Trend zeigen).
 
 ## Ablauf pro Tag (max. 60 Min. – Uhrzeit am Anfang mit `date` merken, bei 50 Min. abschließen)
 1. Repo holen, `forschung/SUCHE.md` und das Ende von `forschung/LOG.md` lesen.
@@ -163,4 +172,4 @@ Pairs Trading, RSI(2)-Umkehr Tagesbasis, Monatswechsel/Feiertag, Trendfolge/Rota
 6. Bot-Code (bert.py, max.py, kurt.py, Workflows der Bots) nie ändern. Neue Bots/Umstellungen nur mit Mikas OK.
 
 ## Versuchs-Zähler
-Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 31.12.2026: **397**. Weiter zählen im Abschnitt „Tägliche Suche“.
+Bis 25.11.2026: ca. 152 Varianten (siehe LOG.md). Stand 01.01.2027: **407**. Weiter zählen im Abschnitt „Tägliche Suche“.

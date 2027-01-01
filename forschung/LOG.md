@@ -1049,3 +1049,29 @@ STATUS 2026-12-30: nichts Gutes gefunden (heute: Umschichtungs-Druck am Monatsen
   Versuche: Haupt + x2 + B + 4 Nachbarn + B alle = 8 → Zähler 397. Code: forschung/fed_tage.py (Daten: tage.npz + daten/fomc.csv).
   Offen: Querschnitts-Ideen brauchen „Forschung: Daten laden“ (teil=scanner, ca. 75 Min.). Neue Idee 28 (Lead-Lag) aufgeschrieben.
 STATUS 2026-12-31: nichts Gutes gefunden (heute: Drift vor Fed-Entscheidungen – 86 Fed-Tage 2016–2026, kein Effekt mehr, Sharpe 0,30 / −0,13 / −0,65)
+
+### 01.01. – Idee 28: Vorlauf große → kleine Aktien („Lead-Lag“, Lo/MacKinlay 1990) (Regel VOR dem Rechnen festgelegt, wie am 31.12. in SUCHE.md)
+- Werte fest: Signal SPY (groß) → gehandelt IWM (klein). Daten tage.npz, Zeiträume Entw 2016–2022 / Prüf 2023–2024 / Rest 2025–2026.
+- Hauptregel: Tag t Schluss→Schluss: SPY > +1 % UND IWM < SPY → IWM kaufen Eröffnung t+1, verkaufen Schluss t+1.
+  Spiegelbild: SPY < −1 % UND IWM > SPY → IWM leer Eröffnung t+1 bis Schluss t+1 (nur im Tag, darum keine Leihgebühr über Nacht).
+- Kosten 1 bp je Seite (ETF), Test x2. Vergleich: SPY halten + IWM halten (Sharpe). Hürde SUCHE.md Punkt 6.
+- Teil B: Steigung der IWM-Eröffnung→Schluss-Rendite (t+1) auf (SPY − IWM) am Tag t, t-Wert je Zeitraum (alle Tage).
+- Nachbarn: Schwelle 0,5 % / 1,5 %; nur lang; QQQ → IWM; DIA → IWM. Diagnose (nicht handelbar): dasselbe Signal, aber
+  IWM-Rendite über Nacht (Schluss t → Eröffnung t+1) – zeigt, ob der Effekt schon im Eröffnungs-Sprung steckt.
+- **Ergebnis Idee 28:** ✗ kein Kandidat. Vergleich: SPY halten Sharpe 0,59 / 1,73 / 0,70; IWM halten 0,40 / 0,68 / 0,61.
+  - Hauptregel (SPY > +1 % und IWM zurück → IWM lang; SPY < −1 % und IWM besser → IWM leer; Eröffnung→Schluss t+1):
+    Sharpe **−0,29 / +0,28 / −1,53**, Endwert −15,6 / +2,4 / −17,1 %, größter Einbruch −25 / −7 / −20 %, Trades 172 / 45 / 45 (262).
+    Jahre 2016 +1,8, 2017 +0,3, 2018 −0,8, 2019 −1,2, 2020 −7,8, 2021 −4,7, 2022 −4,0, 2023 +1,4, 2024 +1,0, 2025 −12,6,
+    2026 −5,2 % (4 von 11 im Plus). Kosten x2: −0,35 / +0,18 / −1,60.
+  - Teil B (Steigung IWM Eröffn→Schluss t+1 auf SPY−IWM am Tag t, alle Tage): −0,014 (t −0,4, n 1761) / −0,002 (t −0,0, n 502) /
+    +0,032 (t +0,4, n 483) → kein Vorlauf messbar.
+  - Nachbarn: Schwelle 0,5 % −0,87 / +0,60 / −1,06; Schwelle 1,5 % −0,01 / −0,60 / −1,43; nur lang −0,52 / −0,04 / −1,02;
+    QQQ → IWM −0,83 / +0,21 / −0,67; DIA → IWM −0,22 / +1,44 / −2,01 (Prüf nur 22 Trades, Zufall).
+  - Diagnose Nacht (Schluss t → Eröffnung t+1, nicht handelbar): −0,23 / −0,01 / −0,28, Steigung −0,04 (t −1,4 / −0,8 / −0,9)
+    → auch im Eröffnungs-Sprung kein Nachziehen; eher bleibt IWM leicht weiter zurück.
+  - Urteil: Durchgefallen, klar. Der Effekt von 1990 galt für einzelne, selten gehandelte Kleinwerte; der IWM-ETF selbst wird
+    sekündlich gegen SPY arbitriert – da zieht nichts nach. Für den Kanal: „Große Aktien steigen – ziehen die Kleinen morgen
+    nach? Der Bot hat 262 Fälle nachgerechnet: nein.“
+  Versuche: Haupt + x2 + B + 5 Nachbarn + 2 Diagnosen = 10 → Zähler 407. Code: forschung/leadlag.py (Daten: tage.npz).
+  Neue Idee 29 (Kredit-Signal HYG vs. IEF) aufgeschrieben. Querschnitts-Ideen brauchen weiter „Forschung: Daten laden“ (teil=scanner).
+STATUS 2027-01-01: nichts Gutes gefunden (heute: Vorlauf große → kleine Aktien SPY → IWM – kein Nachziehen messbar, Sharpe −0,29 / +0,28 / −1,53)
