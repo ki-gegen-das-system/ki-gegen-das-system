@@ -570,7 +570,16 @@
     "98c1ced08a0ac8a0b3456f9d863eaae4|tore",
     "98c1ced08a0ac8a0b3456f9d863eaae4",
     "d66b00c3bac71ea081458cfe0c9213c8",
-    "14aa97859c7975865ba92d0bcedc91c3"
+    "14aa97859c7975865ba92d0bcedc91c3",
+    "b5903f892ee330960d3215c42390d6af",
+    "b8be5d6fc3274b3e4ab7f0d8b405a186|tore",
+    "b8be5d6fc3274b3e4ab7f0d8b405a186",
+    "6c6e37e9f543534624f7d133c221021f|tore",
+    "6c6e37e9f543534624f7d133c221021f",
+    "b55726d50de69aed81b7f557d280e5fe|tore",
+    "b55726d50de69aed81b7f557d280e5fe",
+    "38cfbed2cdabbe641819359c89c516a3",
+    "848908992ab1814b4f18ee9c32d9d3e0"
   ],
   "kandidaten": {
     "13207f9928ae7f8b9c7649a7cd22d9db": {
@@ -946,6 +955,72 @@
       "quote": 2.8,
       "fair": 0.34301246149491665,
       "value": 0.9604348921857666
+    },
+    "b5903f892ee330960d3215c42390d6af": {
+      "liga": "La Liga",
+      "liga_key": "soccer_spain_la_liga",
+      "heim": "Real Racing Club de Santander",
+      "gast": "Athletic Bilbao",
+      "anstoss": "2027-01-03T17:30:00Z",
+      "tipp": "Real Racing Club de Santander",
+      "quote": 4.7,
+      "fair": 0.2159584920140544,
+      "value": 1.0150049124660556
+    },
+    "b8be5d6fc3274b3e4ab7f0d8b405a186": {
+      "liga": "La Liga",
+      "liga_key": "soccer_spain_la_liga",
+      "heim": "Málaga",
+      "gast": "Elche CF",
+      "anstoss": "2027-01-03T17:30:00Z",
+      "tipp": "Elche CF",
+      "quote": 2.8,
+      "fair": 0.3504930327067552,
+      "value": 0.9813804915789145
+    },
+    "6c6e37e9f543534624f7d133c221021f": {
+      "liga": "La Liga",
+      "liga_key": "soccer_spain_la_liga",
+      "heim": "Celta Vigo",
+      "gast": "Deportivo La Coruña",
+      "anstoss": "2027-01-03T20:00:00Z",
+      "tipp": "Celta Vigo",
+      "quote": 1.95,
+      "fair": 0.5071609809739397,
+      "value": 0.9889639128991824
+    },
+    "b55726d50de69aed81b7f557d280e5fe": {
+      "liga": "Serie A",
+      "liga_key": "soccer_italy_serie_a",
+      "heim": "Bologna",
+      "gast": "Juventus",
+      "anstoss": "2027-01-03T19:45:00Z",
+      "tipp": "Juventus",
+      "quote": 2.09,
+      "fair": 0.4849278115133028,
+      "value": 1.0134991260628028
+    },
+    "38cfbed2cdabbe641819359c89c516a3": {
+      "liga": "Ligue 1",
+      "liga_key": "soccer_france_ligue_one",
+      "heim": "RC Lens",
+      "gast": "Paris Saint Germain",
+      "anstoss": "2027-01-03T19:45:00Z",
+      "tipp": "Paris Saint Germain",
+      "quote": 1.66,
+      "fair": 0.6071982418557781,
+      "value": 1.0079490814805916
+    },
+    "848908992ab1814b4f18ee9c32d9d3e0": {
+      "liga": "Primeira Liga",
+      "liga_key": "soccer_portugal_primeira_liga",
+      "heim": "Vitória SC",
+      "gast": "Rio Ave FC",
+      "anstoss": "2027-01-03T20:30:00Z",
+      "tipp": "Vitória SC",
+      "quote": 1.56,
+      "fair": 0.6349821271513992,
+      "value": 0.9905721183561829
     }
   },
   "notfall_wochenenden": [
@@ -954,6 +1029,7 @@
     "2026-12-04",
     "2026-12-11",
     "2026-12-18",
-    "2026-12-25"
+    "2026-12-25",
+    "2027-01-01"
   ]
 }

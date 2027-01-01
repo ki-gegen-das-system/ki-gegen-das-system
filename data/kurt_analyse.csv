@@ -560,3 +560,12 @@ zeit,liga,heim,gast,anstoss,bester_tipp,quote,faire_chance_prozent,faire_quote,v
 2026-12-31 18:02,Ligue 1,Lille,Strasbourg,2027-01-03 17:15,Lille,1.96,50.2,1.99,-1.6,21,kein Tipp,kein Value (bester Tipp Lille nur -1.6 %)
 2026-12-31 18:02,Primeira Liga,Sporting Lisbon,Santa Clara,2027-01-02 21:30,Sporting Lisbon,1.33,74.0,1.35,-1.5,17,kein Tipp,kein Value (bester Tipp Sporting Lisbon nur -1.5 %)
 2026-12-31 18:02,Primeira Liga,Moreirense FC,Académico de Viseu,2027-01-03 16:30,Académico de Viseu,2.80,34.3,2.92,-4.0,18,kein Tipp,kein Value (bester Tipp Académico de Viseu nur -4.0 %)
+2027-01-01 18:12,La Liga,Real Racing Club de Santander,Athletic Bilbao,2027-01-03 18:30,Real Racing Club de Santander,4.70,21.6,4.63,+1.5,19,kein Tipp,kein Value (bester Tipp Real Racing Club de Santander nur +1.5 %) · alte Rechnung: Tipp Real Racing Club de Santander (Value +4.7 %)
+2027-01-01 18:12,La Liga,Málaga,Elche CF,2027-01-03 18:30,"Über 2,5 Tore",1.79,54.8,1.82,-1.9,12,kein Tipp (Tore),"kein Value (bester Tore-Tipp Über 2,5 Tore nur -1.9 %)"
+2027-01-01 18:12,La Liga,Málaga,Elche CF,2027-01-03 18:30,Elche CF,2.80,35.0,2.85,-1.9,19,kein Tipp,kein Value (bester Tipp Elche CF nur -1.9 %)
+2027-01-01 18:12,La Liga,Celta Vigo,Deportivo La Coruña,2027-01-03 21:00,"Unter 2,5 Tore",1.81,53.7,1.86,-2.8,13,kein Tipp (Tore),"kein Value (bester Tore-Tipp Unter 2,5 Tore nur -2.8 %)"
+2027-01-01 18:12,La Liga,Celta Vigo,Deportivo La Coruña,2027-01-03 21:00,Celta Vigo,1.95,50.7,1.97,-1.1,19,kein Tipp,kein Value (bester Tipp Celta Vigo nur -1.1 %)
+2027-01-01 18:12,Serie A,Bologna,Juventus,2027-01-03 20:45,"Über 2,5 Tore",2.22,43.9,2.28,-2.6,15,kein Tipp (Tore),"kein Value (bester Tore-Tipp Über 2,5 Tore nur -2.6 %)"
+2027-01-01 18:12,Serie A,Bologna,Juventus,2027-01-03 20:45,Juventus,2.09,48.5,2.06,+1.3,23,kein Tipp,kein Value (bester Tipp Juventus nur +1.3 %)
+2027-01-01 18:12,Ligue 1,RC Lens,Paris Saint Germain,2027-01-03 20:45,Paris Saint Germain,1.66,60.7,1.65,+0.8,21,kein Tipp,kein Value (bester Tipp Paris Saint Germain nur +0.8 %)
+2027-01-01 18:12,Primeira Liga,Vitória SC,Rio Ave FC,2027-01-03 21:30,Vitória SC,1.56,63.5,1.57,-0.9,18,kein Tipp,kein Value (bester Tipp Vitória SC nur -0.9 %)
