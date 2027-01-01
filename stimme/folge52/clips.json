@@ -1,0 +1,68 @@
+{
+ "stimme": "chatterbox",
+ "clips": [
+  {
+   "szene": "s1",
+   "datei": "01.wav",
+   "dauer": 3.52,
+   "text": "Minus hundert Euro an Neujahr.",
+   "hash": "a6f22f325287a207c2e9b449edba9d7419c39b4c",
+   "pruefung": 0.5,
+   "woerter": []
+  },
+  {
+   "szene": "s1",
+   "datei": "02.wav",
+   "dauer": 6.679,
+   "text": "Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-Tipps sind von Claude.",
+   "hash": "1deb7429622f317e7a169bb002b4fc1c429684d3",
+   "pruefung": 0.5,
+   "woerter": []
+  },
+  {
+   "szene": "s2",
+   "datei": "03.wav",
+   "dauer": 8.048,
+   "text": "Ross Smith zerlegt Gary Anderson fünf zu zwei, mit einem Schnitt von über hundertzwei Punkten. Minus tausend Euro.",
+   "hash": "5ec3f977af216baa6778ed1d2090fe8e15433d24",
+   "pruefung": 0.5,
+   "woerter": []
+  },
+  {
+   "szene": "s2",
+   "datei": "04.wav",
+   "dauer": 4.915,
+   "text": "Dafür schlägt Joyce Soutar fünf zu eins. Plus neunhundert Euro.",
+   "hash": "cd20871c857f9aaf0ffef0973ff082044d5b298d",
+   "pruefung": 0.5,
+   "woerter": []
+  },
+  {
+   "szene": "s3",
+   "datei": "05.wav",
+   "dauer": 9.369,
+   "text": "Fürs Halbfinale gibt es keinen Darts-Tipp. Smith ist gegen Joyce zu klarer Favorit, und beim zweiten Halbfinale stand die Paarung noch nicht fest.",
+   "hash": "edbafc1dc71053c22a673f8158ae5bafebf52b3c",
+   "pruefung": 0.5,
+   "woerter": []
+  },
+  {
+   "szene": "s4",
+   "datei": "06.wav",
+   "dauer": 6.36,
+   "text": "Kurt prüft sechs Fußballspiele für Sonntag. Kein Tipp, nirgends genug Value.",
+   "hash": "f2bf85ad512f061bf8fabf95e41412cd584797ff",
+   "pruefung": 0.5,
+   "woerter": []
+  },
+  {
+   "szene": "s6",
+   "datei": "07.wav",
+   "dauer": 5.802,
+   "text": "Offen ist noch Kurts Tipp auf Newcastle bei Chelsea am Sonntag. Trifft der Außenseiter?",
+   "hash": "99b28b8d6af6f87b56072822813056e92fa2c3c1",
+   "pruefung": 0.5,
+   "woerter": []
+  }
+ ]
+}

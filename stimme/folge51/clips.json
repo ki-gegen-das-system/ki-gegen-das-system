@@ -1,0 +1,59 @@
+{
+ "stimme": "chatterbox",
+ "clips": [
+  {
+   "szene": "s1",
+   "datei": "01.wav",
+   "dauer": 4.405,
+   "text": "Plus neunhundertachtzig Dollar. Aber nur wegen eines Fehlers.",
+   "hash": "93b76eeede2cccddc39217cc04cd876197a20915",
+   "pruefung": 0.5,
+   "woerter": []
+  },
+  {
+   "szene": "s1",
+   "datei": "02.wav",
+   "dauer": 8.38,
+   "text": "Max und Bert sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld. Heute ist die Börse zu. Zeit für die Bilanz.",
+   "hash": "980b2003cea9b37f8a98ff18dc977a9751f51d46",
+   "pruefung": 0.5,
+   "woerter": []
+  },
+  {
+   "szene": "s2",
+   "datei": "03.wav",
+   "dauer": 12.45,
+   "text": "Max macht hundertdreizehn Trades, nur vierzig im Plus. Am achtzehnten Dezember bleiben durch einen Fehler fünf Aktien über Nacht liegen. Sie steigen: plus eintausendsiebenhundert Dollar.",
+   "hash": "6113062fb2a3a04d19fc32e296b39a4f5413664b",
+   "pruefung": 0.5,
+   "woerter": []
+  },
+  {
+   "szene": "s2",
+   "datei": "04.wav",
+   "dauer": 4.987,
+   "text": "Ohne diesen Glückstreffer stünde Max bei minus siebenhundert Dollar.",
+   "hash": "735ea326da467927336982dcbca9506acb4c1dd5",
+   "pruefung": 0.5,
+   "woerter": []
+  },
+  {
+   "szene": "s3",
+   "datei": "05.wav",
+   "dauer": 10.23,
+   "text": "Bert, der Vorsichtige: einundvierzig Trades, einundzwanzig im Plus. Plus zweihundertzweiundzwanzig Dollar, fast alles erst mit dem zehnfachen Einsatz.",
+   "hash": "d5e402e273160076dac6891371ad704a677a1ebd",
+   "pruefung": 0.5,
+   "woerter": []
+  },
+  {
+   "szene": "s5",
+   "datei": "06.wav",
+   "dauer": 6.506,
+   "text": "Zuletzt haben beide acht Börsentage in Folge verschlafen. Sind sie am Montag pünktlich wach?",
+   "hash": "de9ee2d872b307791cec8efd0707f587294bd94b",
+   "pruefung": 0.5,
+   "woerter": []
+  }
+ ]
+}
