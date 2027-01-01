@@ -4,5 +4,4 @@ s1|Kurt ist ein mit KI gebauter Bot, er tippt Fußball mit Spielgeld. Die Darts-
 s2|Ross Smith zerlegt Gary Anderson fünf zu zwei, mit einem Schnitt von über hundertzwei Punkten. Minus tausend Euro.
 s2|Dafür schlägt Joyce Soutar fünf zu eins. Plus neunhundert Euro.
 s3|Fürs Halbfinale gibt es keinen Darts-Tipp. Smith ist gegen Joyce zu klarer Favorit, und beim zweiten Halbfinale stand die Paarung noch nicht fest.
-s4|Kurt prüft sechs Fußballspiele für Sonntag. Kein Tipp, nirgends genug Value.
-s6|Offen ist noch Kurts Tipp auf Newcastle bei Chelsea am Sonntag. Trifft der Außenseiter?
+s5|Offen ist noch Kurts Tipp auf Newcastle bei Chelsea am Sonntag. Trifft der Außenseiter?

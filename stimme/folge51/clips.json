@@ -29,29 +29,11 @@
    "woerter": []
   },
   {
-   "szene": "s2",
-   "datei": "04.wav",
-   "dauer": 4.987,
-   "text": "Ohne diesen Glückstreffer stünde Max bei minus siebenhundert Dollar.",
-   "hash": "735ea326da467927336982dcbca9506acb4c1dd5",
-   "pruefung": 0.5,
-   "woerter": []
-  },
-  {
    "szene": "s3",
    "datei": "05.wav",
    "dauer": 10.23,
    "text": "Bert, der Vorsichtige: einundvierzig Trades, einundzwanzig im Plus. Plus zweihundertzweiundzwanzig Dollar, fast alles erst mit dem zehnfachen Einsatz.",
    "hash": "d5e402e273160076dac6891371ad704a677a1ebd",
-   "pruefung": 0.5,
-   "woerter": []
-  },
-  {
-   "szene": "s5",
-   "datei": "06.wav",
-   "dauer": 6.506,
-   "text": "Zuletzt haben beide acht Börsentage in Folge verschlafen. Sind sie am Montag pünktlich wach?",
-   "hash": "de9ee2d872b307791cec8efd0707f587294bd94b",
    "pruefung": 0.5,
    "woerter": []
   }

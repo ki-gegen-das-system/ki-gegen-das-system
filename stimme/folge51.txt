@@ -2,6 +2,4 @@
 s1|Plus neunhundertachtzig Dollar. Aber nur wegen eines Fehlers.
 s1|Max und Bert sind mit KI gebaute Bots, sie handeln Aktien mit Spielgeld. Heute ist die Börse zu. Zeit für die Bilanz.
 s2|Max macht hundertdreizehn Trades, nur vierzig im Plus. Am achtzehnten Dezember bleiben durch einen Fehler fünf Aktien über Nacht liegen. Sie steigen: plus eintausendsiebenhundert Dollar.
-s2|Ohne diesen Glückstreffer stünde Max bei minus siebenhundert Dollar.
 s3|Bert, der Vorsichtige: einundvierzig Trades, einundzwanzig im Plus. Plus zweihundertzweiundzwanzig Dollar, fast alles erst mit dem zehnfachen Einsatz.
-s5|Zuletzt haben beide acht Börsentage in Folge verschlafen. Sind sie am Montag pünktlich wach?

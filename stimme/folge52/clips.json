@@ -47,16 +47,7 @@
    "woerter": []
   },
   {
-   "szene": "s4",
-   "datei": "06.wav",
-   "dauer": 6.36,
-   "text": "Kurt prüft sechs Fußballspiele für Sonntag. Kein Tipp, nirgends genug Value.",
-   "hash": "f2bf85ad512f061bf8fabf95e41412cd584797ff",
-   "pruefung": 0.5,
-   "woerter": []
-  },
-  {
-   "szene": "s6",
+   "szene": "s5",
    "datei": "07.wav",
    "dauer": 5.802,
    "text": "Offen ist noch Kurts Tipp auf Newcastle bei Chelsea am Sonntag. Trifft der Außenseiter?",

@@ -58,10 +58,6 @@
     {
      "sag": "Max macht hundertdreizehn Trades, nur vierzig im Plus. Am achtzehnten Dezember bleiben durch einen Fehler fünf Aktien über Nacht liegen. Sie steigen: plus eintausendsiebenhundert Dollar.",
      "zeig": "Max macht 113 Trades, nur 40 im Plus. Am 18.12. bleiben durch einen Fehler 5 Aktien über Nacht liegen. Sie steigen: +1.700 $."
-    },
-    {
-     "sag": "Ohne diesen Glückstreffer stünde Max bei minus siebenhundert Dollar.",
-     "zeig": "Ohne diesen Glückstreffer stünde Max bei −700 $."
     }
    ]
   },
@@ -113,12 +109,8 @@
     "Zuletzt 8 Börsentage in Folge verschlafen",
     "Mo 4.1.: Sind die Bots pünktlich wach?"
    ],
-   "sprecher": [
-    {
-     "sag": "Zuletzt haben beide acht Börsentage in Folge verschlafen. Sind sie am Montag pünktlich wach?",
-     "zeig": "Zuletzt haben beide 8 Börsentage in Folge verschlafen. Sind sie am Montag pünktlich wach?"
-    }
-   ]
+   "sprecher": [],
+   "min_dauer": 3.5
   }
  ]
 }

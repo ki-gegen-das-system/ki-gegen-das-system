@@ -68,16 +68,6 @@
    ]
   },
   {
-   "typ": "kurt",
-   "max": 5,
-   "sprecher": [
-    {
-     "sag": "Kurt prüft sechs Fußballspiele für Sonntag. Kein Tipp, nirgends genug Value.",
-     "zeig": "Kurt prüft 6 Fußballspiele für Sonntag. Kein Tipp, nirgends genug Value."
-    }
-   ]
-  },
-  {
    "typ": "stand",
    "bots": [
     "kurt"
