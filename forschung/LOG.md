@@ -1075,3 +1075,32 @@ STATUS 2026-12-31: nichts Gutes gefunden (heute: Drift vor Fed-Entscheidungen �
   Versuche: Haupt + x2 + B + 5 Nachbarn + 2 Diagnosen = 10 → Zähler 407. Code: forschung/leadlag.py (Daten: tage.npz).
   Neue Idee 29 (Kredit-Signal HYG vs. IEF) aufgeschrieben. Querschnitts-Ideen brauchen weiter „Forschung: Daten laden“ (teil=scanner).
 STATUS 2027-01-01: nichts Gutes gefunden (heute: Vorlauf große → kleine Aktien SPY → IWM – kein Nachziehen messbar, Sharpe −0,29 / +0,28 / −1,53)
+
+### 02.01. – Idee 29: Kredit-Signal „Anleihen führen Aktien“ (HYG vs. IEF, vgl. Kwan 1996 / Gilchrist-Zakrajšek 2012) (Regel VOR dem Rechnen festgelegt, wie am 01.01. in SUCHE.md)
+- Werte fest: HYG (Hochzins), IEF (Staatsanleihen 7–10 J.), SPY. Daten tage.npz (bis 07.12.2026), Zeiträume Entw 2016–2022 / Prüf 2023–2024 / Rest 2025–2026.
+- Hauptregel: am letzten Handelstag jeder Kalenderwoche zum Schluss: 20-Tage-Rendite HYG > 20-Tage-Rendite IEF → in der
+  Folgewoche SPY halten, sonst IEF. Wechsel zur Eröffnung des nächsten Handelstags (keine Zukunftsinfo).
+- Kosten 1 bp je Seite (Wechsel = Verkauf + Kauf), Test x2. Trades = Anzahl Wechsel. Kurse ohne Ausschüttungen (wie bisher);
+  Diagnose mit geschätzten Ausschüttungen (SPY 1,6 %, IEF 2,3 %, HYG 5,5 %, LQD 4 % p. a., täglich verteilt).
+- Vergleich: SPY halten (Sharpe) und 60/40 SPY/IEF (täglich ausgeglichen). Hürde SUCHE.md Punkt 6.
+- Teil B: Ø SPY-Wochenrendite (Eröffnung nach Signal → Eröffnung nach nächstem Signal) nach Signal „an“ minus „aus“, t-Wert je Zeitraum.
+- Nachbarn: 10 / 40 Tage; Bargeld statt IEF; LQD statt HYG. Diagnose: eigene SPY-Trendregel (SPY 20 Tage > 0 → SPY, sonst IEF)
+  und Übereinstimmung der beiden Signale (verkappte Trendfolge?).
+- **Ergebnis Idee 29:** ✗ kein Kandidat. Vergleich: SPY halten Sharpe 0,59 / 1,73 / 0,70; 60/40 SPY/IEF 0,55 / 1,49 / 0,66.
+  - Hauptregel (HYG 20 T > IEF 20 T → SPY, sonst IEF, Wechsel wöchentlich): Sharpe **0,29 / 0,42 / 1,00**, Endwert +21,2 / +8,9 /
+    +23,0 %, größter Einbruch −27 / −12 / −10 %, Wechsel 84 / 27 / 19 (130). Anteil SPY 54 / 69 / 56 %. Jahre 2016 −5,1, 2017 +13,0,
+    2018 −7,6, 2019 −2,1, 2020 +30,1, 2021 +20,5, 2022 −20,3, 2023 +7,4, 2024 +1,4, 2025 +8,0, 2026 +13,9 % (7 von 11 im Plus).
+    Kosten x2: 0,27 / 0,40 / 0,98.
+  - Teil B (Ø SPY-Woche nach Signal „an“ minus „aus“): −0,14 %/Woche (t −0,5) / −0,66 (t −1,7) / +0,40 (t +0,8) → das Signal
+    sagt die nächste SPY-Woche NICHT voraus; in Entw + Prüfung eher verkehrt herum.
+  - Nachbarn: 10 Tage 0,47 / 0,37 / 1,43; 40 Tage 0,34 / 1,08 / 0,64; Bargeld statt IEF 0,42 / 0,65 / 1,18; LQD statt HYG
+    0,59 / 0,86 / 1,22 (10 von 11 Jahren im Plus, aber Entw nur = SPY, Prüf weit darunter).
+  - Diagnosen: mit geschätzten Ausschüttungen 0,45 / 0,57 / 1,17 (SPY damit 0,67 / 1,85 / 0,79, 60/40 0,72 / 1,71 / 0,83) → Abstand
+    bleibt. Eigene SPY-Trendregel (SPY 20 T > 0) 0,06 / 1,53 / 0,86, Teil B t −1,2 / −0,5 / +0,6. Übereinstimmung Kredit-Signal
+    mit SPY-Trend 67 % der Wochen → zum großen Teil eine verkappte Trendfolge, und die bringt hier auch nichts.
+  - Urteil: Durchgefallen (Entw 0,29 < 0,8, Prüf 0,42 weit unter SPY 1,73, nur 7 von 11 Jahren). Der Rest 2025–26 sieht gut aus
+    (1,00 > SPY 0,70), ist aber ohne messbaren Vorhersage-Effekt (t +0,8) → Glück in zwei Jahren, nicht nachträglich feiern.
+    Für den Kanal: „Profis sagen: Der Anleihemarkt warnt vor Crashs. Der Bot hat 130 Wechsel nachgerechnet – die Warnung kam zu spät.“
+  Versuche: Haupt + x2 + B + 4 Nachbarn + 3 Diagnosen (Ausschüttung, SPY-Trend, B SPY-Trend) = 10 → Zähler 417. Code: forschung/kredit.py (Daten: tage.npz).
+  Neue Idee 30 (Angst-Umkehr nach VIXY-Sprung) aufgeschrieben. Querschnitts-Ideen brauchen weiter „Forschung: Daten laden“ (teil=scanner).
+STATUS 2027-01-02: nichts Gutes gefunden (heute: Kredit-Signal HYG vs. IEF → SPY/IEF – sagt die nächste Woche nicht voraus, Sharpe 0,29 / 0,42 / 1,00)
